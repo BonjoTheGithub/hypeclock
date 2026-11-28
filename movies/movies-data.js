@@ -1,35 +1,11 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-11-27T19:39:01.795Z",
+  "generated_at": "2026-11-28T18:29:00.268Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
   "popular": [
-    {
-      "id": 1869118,
-      "title": "The Odyssey",
-      "year": 2026,
-      "release_date": "2026-07-15",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 173,
-      "user_rating": 8.5,
-      "critic_score": 91,
-      "us_rating": "R",
-      "plot": "After the Trojan War, a king sets out on a long and dangerous journey home. He must contend with divine forces, mythological creatures, and trials that test his ingenuity and humanity.",
-      "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
-      "imdb_id": "tt33764258",
-      "tmdb_id": 1368337,
-      "watchmode_url": "https://www.watchmode.com/title/1869118/",
-      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg"
-    },
     {
       "id": 1830085,
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -55,27 +31,52 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
     },
     {
-      "id": 1927112,
-      "title": "Heart of the Beast",
+      "id": 1869118,
+      "title": "The Odyssey",
       "year": 2026,
-      "release_date": "2026-09-23",
+      "release_date": "2026-07-15",
       "genres": [
         "Adventure",
-        "Thriller"
+        "Action",
+        "Fantasy"
       ],
-      "runtime_minutes": 102,
-      "user_rating": 7.3,
-      "critic_score": 75,
-      "us_rating": null,
-      "plot": "After a plane crash, a Special Forces officer and his combat dog are stranded in the Alaskan wilderness. They must face the elements together in a fight to survive.",
-      "trailer": "https://www.youtube.com/watch?v=JFQcDFhNh4o",
-      "imdb_id": "tt7526136",
-      "tmdb_id": 1263337,
-      "watchmode_url": "https://www.watchmode.com/title/1927112/",
-      "poster_path": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-      "backdrop_path": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg"
+      "runtime_minutes": 173,
+      "user_rating": 8.5,
+      "critic_score": 91,
+      "us_rating": "R",
+      "plot": "After the Trojan War, a king sets out on a long and dangerous journey home. He must contend with divine forces, mythological creatures, and trials that test his ingenuity and humanity.",
+      "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+      "imdb_id": "tt33764258",
+      "tmdb_id": 1368337,
+      "watchmode_url": "https://www.watchmode.com/title/1869118/",
+      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop_path": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg"
+    },
+    {
+      "id": 1773876,
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "release_date": "2026-07-29",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 145,
+      "user_rating": 8.1,
+      "critic_score": 78,
+      "us_rating": "PG-13",
+      "plot": "A young crimefighter works full-time in a city that no longer remembers him, while his old friends move on without him. As he faces an unsettling change within himself, he may have to master it to stop a new threat endangering the city and those he cares about.",
+      "trailer": "https://www.youtube.com/watch?v=62bIsvRcPv0",
+      "imdb_id": "tt22084616",
+      "tmdb_id": 969681,
+      "watchmode_url": "https://www.watchmode.com/title/1773876/",
+      "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
     },
     {
       "id": 1186051,
@@ -121,57 +122,10 @@ window.HYPE_MOVIES={
       "imdb_id": "tt12735488",
       "tmdb_id": 801688,
       "watchmode_url": "https://www.watchmode.com/title/1629686/",
-      "poster_path": "/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
+      "poster_path": "/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
       "backdrop_path": "/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/seAIZLEq2Il2psjMUREDbSdRmbu.jpg"
-    },
-    {
-      "id": 11042565,
-      "title": "Guarding Stars",
-      "year": 2026,
-      "release_date": "2026-11-18",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 6.3,
-      "critic_score": 71,
-      "us_rating": "PG-13",
-      "plot": "A no-nonsense bodyguard is assigned to protect a charming action star over the holidays. Sparks fly, secrets unravel, and Christmas becomes more complicated.",
-      "trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
-      "imdb_id": "tt6611324",
-      "tmdb_id": 1551025,
-      "watchmode_url": "https://www.watchmode.com/title/11042565/",
-      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
-    },
-    {
-      "id": 1773876,
-      "title": "Spider-Man: Brand New Day",
-      "year": 2026,
-      "release_date": "2026-07-29",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "runtime_minutes": 145,
-      "user_rating": 8.1,
-      "critic_score": 78,
-      "us_rating": "PG-13",
-      "plot": "A young crimefighter works full-time in a city that no longer remembers him, while his old friends move on without him. As he faces an unsettling change within himself, he may have to master it to stop a new threat endangering the city and those he cares about.",
-      "trailer": "https://www.youtube.com/watch?v=62bIsvRcPv0",
-      "imdb_id": "tt22084616",
-      "tmdb_id": 969681,
-      "watchmode_url": "https://www.watchmode.com/title/1773876/",
-      "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
     },
     {
       "id": 1939424,
@@ -196,6 +150,29 @@ window.HYPE_MOVIES={
       "backdrop_path": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg"
+    },
+    {
+      "id": 1927112,
+      "title": "Heart of the Beast",
+      "year": 2026,
+      "release_date": "2026-09-23",
+      "genres": [
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.3,
+      "critic_score": 75,
+      "us_rating": null,
+      "plot": "After a plane crash, a Special Forces officer and his combat dog are stranded in the Alaskan wilderness. They must face the elements together in a fight to survive.",
+      "trailer": "https://www.youtube.com/watch?v=JFQcDFhNh4o",
+      "imdb_id": "tt7526136",
+      "tmdb_id": 1263337,
+      "watchmode_url": "https://www.watchmode.com/title/1927112/",
+      "poster_path": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "backdrop_path": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg"
     },
     {
       "id": 1706207,
@@ -292,28 +269,27 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
     },
     {
-      "id": 1790869,
-      "title": "Beware Boiúna",
+      "id": 11042565,
+      "title": "Guarding Stars",
       "year": 2026,
-      "release_date": "2026-10-01",
+      "release_date": "2026-11-18",
       "genres": [
-        "Adventure",
-        "Horror",
-        "Thriller"
+        "Romance",
+        "Comedy"
       ],
-      "runtime_minutes": 103,
-      "user_rating": 5.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A medical mission deep in the Amazon becomes a fight for survival when a colossal ancient predator awakens. The jungle turns into a deadly battleground where nature decides who lives and dies.",
-      "trailer": "https://www.youtube.com/watch?v=4fn4UcgzRhg",
-      "imdb_id": "tt10377864",
-      "tmdb_id": 1244523,
-      "watchmode_url": "https://www.watchmode.com/title/1790869/",
-      "poster_path": "/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop_path": "/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg"
+      "runtime_minutes": 109,
+      "user_rating": 6.3,
+      "critic_score": 72,
+      "us_rating": "PG-13",
+      "plot": "A no-nonsense bodyguard is assigned to protect a charming action star over the holidays. Sparks fly, secrets unravel, and Christmas becomes more complicated.",
+      "trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
+      "imdb_id": "tt6611324",
+      "tmdb_id": 1551025,
+      "watchmode_url": "https://www.watchmode.com/title/11042565/",
+      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
     },
     {
       "id": 1977821,
@@ -363,28 +339,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg"
     },
     {
-      "id": 11229535,
-      "title": "You Can See Everything",
-      "year": 2026,
-      "release_date": "2026-10-16",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime_minutes": 175,
-      "user_rating": 8.8,
-      "critic_score": 97,
-      "us_rating": null,
-      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
-      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
-      "imdb_id": "tt45368240",
-      "tmdb_id": 1765072,
-      "watchmode_url": "https://www.watchmode.com/title/11229535/",
-      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
-    },
-    {
       "id": 11074119,
       "title": "Steps",
       "year": 2026,
@@ -411,29 +365,26 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
     },
     {
-      "id": 1398132,
-      "title": "The Hunger Games",
-      "year": 2012,
-      "release_date": "2012-03-12",
+      "id": 11229535,
+      "title": "You Can See Everything",
+      "year": 2026,
+      "release_date": "2026-10-16",
       "genres": [
-        "Science Fiction",
-        "Adventure",
-        "Action",
-        "Thriller"
+        "Documentary"
       ],
-      "runtime_minutes": 142,
-      "user_rating": 7.4,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "In a dystopian society, the Capitol forces each district to send two young tributes into a televised fight to the death. A girl volunteers to take her sister’s place, beginning a struggle for survival and defiance.",
-      "trailer": "https://www.youtube.com/watch?v=mfmrPu43DF8",
-      "imdb_id": "tt1392170",
-      "tmdb_id": 70160,
-      "watchmode_url": "https://www.watchmode.com/title/1398132/",
-      "poster_path": "/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
-      "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg"
+      "runtime_minutes": 175,
+      "user_rating": 8.7,
+      "critic_score": 97,
+      "us_rating": null,
+      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
+      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
+      "imdb_id": "tt45368240",
+      "tmdb_id": 1765072,
+      "watchmode_url": "https://www.watchmode.com/title/11229535/",
+      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
       "id": 1398133,
@@ -460,145 +411,77 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg"
     },
     {
-      "id": 1885275,
-      "title": "Ramayana: Rise of a Legend",
+      "id": 1825466,
+      "title": "The Mongoose",
       "year": 2026,
-      "release_date": "2026-11-05",
+      "release_date": "2026-10-29",
       "genres": [
-        "Fantasy",
         "Action",
-        "Adventure"
+        "Thriller"
       ],
-      "runtime_minutes": 195,
-      "user_rating": 7.6,
-      "critic_score": 68,
+      "runtime_minutes": 99,
+      "user_rating": 5.2,
+      "critic_score": 42,
+      "us_rating": "R",
+      "plot": "A falsely accused war hero with little to lose leads police on a televised cross-country car chase. Members of his former Special Forces battalion help him as a fascinated public follows the pursuit and hopes he gets away safely.",
+      "trailer": "https://www.youtube.com/watch?v=aHrMFtt40_Q",
+      "imdb_id": "tt13611778",
+      "tmdb_id": 1294189,
+      "watchmode_url": "https://www.watchmode.com/title/1825466/",
+      "poster_path": "/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+      "backdrop_path": "/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg"
+    },
+    {
+      "id": 11004686,
+      "title": "Breeder",
+      "year": 2026,
+      "release_date": "2026-10-28",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime_minutes": 97,
+      "user_rating": 6.4,
+      "critic_score": null,
       "us_rating": null,
-      "plot": "An ancient epic follows a young prince and princess whose marriage and exile begin a legendary journey. Their story of love, duty and destiny leads toward greater challenges.",
-      "trailer": "https://www.youtube.com/watch?v=AYkPRN874m8",
-      "imdb_id": "tt27988879",
-      "tmdb_id": 656908,
-      "watchmode_url": "https://www.watchmode.com/title/1885275/",
-      "poster_path": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
+      "plot": "An eccentric poodle breeder offers a cash-strapped college student funding for his research at her remote ranch. He soon discovers that the offer comes with a catch.",
+      "trailer": "https://www.youtube.com/watch?v=9MeILB0M274",
+      "imdb_id": "tt9213874",
+      "tmdb_id": 1496696,
+      "watchmode_url": "https://www.watchmode.com/title/11004686/",
+      "poster_path": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "backdrop_path": "/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
+    },
+    {
+      "id": 1790869,
+      "title": "Beware Boiúna",
+      "year": 2026,
+      "release_date": "2026-10-01",
+      "genres": [
+        "Adventure",
+        "Horror",
+        "Thriller"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 5.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A medical mission deep in the Amazon becomes a fight for survival when a colossal ancient predator awakens. The jungle turns into a deadly battleground where nature decides who lives and dies.",
+      "trailer": "https://www.youtube.com/watch?v=4fn4UcgzRhg",
+      "imdb_id": "tt10377864",
+      "tmdb_id": 1244523,
+      "watchmode_url": "https://www.watchmode.com/title/1790869/",
+      "poster_path": "/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop_path": "/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg"
     }
   ],
   "upcoming": [
-    {
-      "id": 1841322,
-      "title": "Tangles",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Comedy",
-        "History"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A young woman returns to her conservative hometown to care for her mother, who has Alzheimer’s. As she faces the illness and her unusual family, she must reckon with what her family needs from her.",
-      "trailer": "https://www.youtube.com/watch?v=mdGrH_f4wJw",
-      "imdb_id": "tt22183852",
-      "tmdb_id": 1316999,
-      "watchmode_url": "https://www.watchmode.com/title/1841322/",
-      "poster_path": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-      "backdrop_path": "/hc0rBryUFk893Zo1P1tODmOxaJw.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hc0rBryUFk893Zo1P1tODmOxaJw.jpg"
-    },
-    {
-      "id": 1918972,
-      "title": "Ben'Imana",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 101,
-      "user_rating": 7.2,
-      "critic_score": 82,
-      "us_rating": null,
-      "plot": "Rwanda, 2012. The country is emerging from an era of silence after the 1994 Tutsi genocide, and people's courts are being set up with the aim of bringing justice and reconciliation. Veneranda, a survivor, is convinced of the need for these trials. Despite pressures, she organises discussion sessions between victims and the families of the executioners. Therapy for some, an act of betrayal for others, these testimonial sessions revive and reveal the traumas that each of them try to overcome, in their own way. The wounds of Veneranda's past are exposed again when she learns of her daughter's unexpected pregnancy and the identity of the father. Veneranda has to face her own contradictions and the dark parts of her past.",
-      "trailer": "https://www.youtube.com/watch?v=r1SGx6fNWVI",
-      "imdb_id": "tt38820979",
-      "tmdb_id": 1405200,
-      "watchmode_url": "https://www.watchmode.com/title/1918972/",
-      "poster_path": "/bAdS6WNpU3w1k4fDuV7aV2KLCdV.jpg",
-      "backdrop_path": "/nubSpIsDuoVPactRAdxfKafBaer.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bAdS6WNpU3w1k4fDuV7aV2KLCdV.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nubSpIsDuoVPactRAdxfKafBaer.jpg"
-    },
-    {
-      "id": 11137892,
-      "title": "Mutter: The Diary of a Mother",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller",
-        "Drama"
-      ],
-      "runtime_minutes": 99,
-      "user_rating": 5.3,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "On the fog-drenched Black Sea coast, a woman gives birth to a being that defies nature. As her body and mind begin to unravel, love becomes both her devotion and her disease.",
-      "trailer": null,
-      "imdb_id": "tt37941000",
-      "tmdb_id": 1676532,
-      "watchmode_url": "https://www.watchmode.com/title/11137892/",
-      "poster_path": "/crGynSiPjF5Tn5XG8B11QrlNZ3X.jpg",
-      "backdrop_path": "/24LoJ0Dd8HfXmF10KhIAxrg7Hdk.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/crGynSiPjF5Tn5XG8B11QrlNZ3X.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/24LoJ0Dd8HfXmF10KhIAxrg7Hdk.jpg"
-    },
-    {
-      "id": 11215699,
-      "title": "You Don't Belong Here",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 154,
-      "user_rating": 7.1,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A hospital leader in a small hometown raises his teenage son alone while remaining unaware of the boy’s secret nighttime activities. Their lives are thrown into turmoil when police suspicion turns toward the son in connection with a serious crime.",
-      "trailer": null,
-      "imdb_id": "tt39228759",
-      "tmdb_id": 1728593,
-      "watchmode_url": "https://www.watchmode.com/title/11215699/",
-      "poster_path": "/3aSMo52PKMPj1rCLwog3TNNWoWO.jpg",
-      "backdrop_path": "/k6nbtM9GZzfZPEJEfSyRjr32wHA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3aSMo52PKMPj1rCLwog3TNNWoWO.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/k6nbtM9GZzfZPEJEfSyRjr32wHA.jpg"
-    },
-    {
-      "id": 11236675,
-      "title": "Nothing Short of A Miracle",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "genres": [],
-      "runtime_minutes": 88,
-      "user_rating": 7.1,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "On Christmas Eve in New York City, a desperate new father whose reckless business ambition entangled him with a crime boss. He races to save his kidnapped newborn son. Unknown to him guided by a mysterious old-fashioned stranger who leads him toward saving his son before the night ends. The true beauty is revealed when the mysterious stranger's identity becomes known. A story of hope, faith and a Christmas miracle.",
-      "trailer": null,
-      "imdb_id": "tt39375231",
-      "tmdb_id": 1812485,
-      "watchmode_url": "https://www.watchmode.com/title/11236675/",
-      "poster_path": "/mWPCpU86TLzM4Dfwvo4fJRquSBI.jpg",
-      "backdrop_path": null,
-      "poster_url": "https://image.tmdb.org/t/p/w500/mWPCpU86TLzM4Dfwvo4fJRquSBI.jpg",
-      "backdrop_url": null
-    },
     {
       "id": 1799109,
       "title": "Ari",
@@ -624,7 +507,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1888005,
-      "title": "Le Faux Soir",
+      "title": "Le faux Soir",
       "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
@@ -688,9 +571,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt36415529",
       "tmdb_id": 1452168,
       "watchmode_url": "https://www.watchmode.com/title/1973932/",
-      "poster_path": "/tlP9FKIJV4goEKH5160Hz8Gc32i.jpg",
+      "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop_path": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tlP9FKIJV4goEKH5160Hz8Gc32i.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/b3YTMlknqSqJVV7I45kIQNVzErs.jpg"
     },
     {
@@ -704,7 +587,7 @@ window.HYPE_MOVIES={
         "Romance"
       ],
       "runtime_minutes": 114,
-      "user_rating": 7,
+      "user_rating": 6.9,
       "critic_score": null,
       "us_rating": null,
       "plot": "Edinburgh, 1810. Two female teachers find themselves at the centre of a scandal when one of their pupils accuses them of having a love affair.",
@@ -719,7 +602,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 11126833,
-      "title": "Flesh & Fuel",
+      "title": "Flesh and Fuel",
       "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
@@ -795,7 +678,7 @@ window.HYPE_MOVIES={
         "Fantasy"
       ],
       "runtime_minutes": 115,
-      "user_rating": 7.4,
+      "user_rating": 7.2,
       "critic_score": null,
       "us_rating": null,
       "plot": "After losing someone she deeply loved, a young woman becomes emotionally closed off and abandons her former dreams. A chance meeting with a cartographer introduces her to magical maps connected to meaningful moments, prompting a journey through memory, loss, and the possibility of opening her heart again.",
@@ -884,7 +767,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 97,
-      "user_rating": 6.8,
+      "user_rating": 6.7,
       "critic_score": 78,
       "us_rating": null,
       "plot": "In Tehran’s underground art scene, two young women create a joyful world of freedom and sisterhood. When their creative circle is exposed, they face growing pressure and must find ways to protect their bond and support each other.",
@@ -930,7 +813,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 132,
-      "user_rating": 6.9,
+      "user_rating": 7.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
@@ -942,6 +825,122 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ll4RxoN4PxVWeOfqwa6VKdMPiO.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ll4RxoN4PxVWeOfqwa6VKdMPiO.jpg"
+    },
+    {
+      "id": 11122954,
+      "title": "Rehearsals for a Revolution",
+      "year": 2026,
+      "release_date": "2026-12-09",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime_minutes": 101,
+      "user_rating": 7.6,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Through portraits of relatives and mentors, a filmmaker traces a personal story alongside more than four decades of Iran’s history. Using family archives, home videos, protest footage, newspapers, and recorded voices, the film explores political repression, collective memory, resistance, and enduring hope for change.",
+      "trailer": "https://www.youtube.com/watch?v=oWofWD4gdbE",
+      "imdb_id": "tt41593500",
+      "tmdb_id": 1666864,
+      "watchmode_url": "https://www.watchmode.com/title/11122954/",
+      "poster_path": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+      "backdrop_path": "/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg"
+    },
+    {
+      "id": 1897953,
+      "title": "The Debut",
+      "year": 2026,
+      "release_date": "2026-12-10",
+      "genres": [
+        "Music",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime_minutes": 105,
+      "user_rating": 7.6,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "trailer": "https://www.youtube.com/watch?v=clyzHmBx43E",
+      "imdb_id": "tt34718200",
+      "tmdb_id": 1391239,
+      "watchmode_url": "https://www.watchmode.com/title/1897953/",
+      "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "backdrop_path": "/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg"
+    },
+    {
+      "id": 11030005,
+      "title": "Ink",
+      "year": 2026,
+      "release_date": "2026-12-10",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtime_minutes": 116,
+      "user_rating": 6.8,
+      "critic_score": 74,
+      "us_rating": null,
+      "plot": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+      "trailer": "https://www.youtube.com/watch?v=eokBqEFiVHs",
+      "imdb_id": "tt37967547",
+      "tmdb_id": 1532610,
+      "watchmode_url": "https://www.watchmode.com/title/11030005/",
+      "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+      "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg"
+    },
+    {
+      "id": 1870369,
+      "title": "Tender Loving Care",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime_minutes": 108,
+      "user_rating": 7.4,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+      "trailer": "https://www.youtube.com/watch?v=-CDgxJgiQY4",
+      "imdb_id": "tt35638092",
+      "tmdb_id": 1370191,
+      "watchmode_url": "https://www.watchmode.com/title/1870369/",
+      "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+      "backdrop_path": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg"
+    },
+    {
+      "id": 1947461,
+      "title": "Straight Circle",
+      "year": 2025,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Comedy",
+        "War",
+        "Drama"
+      ],
+      "runtime_minutes": 108,
+      "user_rating": 7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A pair of enemy soldiers stationed on a remote border in a vast featureless desert descend into a state of profound disorientation after forgetting which side of the border is which. As they grapple with their identities, loyalties, and the absurdity of their situation, their isolation slowly gives way to an unfathomable nightmare that will blur the line between friend and foe.",
+      "trailer": "https://www.youtube.com/watch?v=rv5FRyz3DXE",
+      "imdb_id": "tt29630535",
+      "tmdb_id": 1433601,
+      "watchmode_url": "https://www.watchmode.com/title/1947461/",
+      "poster_path": "/urCuGTKuKxMCwyyq8hRwxEZmm5I.jpg",
+      "backdrop_path": "/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/urCuGTKuKxMCwyyq8hRwxEZmm5I.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg"
     }
   ],
   "kids": [
@@ -1019,32 +1018,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
     },
     {
-      "id": 1982660,
-      "title": "Forgotten Island",
-      "year": 2026,
-      "release_date": "2026-09-10",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
-        "Comedy",
-        "Family"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 7.6,
-      "critic_score": 84,
-      "us_rating": null,
-      "plot": "On their last night together, two high school graduates and best friends are transported through a mysterious portal to a fantastical island. To find their way home, they must face the possible loss of the memories that bind their friendship.",
-      "trailer": "https://www.youtube.com/watch?v=f7mFVeWnVLw",
-      "imdb_id": "tt36583977",
-      "tmdb_id": 1465063,
-      "watchmode_url": "https://www.watchmode.com/title/1982660/",
-      "poster_path": "/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-      "backdrop_path": "/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg"
-    },
-    {
       "id": 1823785,
       "title": "Toy Story 5",
       "year": 2026,
@@ -1083,7 +1056,7 @@ window.HYPE_MOVIES={
       "runtime_minutes": 103,
       "user_rating": 7.5,
       "critic_score": 87,
-      "us_rating": null,
+      "us_rating": "PG",
       "plot": "After Acme products repeatedly fail during a coyote’s pursuit of a speedy bird, he hires a billboard lawyer to sue the company. Their case brings the familiar cartoon mishaps into a courtroom.",
       "trailer": "https://www.youtube.com/watch?v=H-43VeYGiPM",
       "imdb_id": "tt1756855",
@@ -1191,6 +1164,32 @@ window.HYPE_MOVIES={
       "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
+    },
+    {
+      "id": 1840434,
+      "title": "Minions & Monsters",
+      "year": 2026,
+      "release_date": "2026-06-24",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime_minutes": 90,
+      "user_rating": 6.5,
+      "critic_score": 80,
+      "us_rating": "PG",
+      "plot": "After becoming movie stars in Hollywood, the Minions lose everything and unleash monsters on the world. They must band together to try to save the planet from the mayhem they caused.",
+      "trailer": "https://www.youtube.com/watch?v=ZSdOwt-G49w",
+      "imdb_id": "tt32890033",
+      "tmdb_id": 1315772,
+      "watchmode_url": "https://www.watchmode.com/title/1840434/",
+      "poster_path": "/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "backdrop_path": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg"
     }
   ]
 };
