@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-11-28T18:29:00.268Z",
+  "generated_at": "2026-11-29T18:52:12.053Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -18,7 +18,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 159,
       "user_rating": 7.7,
-      "critic_score": 61,
+      "critic_score": 62,
       "us_rating": null,
       "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
       "trailer": "https://www.youtube.com/watch?v=fS35YSjopjE",
@@ -128,6 +128,54 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/seAIZLEq2Il2psjMUREDbSdRmbu.jpg"
     },
     {
+      "id": 11074119,
+      "title": "Steps",
+      "year": 2026,
+      "release_date": "2026-11-20",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime_minutes": 107,
+      "user_rating": 6.9,
+      "critic_score": 67,
+      "us_rating": null,
+      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
+      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
+      "imdb_id": "tt14413964",
+      "tmdb_id": 1595124,
+      "watchmode_url": "https://www.watchmode.com/title/11074119/",
+      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
+    },
+    {
+      "id": 11229535,
+      "title": "You Can See Everything",
+      "year": 2026,
+      "release_date": "2026-10-16",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime_minutes": 175,
+      "user_rating": 8.7,
+      "critic_score": 97,
+      "us_rating": null,
+      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
+      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
+      "imdb_id": "tt45368240",
+      "tmdb_id": 1765072,
+      "watchmode_url": "https://www.watchmode.com/title/11229535/",
+      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+    },
+    {
       "id": 1939424,
       "title": "Resident Evil",
       "year": 2026,
@@ -199,6 +247,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
     },
     {
+      "id": 1729065,
+      "title": "Street Fighter",
+      "year": 2026,
+      "release_date": "2026-10-13",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "runtime_minutes": 120,
+      "user_rating": 6.2,
+      "critic_score": 43,
+      "us_rating": "PG-13",
+      "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
+      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
+      "imdb_id": "tt27419420",
+      "tmdb_id": 1153576,
+      "watchmode_url": "https://www.watchmode.com/title/1729065/",
+      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_path": "/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg"
+    },
+    {
       "id": 1914790,
       "title": "Other Mommy",
       "year": 2026,
@@ -221,28 +292,28 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg"
     },
     {
-      "id": 11233940,
-      "title": "A Story of Derry",
+      "id": 11133573,
+      "title": "Never Surrender",
       "year": 2026,
-      "release_date": "2026-10-31",
+      "release_date": "2026-11-11",
       "genres": [
-        "Drama",
-        "Horror",
-        "Mystery"
+        "Action",
+        "Crime",
+        "Thriller"
       ],
-      "runtime_minutes": 30,
-      "user_rating": 6.7,
+      "runtime_minutes": 140,
+      "user_rating": 6.2,
       "critic_score": null,
       "us_rating": "R",
-      "plot": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-      "trailer": "https://www.youtube.com/watch?v=iOjzJsHS0M0",
-      "imdb_id": "tt50389959",
-      "tmdb_id": 1813355,
-      "watchmode_url": "https://www.watchmode.com/title/11233940/",
-      "poster_path": "/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-      "backdrop_path": "/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg"
+      "plot": "When a deadly gang targets a veteran’s remote home, he and the estranged grandchildren he barely knows must work together to survive.",
+      "trailer": "https://www.youtube.com/watch?v=o0d1IA85D9o",
+      "imdb_id": "tt39370926",
+      "tmdb_id": 1616687,
+      "watchmode_url": "https://www.watchmode.com/title/11133573/",
+      "poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
+      "backdrop_path": "/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg"
     },
     {
       "id": 11012885,
@@ -301,7 +372,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 129,
-      "user_rating": 6.8,
+      "user_rating": 6.9,
       "critic_score": 41,
       "us_rating": null,
       "plot": "After Pearl Harbor, four college football stars enlist in the Marines. Their bond is tested as they encounter the realities of war and the cost of service.",
@@ -309,82 +380,10 @@ window.HYPE_MOVIES={
       "imdb_id": "tt36413910",
       "tmdb_id": 1458300,
       "watchmode_url": "https://www.watchmode.com/title/1977821/",
-      "poster_path": "/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-      "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
-    },
-    {
-      "id": 11133573,
-      "title": "Never Surrender",
-      "year": 2026,
-      "release_date": "2026-11-11",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime_minutes": 140,
-      "user_rating": 6.2,
-      "critic_score": null,
-      "us_rating": "R",
-      "plot": "When a deadly gang targets a veteran’s remote home, he and the estranged grandchildren he barely knows must work together to survive.",
-      "trailer": "https://www.youtube.com/watch?v=o0d1IA85D9o",
-      "imdb_id": "tt39370926",
-      "tmdb_id": 1616687,
-      "watchmode_url": "https://www.watchmode.com/title/11133573/",
-      "poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "backdrop_path": "/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg"
-    },
-    {
-      "id": 11074119,
-      "title": "Steps",
-      "year": 2026,
-      "release_date": "2026-11-20",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime_minutes": 107,
-      "user_rating": 6.9,
-      "critic_score": 68,
-      "us_rating": null,
-      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
-      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
-      "imdb_id": "tt14413964",
-      "tmdb_id": 1595124,
-      "watchmode_url": "https://www.watchmode.com/title/11074119/",
-      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
-    },
-    {
-      "id": 11229535,
-      "title": "You Can See Everything",
-      "year": 2026,
-      "release_date": "2026-10-16",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime_minutes": 175,
-      "user_rating": 8.7,
-      "critic_score": 97,
-      "us_rating": null,
-      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
-      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
-      "imdb_id": "tt45368240",
-      "tmdb_id": 1765072,
-      "watchmode_url": "https://www.watchmode.com/title/11229535/",
-      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+      "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop_path": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
     },
     {
       "id": 1398133,
@@ -434,29 +433,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg"
     },
     {
-      "id": 11004686,
-      "title": "Breeder",
-      "year": 2026,
-      "release_date": "2026-10-28",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "runtime_minutes": 97,
-      "user_rating": 6.4,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "An eccentric poodle breeder offers a cash-strapped college student funding for his research at her remote ranch. He soon discovers that the offer comes with a catch.",
-      "trailer": "https://www.youtube.com/watch?v=9MeILB0M274",
-      "imdb_id": "tt9213874",
-      "tmdb_id": 1496696,
-      "watchmode_url": "https://www.watchmode.com/title/11004686/",
-      "poster_path": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "backdrop_path": "/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
-    },
-    {
       "id": 1790869,
       "title": "Beware Boiúna",
       "year": 2026,
@@ -479,13 +455,36 @@ window.HYPE_MOVIES={
       "backdrop_path": "/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg"
+    },
+    {
+      "id": 11004686,
+      "title": "Breeder",
+      "year": 2026,
+      "release_date": "2026-10-28",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "runtime_minutes": 97,
+      "user_rating": 6.3,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "An eccentric poodle breeder offers a cash-strapped college student funding for his research at her remote ranch. He soon discovers that the offer comes with a catch.",
+      "trailer": "https://www.youtube.com/watch?v=9MeILB0M274",
+      "imdb_id": "tt9213874",
+      "tmdb_id": 1496696,
+      "watchmode_url": "https://www.watchmode.com/title/11004686/",
+      "poster_path": "/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "backdrop_path": "/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
     }
   ],
   "upcoming": [
     {
       "id": 1799109,
       "title": "Ari",
-      "year": 2025,
+      "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
         "Drama",
@@ -507,7 +506,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1888005,
-      "title": "Le faux Soir",
+      "title": "Le Faux Soir",
       "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
@@ -602,7 +601,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 11126833,
-      "title": "Flesh and Fuel",
+      "title": "Flesh & Fuel",
       "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
@@ -631,7 +630,7 @@ window.HYPE_MOVIES={
         "Documentary"
       ],
       "runtime_minutes": 83,
-      "user_rating": 6.6,
+      "user_rating": 6.5,
       "critic_score": null,
       "us_rating": null,
       "plot": "An undertaker serving a close-knit immigrant community is pulled into the most personal decisions families face after a loss. As he guides them through grief, tradition, and practical realities, each case forces him to balance empathy with the weight of choosing a final resting place.",
@@ -671,7 +670,7 @@ window.HYPE_MOVIES={
     {
       "id": 1710003,
       "title": "Eternal Return",
-      "year": 2025,
+      "year": 2026,
       "release_date": "2026-12-04",
       "genres": [
         "Romance",
@@ -716,7 +715,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1975495,
-      "title": "I See Buildings Fall like Lightning",
+      "title": "I See Buildings Fall Like Lightning",
       "year": 2026,
       "release_date": "2026-12-04",
       "genres": [
@@ -760,7 +759,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 11077638,
-      "title": "The Friend's House Is Here",
+      "title": "The Friend's House is Here",
       "year": 2026,
       "release_date": "2026-12-04",
       "genres": [
@@ -1081,7 +1080,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 107,
       "user_rating": 6.9,
-      "critic_score": 68,
+      "critic_score": 67,
       "us_rating": null,
       "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
       "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
@@ -1092,6 +1091,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
+    },
+    {
+      "id": 11033933,
+      "title": "Hexed",
+      "year": 2026,
+      "release_date": "2026-11-25",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
+      "imdb_id": "tt38077943",
+      "tmdb_id": 1538497,
+      "watchmode_url": "https://www.watchmode.com/title/11033933/",
+      "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
     },
     {
       "id": 1168155,
@@ -1136,34 +1159,10 @@ window.HYPE_MOVIES={
       "imdb_id": "tt0170016",
       "tmdb_id": 8871,
       "watchmode_url": "https://www.watchmode.com/title/1171157/",
-      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "poster_path": "/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
       "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg"
-    },
-    {
-      "id": 11033933,
-      "title": "Hexed",
-      "year": 2026,
-      "release_date": "2026-11-25",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Family"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 6.5,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-      "imdb_id": "tt38077943",
-      "tmdb_id": 1538497,
-      "watchmode_url": "https://www.watchmode.com/title/11033933/",
-      "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
     },
     {
       "id": 1840434,
