@@ -1,10 +1,10 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-11-29T18:52:12.053Z",
+  "generated_at": "2026-11-30T23:41:43.384Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 57,
-  "tmdb_requests_this_refresh": 49,
+  "estimated_credits_this_refresh": 56,
+  "tmdb_requests_this_refresh": 48,
   "popular": [
     {
       "id": 1830085,
@@ -26,9 +26,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1300968,
       "watchmode_url": "https://www.watchmode.com/title/1830085/",
       "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdrop_path": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
     },
     {
       "id": 1869118,
@@ -104,7 +104,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1629686,
-      "title": "Kalki 2898-AD",
+      "title": "Kalki 2898 AD",
       "year": 2024,
       "release_date": "2024-06-26",
       "genres": [
@@ -126,32 +126,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/seAIZLEq2Il2psjMUREDbSdRmbu.jpg"
-    },
-    {
-      "id": 11074119,
-      "title": "Steps",
-      "year": 2026,
-      "release_date": "2026-11-20",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime_minutes": 107,
-      "user_rating": 6.9,
-      "critic_score": 67,
-      "us_rating": null,
-      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
-      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
-      "imdb_id": "tt14413964",
-      "tmdb_id": 1595124,
-      "watchmode_url": "https://www.watchmode.com/title/11074119/",
-      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
     },
     {
       "id": 11229535,
@@ -185,7 +159,7 @@ window.HYPE_MOVIES={
         "Science Fiction",
         "Adventure"
       ],
-      "runtime_minutes": 94,
+      "runtime_minutes": 95,
       "user_rating": 7.6,
       "critic_score": 88,
       "us_rating": null,
@@ -265,9 +239,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1153576,
       "watchmode_url": "https://www.watchmode.com/title/1729065/",
       "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
     },
     {
       "id": 1914790,
@@ -292,28 +266,122 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg"
     },
     {
-      "id": 11133573,
-      "title": "Never Surrender",
+      "id": 1790869,
+      "title": "Beware Boiúna",
       "year": 2026,
-      "release_date": "2026-11-11",
+      "release_date": "2026-10-01",
       "genres": [
-        "Action",
-        "Crime",
+        "Adventure",
+        "Horror",
         "Thriller"
       ],
-      "runtime_minutes": 140,
-      "user_rating": 6.2,
+      "runtime_minutes": 103,
+      "user_rating": 5.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A medical mission deep in the Amazon becomes a fight for survival when a colossal ancient predator awakens. The jungle turns into a deadly battleground where nature decides who lives and dies.",
+      "trailer": "https://www.youtube.com/watch?v=4fn4UcgzRhg",
+      "imdb_id": "tt10377864",
+      "tmdb_id": 1244523,
+      "watchmode_url": "https://www.watchmode.com/title/1790869/",
+      "poster_path": "/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop_path": "/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg"
+    },
+    {
+      "id": 11042565,
+      "title": "Guarding Stars",
+      "year": 2026,
+      "release_date": "2026-11-18",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "runtime_minutes": 109,
+      "user_rating": 6.3,
+      "critic_score": 72,
+      "us_rating": "PG-13",
+      "plot": "A no-nonsense bodyguard is assigned to protect a charming action star over the holidays. Sparks fly, secrets unravel, and Christmas becomes more complicated.",
+      "trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
+      "imdb_id": "tt6611324",
+      "tmdb_id": 1551025,
+      "watchmode_url": "https://www.watchmode.com/title/11042565/",
+      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
+    },
+    {
+      "id": 11074119,
+      "title": "Steps",
+      "year": 2026,
+      "release_date": "2026-11-20",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime_minutes": 107,
+      "user_rating": 6.9,
+      "critic_score": 67,
+      "us_rating": null,
+      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
+      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
+      "imdb_id": "tt14413964",
+      "tmdb_id": 1595124,
+      "watchmode_url": "https://www.watchmode.com/title/11074119/",
+      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
+    },
+    {
+      "id": 1977821,
+      "title": "The Mosquito Bowl",
+      "year": 2026,
+      "release_date": "2026-10-29",
+      "genres": [
+        "War",
+        "Drama"
+      ],
+      "runtime_minutes": 129,
+      "user_rating": 6.9,
+      "critic_score": 41,
+      "us_rating": null,
+      "plot": "After Pearl Harbor, four college football stars enlist in the Marines. Their bond is tested as they encounter the realities of war and the cost of service.",
+      "trailer": "https://www.youtube.com/watch?v=F6YDzPfjH4I",
+      "imdb_id": "tt36413910",
+      "tmdb_id": 1458300,
+      "watchmode_url": "https://www.watchmode.com/title/1977821/",
+      "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
+    },
+    {
+      "id": 1993590,
+      "title": "The Hunchback, Soul of Paris",
+      "year": 2026,
+      "release_date": "2026-11-27",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 106,
+      "user_rating": 6.3,
       "critic_score": null,
       "us_rating": "R",
-      "plot": "When a deadly gang targets a veteran’s remote home, he and the estranged grandchildren he barely knows must work together to survive.",
-      "trailer": "https://www.youtube.com/watch?v=o0d1IA85D9o",
-      "imdb_id": "tt39370926",
-      "tmdb_id": 1616687,
-      "watchmode_url": "https://www.watchmode.com/title/11133573/",
-      "poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "backdrop_path": "/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg"
+      "plot": "In Paris in 1830, a hunchback hunted for medical experiments is caught between political turmoil and an impossible love as cholera threatens the city.",
+      "trailer": "https://www.youtube.com/watch?v=eBfPTW1YaAQ",
+      "imdb_id": "tt37267166",
+      "tmdb_id": 1480665,
+      "watchmode_url": "https://www.watchmode.com/title/1993590/",
+      "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
     },
     {
       "id": 11012885,
@@ -340,121 +408,26 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
     },
     {
-      "id": 11042565,
-      "title": "Guarding Stars",
+      "id": 1815998,
+      "title": "Way of the Warrior Kid",
       "year": 2026,
-      "release_date": "2026-11-18",
+      "release_date": "2026-11-24",
       "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 6.3,
-      "critic_score": 72,
-      "us_rating": "PG-13",
-      "plot": "A no-nonsense bodyguard is assigned to protect a charming action star over the holidays. Sparks fly, secrets unravel, and Christmas becomes more complicated.",
-      "trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
-      "imdb_id": "tt6611324",
-      "tmdb_id": 1551025,
-      "watchmode_url": "https://www.watchmode.com/title/11042565/",
-      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
-    },
-    {
-      "id": 1977821,
-      "title": "The Mosquito Bowl",
-      "year": 2026,
-      "release_date": "2026-10-29",
-      "genres": [
-        "War",
         "Drama"
       ],
-      "runtime_minutes": 129,
-      "user_rating": 6.9,
-      "critic_score": 41,
-      "us_rating": null,
-      "plot": "After Pearl Harbor, four college football stars enlist in the Marines. Their bond is tested as they encounter the realities of war and the cost of service.",
-      "trailer": "https://www.youtube.com/watch?v=F6YDzPfjH4I",
-      "imdb_id": "tt36413910",
-      "tmdb_id": 1458300,
-      "watchmode_url": "https://www.watchmode.com/title/1977821/",
-      "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "backdrop_path": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg"
-    },
-    {
-      "id": 1398133,
-      "title": "The Hunger Games: Catching Fire",
-      "year": 2013,
-      "release_date": "2013-11-15",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 146,
-      "user_rating": 7.7,
-      "critic_score": 83,
-      "us_rating": "PG-13",
-      "plot": "After surviving the Hunger Games, two victors face the consequences of their victory as unrest spreads across Panem. Forced back into the public eye, they become symbols of hope and resistance while the Capitol prepares another deadly challenge.",
-      "trailer": "https://www.youtube.com/watch?v=jyPnQw_Lqds",
-      "imdb_id": "tt1951264",
-      "tmdb_id": 101299,
-      "watchmode_url": "https://www.watchmode.com/title/1398133/",
-      "poster_path": "/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg",
-      "backdrop_path": "/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg"
-    },
-    {
-      "id": 1825466,
-      "title": "The Mongoose",
-      "year": 2026,
-      "release_date": "2026-10-29",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "runtime_minutes": 99,
-      "user_rating": 5.2,
-      "critic_score": 42,
-      "us_rating": "R",
-      "plot": "A falsely accused war hero with little to lose leads police on a televised cross-country car chase. Members of his former Special Forces battalion help him as a fascinated public follows the pursuit and hopes he gets away safely.",
-      "trailer": "https://www.youtube.com/watch?v=aHrMFtt40_Q",
-      "imdb_id": "tt13611778",
-      "tmdb_id": 1294189,
-      "watchmode_url": "https://www.watchmode.com/title/1825466/",
-      "poster_path": "/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "backdrop_path": "/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg"
-    },
-    {
-      "id": 1790869,
-      "title": "Beware Boiúna",
-      "year": 2026,
-      "release_date": "2026-10-01",
-      "genres": [
-        "Adventure",
-        "Horror",
-        "Thriller"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 5.8,
+      "runtime_minutes": 107,
+      "user_rating": 6.6,
       "critic_score": null,
-      "us_rating": null,
-      "plot": "A medical mission deep in the Amazon becomes a fight for survival when a colossal ancient predator awakens. The jungle turns into a deadly battleground where nature decides who lives and dies.",
-      "trailer": "https://www.youtube.com/watch?v=4fn4UcgzRhg",
-      "imdb_id": "tt10377864",
-      "tmdb_id": 1244523,
-      "watchmode_url": "https://www.watchmode.com/title/1790869/",
-      "poster_path": "/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop_path": "/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg"
+      "us_rating": "PG-13",
+      "plot": "An injured Navy SEAL becomes a mentor to his shy, struggling nephew, using lessons from his military training to help the boy prepare for high school.",
+      "trailer": "https://www.youtube.com/watch?v=R1ECMLrwDYQ",
+      "imdb_id": "tt32213169",
+      "tmdb_id": 1280115,
+      "watchmode_url": "https://www.watchmode.com/title/1815998/",
+      "poster_path": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "backdrop_path": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg"
     },
     {
       "id": 11004686,
@@ -478,13 +451,39 @@ window.HYPE_MOVIES={
       "backdrop_path": "/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg"
+    },
+    {
+      "id": 11033933,
+      "title": "Hexed",
+      "year": 2026,
+      "release_date": "2026-11-25",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Fantasy",
+        "Family",
+        "Comedy"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "An impulsive teenage girl discovers magical abilities that take her from suburbia into a vast witch realm. There, she must work with her cautious mother as they explore family mysteries with far-reaching consequences for witches.",
+      "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
+      "imdb_id": "tt38077943",
+      "tmdb_id": 1538497,
+      "watchmode_url": "https://www.watchmode.com/title/11033933/",
+      "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
     }
   ],
   "upcoming": [
     {
       "id": 1799109,
       "title": "Ari",
-      "year": 2026,
+      "year": 2025,
       "release_date": "2026-12-02",
       "genres": [
         "Drama",
@@ -506,7 +505,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1888005,
-      "title": "Le Faux Soir",
+      "title": "Le faux Soir",
       "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
@@ -586,7 +585,7 @@ window.HYPE_MOVIES={
         "Romance"
       ],
       "runtime_minutes": 114,
-      "user_rating": 6.9,
+      "user_rating": 7,
       "critic_score": null,
       "us_rating": null,
       "plot": "Edinburgh, 1810. Two female teachers find themselves at the centre of a scandal when one of their pupils accuses them of having a love affair.",
@@ -601,7 +600,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 11126833,
-      "title": "Flesh & Fuel",
+      "title": "Flesh and Fuel",
       "year": 2026,
       "release_date": "2026-12-02",
       "genres": [
@@ -670,7 +669,7 @@ window.HYPE_MOVIES={
     {
       "id": 1710003,
       "title": "Eternal Return",
-      "year": 2026,
+      "year": 2025,
       "release_date": "2026-12-04",
       "genres": [
         "Romance",
@@ -700,7 +699,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 94,
-      "user_rating": 4.3,
+      "user_rating": 4.2,
       "critic_score": null,
       "us_rating": null,
       "plot": "Set against the glittering excess of Art Basel Miami, a desperate gallery owner conspires to pass off an accidental corpse as the centerpiece of her debut show.",
@@ -759,7 +758,7 @@ window.HYPE_MOVIES={
     },
     {
       "id": 11077638,
-      "title": "The Friend's House is Here",
+      "title": "The Friend's House Is Here",
       "year": 2026,
       "release_date": "2026-12-04",
       "genres": [
@@ -918,28 +917,27 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg"
     },
     {
-      "id": 1947461,
-      "title": "Straight Circle",
-      "year": 2025,
+      "id": 1880530,
+      "title": "Killing Castro",
+      "year": 2026,
       "release_date": "2026-12-11",
       "genres": [
-        "Comedy",
-        "War",
-        "Drama"
+        "Drama",
+        "History"
       ],
-      "runtime_minutes": 108,
-      "user_rating": 7,
+      "runtime_minutes": 113,
+      "user_rating": 6.7,
       "critic_score": null,
       "us_rating": null,
-      "plot": "A pair of enemy soldiers stationed on a remote border in a vast featureless desert descend into a state of profound disorientation after forgetting which side of the border is which. As they grapple with their identities, loyalties, and the absurdity of their situation, their isolation slowly gives way to an unfathomable nightmare that will blur the line between friend and foe.",
-      "trailer": "https://www.youtube.com/watch?v=rv5FRyz3DXE",
-      "imdb_id": "tt29630535",
-      "tmdb_id": 1433601,
-      "watchmode_url": "https://www.watchmode.com/title/1947461/",
-      "poster_path": "/urCuGTKuKxMCwyyq8hRwxEZmm5I.jpg",
-      "backdrop_path": "/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/urCuGTKuKxMCwyyq8hRwxEZmm5I.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg"
+      "plot": "In 1960, a Cuban leader travels to New York to speak at the United Nations and accepts an invitation to stay in a Harlem hotel. As he settles in, government agencies and organized crime groups pursue plans to eliminate him, making his visit a tense clash of competing interests.",
+      "trailer": "https://www.youtube.com/watch?v=cal1RfsmHUI",
+      "imdb_id": "tt30057115",
+      "tmdb_id": 1213643,
+      "watchmode_url": "https://www.watchmode.com/title/1880530/",
+      "poster_path": "/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "backdrop_path": "/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg"
     }
   ],
   "kids": [
@@ -1098,15 +1096,17 @@ window.HYPE_MOVIES={
       "year": 2026,
       "release_date": "2026-11-25",
       "genres": [
+        "Adventure",
         "Animation",
         "Fantasy",
-        "Family"
+        "Family",
+        "Comedy"
       ],
       "runtime_minutes": 103,
       "user_rating": 6.9,
       "critic_score": null,
       "us_rating": null,
-      "plot": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "plot": "An impulsive teenage girl discovers magical abilities that take her from suburbia into a vast witch realm. There, she must work with her cautious mother as they explore family mysteries with far-reaching consequences for witches.",
       "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
       "imdb_id": "tt38077943",
       "tmdb_id": 1538497,
