@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-11-30T23:41:43.384Z",
+  "generated_at": "2026-12-02T08:15:31.431Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 56,
   "tmdb_requests_this_refresh": 48,
@@ -17,7 +17,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 159,
-      "user_rating": 7.7,
+      "user_rating": 7.6,
       "critic_score": 62,
       "us_rating": null,
       "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
@@ -26,9 +26,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1300968,
       "watchmode_url": "https://www.watchmode.com/title/1830085/",
       "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop_path": "/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg"
     },
     {
       "id": 1869118,
@@ -101,6 +101,29 @@ window.HYPE_MOVIES={
       "backdrop_path": "/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg"
+    },
+    {
+      "id": 1729065,
+      "title": "Street Fighter",
+      "year": 2026,
+      "release_date": "2026-10-13",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "runtime_minutes": 120,
+      "user_rating": 6.2,
+      "critic_score": 43,
+      "us_rating": "PG-13",
+      "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
+      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
+      "imdb_id": "tt27419420",
+      "tmdb_id": 1153576,
+      "watchmode_url": "https://www.watchmode.com/title/1729065/",
+      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
     },
     {
       "id": 1629686,
@@ -221,29 +244,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
     },
     {
-      "id": 1729065,
-      "title": "Street Fighter",
-      "year": 2026,
-      "release_date": "2026-10-13",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 120,
-      "user_rating": 6.2,
-      "critic_score": 43,
-      "us_rating": "PG-13",
-      "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
-      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
-      "imdb_id": "tt27419420",
-      "tmdb_id": 1153576,
-      "watchmode_url": "https://www.watchmode.com/title/1729065/",
-      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
-    },
-    {
       "id": 1914790,
       "title": "Other Mommy",
       "year": 2026,
@@ -264,6 +264,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg"
+    },
+    {
+      "id": 11012885,
+      "title": "Apocalypse Z: New World",
+      "year": 2026,
+      "release_date": "2026-10-09",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Horror"
+      ],
+      "runtime_minutes": 96,
+      "user_rating": 5.3,
+      "critic_score": null,
+      "us_rating": "R",
+      "plot": "After a virus outbreak leaves the Canary Islands as Europe’s last refuge, a special mission heads to the mainland for vital supplies. A man with questionable intentions joins the team, and the operation becomes a struggle to survive amid infected hordes and divided loyalties.",
+      "trailer": "https://www.youtube.com/watch?v=BIEzwpyawtw",
+      "imdb_id": "tt37522541",
+      "tmdb_id": 1507696,
+      "watchmode_url": "https://www.watchmode.com/title/11012885/",
+      "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+      "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
     },
     {
       "id": 1790869,
@@ -290,29 +314,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg"
     },
     {
-      "id": 11042565,
-      "title": "Guarding Stars",
-      "year": 2026,
-      "release_date": "2026-11-18",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 6.3,
-      "critic_score": 72,
-      "us_rating": "PG-13",
-      "plot": "A no-nonsense bodyguard is assigned to protect a charming action star over the holidays. Sparks fly, secrets unravel, and Christmas becomes more complicated.",
-      "trailer": "https://www.youtube.com/watch?v=mFvtVPMa5ak",
-      "imdb_id": "tt6611324",
-      "tmdb_id": 1551025,
-      "watchmode_url": "https://www.watchmode.com/title/11042565/",
-      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg"
-    },
-    {
       "id": 11074119,
       "title": "Steps",
       "year": 2026,
@@ -325,7 +326,7 @@ window.HYPE_MOVIES={
         "Fantasy"
       ],
       "runtime_minutes": 107,
-      "user_rating": 6.9,
+      "user_rating": 7,
       "critic_score": 67,
       "us_rating": null,
       "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
@@ -362,6 +363,30 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
     },
     {
+      "id": 1914859,
+      "title": "Clayface",
+      "year": 2026,
+      "release_date": "2026-10-19",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 109,
+      "user_rating": 7.7,
+      "critic_score": 68,
+      "us_rating": null,
+      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
+      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
+      "imdb_id": "tt34890576",
+      "tmdb_id": 1400940,
+      "watchmode_url": "https://www.watchmode.com/title/1914859/",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+    },
+    {
       "id": 1993590,
       "title": "The Hunchback, Soul of Paris",
       "year": 2026,
@@ -378,34 +403,10 @@ window.HYPE_MOVIES={
       "imdb_id": "tt37267166",
       "tmdb_id": 1480665,
       "watchmode_url": "https://www.watchmode.com/title/1993590/",
-      "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "poster_path": "/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
       "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
-    },
-    {
-      "id": 11012885,
-      "title": "Apocalypse Z: New World",
-      "year": 2026,
-      "release_date": "2026-10-09",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Horror"
-      ],
-      "runtime_minutes": 96,
-      "user_rating": 5.3,
-      "critic_score": null,
-      "us_rating": "R",
-      "plot": "After a virus outbreak leaves the Canary Islands as Europe’s last refuge, a special mission heads to the mainland for vital supplies. A man with questionable intentions joins the team, and the operation becomes a struggle to survive amid infected hordes and divided loyalties.",
-      "trailer": "https://www.youtube.com/watch?v=BIEzwpyawtw",
-      "imdb_id": "tt37522541",
-      "tmdb_id": 1507696,
-      "watchmode_url": "https://www.watchmode.com/title/11012885/",
-      "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
     },
     {
       "id": 1815998,
@@ -458,8 +459,8 @@ window.HYPE_MOVIES={
       "year": 2026,
       "release_date": "2026-11-25",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Fantasy",
         "Family",
         "Comedy"
@@ -547,9 +548,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 940009,
       "watchmode_url": "https://www.watchmode.com/title/1901213/",
       "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_path": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
     },
     {
       "id": 1973932,
@@ -561,7 +562,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 127,
-      "user_rating": 7,
+      "user_rating": 6.9,
       "critic_score": null,
       "us_rating": null,
       "plot": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
@@ -653,7 +654,7 @@ window.HYPE_MOVIES={
         "Comedy"
       ],
       "runtime_minutes": 103,
-      "user_rating": 6.1,
+      "user_rating": 6,
       "critic_score": null,
       "us_rating": null,
       "plot": "In Oslo, Thea and Matteo are awaiting the birth of their child. Meanwhile, in Mumbai, Charles asks Greta to marry him in public. Seven years later, in Rome, Matteo is playing tennis when Greta shows up for a match, dressed as a bride. For him it's love at first sight, but she's just married. Life goes on, yet Matteo cannot forget Greta. Seven years later, they meet again by chance; both are married and have children with other people. Love always brings them together at the wrong time. Loosely based on the short story collection \"Legami\" by Eshkol Nevo.",
@@ -708,9 +709,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1379537,
       "watchmode_url": "https://www.watchmode.com/title/1897880/",
       "poster_path": "/mEi0c3wUrjnekhv02RM1kEAC3Qc.jpg",
-      "backdrop_path": "/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "backdrop_path": "/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/mEi0c3wUrjnekhv02RM1kEAC3Qc.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg"
     },
     {
       "id": 1975495,
@@ -820,9 +821,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1421967,
       "watchmode_url": "https://www.watchmode.com/title/1937770/",
       "poster_path": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-      "backdrop_path": "/ll4RxoN4PxVWeOfqwa6VKdMPiO.jpg",
+      "backdrop_path": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ll4RxoN4PxVWeOfqwa6VKdMPiO.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg"
     },
     {
       "id": 11122954,
@@ -866,9 +867,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1391239,
       "watchmode_url": "https://www.watchmode.com/title/1897953/",
       "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "backdrop_path": "/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+      "backdrop_path": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg"
     },
     {
       "id": 11030005,
@@ -967,31 +968,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg"
     },
     {
-      "id": 178503,
-      "title": "Coco",
-      "year": 2017,
-      "release_date": "2017-10-27",
-      "genres": [
-        "Family",
-        "Animation",
-        "Music",
-        "Adventure"
-      ],
-      "runtime_minutes": 105,
-      "user_rating": 8.5,
-      "critic_score": 89,
-      "us_rating": "PG",
-      "plot": "Despite a generations-old family ban on music, a young boy dreams of becoming a musician. A mysterious turn of events takes him to the colorful Land of the Dead, where he joins a charming trickster on a journey to uncover the truth behind his family history.",
-      "trailer": "https://www.youtube.com/watch?v=Rvr68u6k5sI",
-      "imdb_id": "tt2380307",
-      "tmdb_id": 354912,
-      "watchmode_url": "https://www.watchmode.com/title/178503/",
-      "poster_path": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
-      "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg"
-    },
-    {
       "id": 1168153,
       "title": "Home Alone",
       "year": 1990,
@@ -1065,6 +1041,32 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
     },
     {
+      "id": 1785478,
+      "title": "Zootopia 2",
+      "year": 2025,
+      "release_date": "2025-11-26",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Mystery",
+        "Family"
+      ],
+      "runtime_minutes": 108,
+      "user_rating": 7.5,
+      "critic_score": 83,
+      "us_rating": "PG",
+      "plot": "After solving a major case, two rookie police partners pursue a new mystery when a snake’s arrival disrupts the animal metropolis. Their investigation takes them undercover into unfamiliar parts of town, testing their partnership along the way.",
+      "trailer": "https://www.youtube.com/watch?v=BjkIOU5PhyQ",
+      "imdb_id": "tt26443597",
+      "tmdb_id": 1084242,
+      "watchmode_url": "https://www.watchmode.com/title/1785478/",
+      "poster_path": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg"
+    },
+    {
       "id": 11074119,
       "title": "Steps",
       "year": 2026,
@@ -1077,7 +1079,7 @@ window.HYPE_MOVIES={
         "Fantasy"
       ],
       "runtime_minutes": 107,
-      "user_rating": 6.9,
+      "user_rating": 7,
       "critic_score": 67,
       "us_rating": null,
       "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
@@ -1096,8 +1098,8 @@ window.HYPE_MOVIES={
       "year": 2026,
       "release_date": "2026-11-25",
       "genres": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Fantasy",
         "Family",
         "Comedy"
