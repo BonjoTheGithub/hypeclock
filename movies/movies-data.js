@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-08T00:02:14.875Z",
+  "generated_at": "2026-12-08T22:04:21.182Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 54,
   "tmdb_requests_this_refresh": 47,
@@ -56,30 +56,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
-      "id": 1914859,
-      "title": "Clayface",
-      "year": 2026,
-      "release_date": "2026-10-19",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 7.6,
-      "critic_score": 68,
-      "us_rating": null,
-      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
-      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
-      "imdb_id": "tt34890576",
-      "tmdb_id": 1400940,
-      "watchmode_url": "https://www.watchmode.com/title/1914859/",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
-    },
-    {
       "id": 1773876,
       "title": "Spider-Man: Brand New Day",
       "year": 2026,
@@ -105,14 +81,14 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1830264,
-      "title": "2 Aile Arasinda",
+      "title": "Between 2 Families",
       "year": 2026,
       "release_date": "2026-12-03",
       "genres": [
         "Comedy"
       ],
       "runtime_minutes": 137,
-      "user_rating": 6.3,
+      "user_rating": 6,
       "critic_score": null,
       "us_rating": null,
       "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
@@ -150,6 +126,30 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
     },
     {
+      "id": 1914859,
+      "title": "Clayface",
+      "year": 2026,
+      "release_date": "2026-10-19",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 109,
+      "user_rating": 7.6,
+      "critic_score": 68,
+      "us_rating": null,
+      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
+      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
+      "imdb_id": "tt34890576",
+      "tmdb_id": 1400940,
+      "watchmode_url": "https://www.watchmode.com/title/1914859/",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+    },
+    {
       "id": 11229535,
       "title": "You Can See Everything",
       "year": 2026,
@@ -180,7 +180,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 106,
-      "user_rating": 6.6,
+      "user_rating": 6.5,
       "critic_score": 67,
       "us_rating": "PG-13",
       "plot": "After his father dies, a diver searches off the California coast for his remains and is swallowed by a massive sperm whale. With only an hour of oxygen, he must draw on lessons from his father as he struggles to escape.",
@@ -251,7 +251,7 @@ window.HYPE_MOVIES={
         "Action"
       ],
       "runtime_minutes": 149,
-      "user_rating": 7.4,
+      "user_rating": 7.3,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A police officer is drawn out of retirement when a new case resembles one he closed years earlier. Working with a chaotic, troublesome team, he must solve the case as their investigation takes unpredictable turns.",
@@ -300,7 +300,7 @@ window.HYPE_MOVIES={
         "War"
       ],
       "runtime_minutes": 97,
-      "user_rating": 5.2,
+      "user_rating": 5.1,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "As NATO forces withdraw from Afghanistan, Hungarian soldiers undertake an evacuation operation to bring 540 people, including 180 children, to safety. This movie is based on a true story and is set to arrive in Fall 2025.",
@@ -333,9 +333,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1423191,
       "watchmode_url": "https://www.watchmode.com/title/1939424/",
       "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "backdrop_path": "/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg"
     },
     {
       "id": 1644435,
@@ -542,7 +542,7 @@ window.HYPE_MOVIES={
       "user_rating": 7.6,
       "critic_score": null,
       "us_rating": null,
-      "plot": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+      "plot": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
       "trailer": "https://www.youtube.com/watch?v=clyzHmBx43E",
       "imdb_id": "tt34718200",
       "tmdb_id": 1391239,
@@ -644,30 +644,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/urCuGTKuKxMCwyyq8hRwxEZmm5I.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg"
-    },
-    {
-      "id": 1966613,
-      "title": "In Waves",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Animation",
-        "Romance",
-        "Drama"
-      ],
-      "runtime_minutes": 91,
-      "user_rating": 7.5,
-      "critic_score": null,
-      "us_rating": "PG-13",
-      "plot": "In Los Angeles, a shy teenager who loves skateboarding and drawing meets a young woman passionate about surfing. As they fall in love and discover a shared connection to the ocean, they face adversity together.",
-      "trailer": "https://www.youtube.com/watch?v=pzg0OkKku2M",
-      "imdb_id": "tt27672817",
-      "tmdb_id": 947502,
-      "watchmode_url": "https://www.watchmode.com/title/1966613/",
-      "poster_path": "/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
-      "backdrop_path": "/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/w0NT4cX6nwFeOXnfyTO193phWdR.jpg"
     },
     {
       "id": 1988754,
@@ -848,7 +824,7 @@ window.HYPE_MOVIES={
       "critic_score": null,
       "us_rating": null,
       "plot": "After losing his father, a young man finds unfinished scripts and a handkerchief bearing the name “Billy Knight.” Drawn into a search for the mysterious, reclusive figure, he ventures through Hollywood while confronting grief, creative ambition, and the tension between imagined worlds and everyday life.",
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=u7LPjmId2ZM",
       "imdb_id": "tt22379462",
       "tmdb_id": 1029639,
       "watchmode_url": "https://www.watchmode.com/title/1704104/",
@@ -948,6 +924,28 @@ window.HYPE_MOVIES={
       "backdrop_path": "/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/7dQh9G8PTx6vhRxioseqDUDHuwP.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg"
+    },
+    {
+      "id": 1866679,
+      "title": "A Girl Unknown",
+      "year": 2025,
+      "release_date": "2027-01-27",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 125,
+      "user_rating": 7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Passed between three families from childhood to young adulthood, a Chinese girl is given new names and identities each time. As she grows up, she searches for belonging and the chance to love while trying to reconcile her past with an uncertain future.",
+      "trailer": null,
+      "imdb_id": "tt32459280",
+      "tmdb_id": 1364629,
+      "watchmode_url": "https://www.watchmode.com/title/1866679/",
+      "poster_path": "/5A1dG9Plbr5OkSNVrZqRsDKeoc5.jpg",
+      "backdrop_path": "/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5A1dG9Plbr5OkSNVrZqRsDKeoc5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg"
     }
   ],
   "kids": [
