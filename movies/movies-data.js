@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-06T18:52:30.530Z",
+  "generated_at": "2026-12-08T00:02:14.875Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 54,
   "tmdb_requests_this_refresh": 47,
@@ -29,6 +29,31 @@ window.HYPE_MOVIES={
       "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+    },
+    {
+      "id": 1718228,
+      "title": "The Man with the Bag",
+      "year": 2026,
+      "release_date": "2026-12-02",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "runtime_minutes": 114,
+      "user_rating": 5.9,
+      "critic_score": 29,
+      "us_rating": "PG",
+      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "imdb_id": "tt16995302",
+      "tmdb_id": 1137888,
+      "watchmode_url": "https://www.watchmode.com/title/1718228/",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
       "id": 1914859,
@@ -80,14 +105,14 @@ window.HYPE_MOVIES={
     },
     {
       "id": 1830264,
-      "title": "Between 2 Families",
+      "title": "2 Aile Arasinda",
       "year": 2026,
       "release_date": "2026-12-03",
       "genres": [
         "Comedy"
       ],
       "runtime_minutes": 137,
-      "user_rating": 4.7,
+      "user_rating": 6.3,
       "critic_score": null,
       "us_rating": null,
       "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
@@ -99,31 +124,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
-    },
-    {
-      "id": 1718228,
-      "title": "The Man with the Bag",
-      "year": 2026,
-      "release_date": "2026-12-02",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 114,
-      "user_rating": 5.9,
-      "critic_score": 30,
-      "us_rating": "PG",
-      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "imdb_id": "tt16995302",
-      "tmdb_id": 1137888,
-      "watchmode_url": "https://www.watchmode.com/title/1718228/",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg"
     },
     {
       "id": 1869118,
@@ -172,29 +172,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
-      "id": 1927112,
-      "title": "Heart of the Beast",
-      "year": 2026,
-      "release_date": "2026-09-23",
-      "genres": [
-        "Adventure",
-        "Thriller"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.3,
-      "critic_score": 75,
-      "us_rating": null,
-      "plot": "After a plane crash, a Special Forces officer and his combat dog are stranded in the Alaskan wilderness. They must face the elements together in a fight to survive.",
-      "trailer": "https://www.youtube.com/watch?v=JFQcDFhNh4o",
-      "imdb_id": "tt7526136",
-      "tmdb_id": 1263337,
-      "watchmode_url": "https://www.watchmode.com/title/1927112/",
-      "poster_path": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-      "backdrop_path": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg"
-    },
-    {
       "id": 1798840,
       "title": "Whalefall",
       "year": 2026,
@@ -235,9 +212,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1153576,
       "watchmode_url": "https://www.watchmode.com/title/1729065/",
       "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "backdrop_path": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg"
     },
     {
       "id": 1168153,
@@ -261,30 +238,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
-    },
-    {
-      "id": 11012885,
-      "title": "Apocalypse Z: New World",
-      "year": 2026,
-      "release_date": "2026-10-09",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Horror"
-      ],
-      "runtime_minutes": 96,
-      "user_rating": 5.3,
-      "critic_score": null,
-      "us_rating": "R",
-      "plot": "After a virus outbreak leaves the Canary Islands as Europe’s last refuge, a special mission heads to the mainland for vital supplies. A man with questionable intentions joins the team, and the operation becomes a struggle to survive amid infected hordes and divided loyalties.",
-      "trailer": "https://www.youtube.com/watch?v=BIEzwpyawtw",
-      "imdb_id": "tt37522541",
-      "tmdb_id": 1507696,
-      "watchmode_url": "https://www.watchmode.com/title/11012885/",
-      "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg"
     },
     {
       "id": 1929440,
@@ -347,7 +300,7 @@ window.HYPE_MOVIES={
         "War"
       ],
       "runtime_minutes": 97,
-      "user_rating": 5.1,
+      "user_rating": 5.2,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "As NATO forces withdraw from Afghanistan, Hungarian soldiers undertake an evacuation operation to bring 540 people, including 180 children, to safety. This movie is based on a true story and is set to arrive in Fall 2025.",
@@ -356,9 +309,103 @@ window.HYPE_MOVIES={
       "tmdb_id": 1481600,
       "watchmode_url": "https://www.watchmode.com/title/11039548/",
       "poster_path": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "backdrop_path": "/os4TX2ue0YpIcPFmA7z0gsQI7Mq.jpg",
+      "backdrop_path": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/os4TX2ue0YpIcPFmA7z0gsQI7Mq.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
+    },
+    {
+      "id": 1939424,
+      "title": "Resident Evil",
+      "year": 2026,
+      "release_date": "2026-09-16",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 94,
+      "user_rating": 7.6,
+      "critic_score": 88,
+      "us_rating": null,
+      "plot": "A medical courier is caught in a horrifying outbreak during one chaotic night and must fight to survive.",
+      "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
+      "imdb_id": "tt35538033",
+      "tmdb_id": 1423191,
+      "watchmode_url": "https://www.watchmode.com/title/1939424/",
+      "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
+    },
+    {
+      "id": 1644435,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "release_date": "2024-02-27",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 167,
+      "user_rating": 8.5,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "A young heir joins a desert people as he pursues revenge against those who destroyed his family. As he faces a choice between love and the fate of the universe, he seeks to avert a future he alone can foresee.",
+      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
+      "imdb_id": "tt15239678",
+      "tmdb_id": 693134,
+      "watchmode_url": "https://www.watchmode.com/title/1644435/",
+      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+    },
+    {
+      "id": 1927112,
+      "title": "Heart of the Beast",
+      "year": 2026,
+      "release_date": "2026-09-23",
+      "genres": [
+        "Adventure",
+        "Thriller"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.3,
+      "critic_score": 75,
+      "us_rating": null,
+      "plot": "After a plane crash, a Special Forces officer and his combat dog are stranded in the Alaskan wilderness. They must face the elements together in a fight to survive.",
+      "trailer": "https://www.youtube.com/watch?v=JFQcDFhNh4o",
+      "imdb_id": "tt7526136",
+      "tmdb_id": 1263337,
+      "watchmode_url": "https://www.watchmode.com/title/1927112/",
+      "poster_path": "/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "backdrop_path": "/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg"
+    },
+    {
+      "id": 1706207,
+      "title": "Hope",
+      "year": 2026,
+      "release_date": "2026-07-15",
+      "genres": [
+        "Science Fiction",
+        "Mystery",
+        "Action"
+      ],
+      "runtime_minutes": 157,
+      "user_rating": 6.7,
+      "critic_score": 73,
+      "us_rating": null,
+      "plot": "In a remote South Korean village, local police investigate a mysterious creature causing havoc in the community. As events escalate, confusion and human conflict deepen the danger.",
+      "trailer": "https://www.youtube.com/watch?v=ODnHr2Emnf0",
+      "imdb_id": "tt27369017",
+      "tmdb_id": 1058424,
+      "watchmode_url": "https://www.watchmode.com/title/1706207/",
+      "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+      "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
     },
     {
       "id": 11074119,
@@ -387,53 +434,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
     },
     {
-      "id": 1939424,
-      "title": "Resident Evil",
-      "year": 2026,
-      "release_date": "2026-09-16",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 94,
-      "user_rating": 7.6,
-      "critic_score": 88,
-      "us_rating": null,
-      "plot": "A medical courier is caught in a horrifying outbreak during one chaotic night and must fight to survive.",
-      "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
-      "imdb_id": "tt35538033",
-      "tmdb_id": 1423191,
-      "watchmode_url": "https://www.watchmode.com/title/1939424/",
-      "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_path": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg"
-    },
-    {
-      "id": 1644435,
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "release_date": "2024-02-27",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 167,
-      "user_rating": 8.5,
-      "critic_score": 86,
-      "us_rating": "PG-13",
-      "plot": "A young heir joins a desert people as he pursues revenge against those who destroyed his family. As he faces a choice between love and the fate of the universe, he seeks to avert a future he alone can foresee.",
-      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
-      "imdb_id": "tt15239678",
-      "tmdb_id": 693134,
-      "watchmode_url": "https://www.watchmode.com/title/1644435/",
-      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
-    },
-    {
       "id": 11033933,
       "title": "Hexed",
       "year": 2026,
@@ -447,7 +447,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 103,
       "user_rating": 6.8,
-      "critic_score": 62,
+      "critic_score": 63,
       "us_rating": null,
       "plot": "An impulsive teenage girl discovers magical abilities that take her from suburbia into a vast witch realm. There, she must work with her cautious mother as they explore family mysteries with far-reaching consequences for witches.",
       "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
@@ -469,7 +469,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 91,
-      "user_rating": 2.6,
+      "user_rating": 2.7,
       "critic_score": 5,
       "us_rating": "PG-13",
       "plot": "A Homeland Security analyst uses a mass surveillance program to monitor potential threats. When an attack by an unknown entity begins, he starts questioning whether the government is concealing information from him and the rest of the world.",
@@ -884,18 +884,18 @@ window.HYPE_MOVIES={
     {
       "id": 11022309,
       "title": "River",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
         "Thriller"
       ],
       "runtime_minutes": 93,
-      "user_rating": 6.7,
+      "user_rating": 6.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "After becoming stranded in a boat on a country river, three siblings are stalked by a mysterious, faceless killer. As they remain trapped on the water, they must confront the danger surrounding them while searching for a way to survive and escape.",
-      "trailer": "https://www.youtube.com/watch?v=ox8lEnsxDag",
+      "trailer": "https://www.youtube.com/watch?v=KsIH4VIRoB4",
       "imdb_id": "tt33085567",
       "tmdb_id": 1520592,
       "watchmode_url": "https://www.watchmode.com/title/11022309/",
@@ -1139,7 +1139,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 103,
       "user_rating": 6.8,
-      "critic_score": 62,
+      "critic_score": 63,
       "us_rating": null,
       "plot": "An impulsive teenage girl discovers magical abilities that take her from suburbia into a vast witch realm. There, she must work with her cautious mother as they explore family mysteries with far-reaching consequences for witches.",
       "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
