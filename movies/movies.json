@@ -1,7 +1,7 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-08T22:04:21.182Z",
+  "generated_at": "2026-12-10T01:06:39.990Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 54,
   "tmdb_requests_this_refresh": 47,
@@ -31,29 +31,28 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
     },
     {
-      "id": 1718228,
-      "title": "The Man with the Bag",
+      "id": 1869118,
+      "title": "The Odyssey",
       "year": 2026,
-      "release_date": "2026-12-02",
+      "release_date": "2026-07-15",
       "genres": [
-        "Family",
-        "Comedy",
+        "Adventure",
         "Action",
         "Fantasy"
       ],
-      "runtime_minutes": 114,
-      "user_rating": 5.9,
-      "critic_score": 29,
-      "us_rating": "PG",
-      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "imdb_id": "tt16995302",
-      "tmdb_id": 1137888,
-      "watchmode_url": "https://www.watchmode.com/title/1718228/",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
+      "runtime_minutes": 173,
+      "user_rating": 8.5,
+      "critic_score": 91,
+      "us_rating": "R",
+      "plot": "After the Trojan War, a king sets out on a long and dangerous journey home. He must contend with divine forces, mythological creatures, and trials that test his ingenuity and humanity.",
+      "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+      "imdb_id": "tt33764258",
+      "tmdb_id": 1368337,
+      "watchmode_url": "https://www.watchmode.com/title/1869118/",
+      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
     },
     {
       "id": 1773876,
@@ -102,28 +101,51 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
     },
     {
-      "id": 1869118,
-      "title": "The Odyssey",
+      "id": 1718228,
+      "title": "The Man with the Bag",
       "year": 2026,
-      "release_date": "2026-07-15",
+      "release_date": "2026-12-02",
       "genres": [
-        "Adventure",
+        "Family",
+        "Comedy",
         "Action",
         "Fantasy"
       ],
-      "runtime_minutes": 173,
-      "user_rating": 8.5,
-      "critic_score": 91,
-      "us_rating": "R",
-      "plot": "After the Trojan War, a king sets out on a long and dangerous journey home. He must contend with divine forces, mythological creatures, and trials that test his ingenuity and humanity.",
-      "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
-      "imdb_id": "tt33764258",
-      "tmdb_id": 1368337,
-      "watchmode_url": "https://www.watchmode.com/title/1869118/",
-      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
+      "runtime_minutes": 114,
+      "user_rating": 5.9,
+      "critic_score": 29,
+      "us_rating": "PG",
+      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "imdb_id": "tt16995302",
+      "tmdb_id": 1137888,
+      "watchmode_url": "https://www.watchmode.com/title/1718228/",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
+    },
+    {
+      "id": 11229535,
+      "title": "You Can See Everything",
+      "year": 2026,
+      "release_date": "2026-10-16",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime_minutes": 175,
+      "user_rating": 8.6,
+      "critic_score": 97,
+      "us_rating": null,
+      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
+      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
+      "imdb_id": "tt45368240",
+      "tmdb_id": 1765072,
+      "watchmode_url": "https://www.watchmode.com/title/11229535/",
+      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
       "id": 1914859,
@@ -148,28 +170,6 @@
       "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
-    },
-    {
-      "id": 11229535,
-      "title": "You Can See Everything",
-      "year": 2026,
-      "release_date": "2026-10-16",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime_minutes": 175,
-      "user_rating": 8.6,
-      "critic_score": 97,
-      "us_rating": null,
-      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
-      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
-      "imdb_id": "tt45368240",
-      "tmdb_id": 1765072,
-      "watchmode_url": "https://www.watchmode.com/title/11229535/",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
       "id": 1798840,
@@ -203,7 +203,7 @@
         "Fantasy"
       ],
       "runtime_minutes": 120,
-      "user_rating": 6.1,
+      "user_rating": 6,
       "critic_score": 43,
       "us_rating": "PG-13",
       "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
@@ -212,9 +212,9 @@
       "tmdb_id": 1153576,
       "watchmode_url": "https://www.watchmode.com/title/1729065/",
       "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
     },
     {
       "id": 1168153,
@@ -255,7 +255,7 @@
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A police officer is drawn out of retirement when a new case resembles one he closed years earlier. Working with a chaotic, troublesome team, he must solve the case as their investigation takes unpredictable turns.",
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=1Zydh3CSMYA",
       "imdb_id": "tt38192494",
       "tmdb_id": 1402181,
       "watchmode_url": "https://www.watchmode.com/title/1929440/",
@@ -263,30 +263,6 @@
       "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
-    },
-    {
-      "id": 1425737,
-      "title": "The Vanished",
-      "year": 2018,
-      "release_date": "2018-03-07",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Mystery"
-      ],
-      "runtime_minutes": 101,
-      "user_rating": 6.8,
-      "critic_score": 81,
-      "us_rating": null,
-      "plot": "A detective investigates the disappearance of a woman’s corpse from a morgue and tries to uncover what caused her death.",
-      "trailer": "https://www.youtube.com/watch?v=6Ed2KEaPLk8",
-      "imdb_id": "tt6955298",
-      "tmdb_id": 509467,
-      "watchmode_url": "https://www.watchmode.com/title/1425737/",
-      "poster_path": "/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg",
-      "backdrop_path": "/z3OgVzd06puEx9KD68T5zzFTrdt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/z3OgVzd06puEx9KD68T5zzFTrdt.jpg"
     },
     {
       "id": 11039548,
@@ -336,6 +312,29 @@
       "backdrop_path": "/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg"
+    },
+    {
+      "id": 1611652,
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "release_date": "2026-03-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 157,
+      "user_rating": 8.4,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
+      "trailer": "https://www.youtube.com/watch?v=P0XN3-n-2Lo",
+      "imdb_id": "tt12042730",
+      "tmdb_id": 687163,
+      "watchmode_url": "https://www.watchmode.com/title/1611652/",
+      "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
     },
     {
       "id": 1644435,
@@ -434,6 +433,30 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
     },
     {
+      "id": 1951963,
+      "title": "How to Rob a Bank",
+      "year": 2026,
+      "release_date": "2026-11-10",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 122,
+      "user_rating": 6.7,
+      "critic_score": 46,
+      "us_rating": "R",
+      "plot": "A social media-savvy crew broadcasts a series of daring bank robberies, drawing the attention of a veteran federal agent and a brilliant software engineer. As the unlikely pair closes in, the criminals attempt an increasingly ambitious heist while their online fame raises the stakes.",
+      "trailer": "https://www.youtube.com/watch?v=ORxw68y3lyw",
+      "imdb_id": "tt35866986",
+      "tmdb_id": 1437511,
+      "watchmode_url": "https://www.watchmode.com/title/1951963/",
+      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
+    },
+    {
       "id": 11033933,
       "title": "Hexed",
       "year": 2026,
@@ -458,76 +481,9 @@
       "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-    },
-    {
-      "id": 1700278,
-      "title": "War of the Worlds",
-      "year": 2025,
-      "release_date": "2025-07-29",
-      "genres": [
-        "Science Fiction",
-        "Thriller"
-      ],
-      "runtime_minutes": 91,
-      "user_rating": 2.7,
-      "critic_score": 5,
-      "us_rating": "PG-13",
-      "plot": "A Homeland Security analyst uses a mass surveillance program to monitor potential threats. When an attack by an unknown entity begins, he starts questioning whether the government is concealing information from him and the rest of the world.",
-      "trailer": "https://www.youtube.com/watch?v=d9erkpdh5o0",
-      "imdb_id": "tt13186306",
-      "tmdb_id": 755898,
-      "watchmode_url": "https://www.watchmode.com/title/1700278/",
-      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
     }
   ],
   "upcoming": [
-    {
-      "id": 1937770,
-      "title": "Violette",
-      "year": 2026,
-      "release_date": "2026-12-09",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 132,
-      "user_rating": 7.4,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Violette Toussaint, a cemetery caretaker in a small town in Burgundy, is a unique observer and a compassionate listener. Her peaceful life is filled by conversations with quirky cemetery workers and the many visitors who share their stories of love, loss, and life. However, her routine is disrupted when a local police chief arrives at her door with an unusual request. As they grow closer, Violette comes to understand that the truth behind long-buried mysteries in her past must be uncovered if she wants to take another chance on life and, against all odds, love.",
-      "trailer": "https://www.youtube.com/watch?v=ibCmP-OqBdQ",
-      "imdb_id": "tt29122074",
-      "tmdb_id": 1421967,
-      "watchmode_url": "https://www.watchmode.com/title/1937770/",
-      "poster_path": "/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-      "backdrop_path": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/nZA3tHRA40ZeV33g7JuqaqW04Vm.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/oRUgzet7d766zTfYZBSjrI3Op59.jpg"
-    },
-    {
-      "id": 11122954,
-      "title": "Rehearsals for a Revolution",
-      "year": 2026,
-      "release_date": "2026-12-09",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime_minutes": 101,
-      "user_rating": 7.5,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Through portraits of relatives and mentors, a filmmaker traces a personal story alongside more than four decades of Iran’s history. Using family archives, home videos, protest footage, newspapers, and recorded voices, the film explores political repression, collective memory, resistance, and enduring hope for change.",
-      "trailer": "https://www.youtube.com/watch?v=oWofWD4gdbE",
-      "imdb_id": "tt41593500",
-      "tmdb_id": 1666864,
-      "watchmode_url": "https://www.watchmode.com/title/11122954/",
-      "poster_path": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
-      "backdrop_path": "/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg"
-    },
     {
       "id": 1897953,
       "title": "The Debut",
@@ -543,7 +499,7 @@
       "critic_score": null,
       "us_rating": null,
       "plot": "When Mona Friedman is cast in a big part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-      "trailer": "https://www.youtube.com/watch?v=clyzHmBx43E",
+      "trailer": "https://www.youtube.com/watch?v=lF9n06SMDPU",
       "imdb_id": "tt34718200",
       "tmdb_id": 1391239,
       "watchmode_url": "https://www.watchmode.com/title/1897953/",
@@ -608,7 +564,7 @@
         "History"
       ],
       "runtime_minutes": 113,
-      "user_rating": 6.7,
+      "user_rating": 6.8,
       "critic_score": null,
       "us_rating": null,
       "plot": "In 1960, a Cuban leader travels to New York to speak at the United Nations and accepts an invitation to stay in a Harlem hotel. As he settles in, government agencies and organized crime groups pursue plans to eliminate him, making his visit a tense clash of competing interests.",
@@ -876,9 +832,9 @@
       "tmdb_id": 1520592,
       "watchmode_url": "https://www.watchmode.com/title/11022309/",
       "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop_path": "/oQyaR5wnm2SpCniS5owtA9YLayq.jpg",
+      "backdrop_path": "/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/oQyaR5wnm2SpCniS5owtA9YLayq.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg"
     },
     {
       "id": 1821474,
@@ -926,6 +882,31 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg"
     },
     {
+      "id": 1958617,
+      "title": "Imposters",
+      "year": 2026,
+      "release_date": "2027-01-22",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 6.7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "After a couple’s baby is taken, a desperate mother discovers a mysterious way to bring him back. As her husband begins questioning what has returned, their fragile relationship is tested by an unsettling situation that blurs the line between the familiar and the strange.",
+      "trailer": "https://www.youtube.com/watch?v=vX5AkAPxO8k",
+      "imdb_id": "tt37340919",
+      "tmdb_id": 1439881,
+      "watchmode_url": "https://www.watchmode.com/title/1958617/",
+      "poster_path": "/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
+      "backdrop_path": "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg"
+    },
+    {
       "id": 1866679,
       "title": "A Girl Unknown",
       "year": 2025,
@@ -946,6 +927,30 @@
       "backdrop_path": "/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5A1dG9Plbr5OkSNVrZqRsDKeoc5.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/drxcijx3V0iaLIL4ibfRAi1wySQ.jpg"
+    },
+    {
+      "id": 11143942,
+      "title": "Titanic Ocean",
+      "year": 2026,
+      "release_date": "2027-01-28",
+      "genres": [
+        "Science Fiction",
+        "Fantasy",
+        "Drama"
+      ],
+      "runtime_minutes": 130,
+      "user_rating": 6,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A young girl in Japan trains to become a professional mermaid. After her coach saves her with a kiss of life, she discovers new desires and a mermaid voice, along with the devastating effects of her singing, leading her toward a confrontation with a distant world.",
+      "trailer": "https://www.youtube.com/watch?v=7rQnibjmPDc",
+      "imdb_id": "tt15437998",
+      "tmdb_id": 1000843,
+      "watchmode_url": "https://www.watchmode.com/title/11143942/",
+      "poster_path": "/1tv0zJ5fPtvll6VX1dZLtLTP7dJ.jpg",
+      "backdrop_path": "/nafaHRX4H386m7GXQYmt9wtDrFR.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1tv0zJ5fPtvll6VX1dZLtLTP7dJ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/nafaHRX4H386m7GXQYmt9wtDrFR.jpg"
     }
   ],
   "kids": [
