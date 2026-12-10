@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:22:07.563Z",
+  "generated_at": "2026-12-10T23:09:40.157Z",
   "games": [
     {
       "id": 644,
@@ -366,19 +366,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/dragon-ball-gekishin-squadra"
     },
     {
-      "id": 438,
-      "title": "Kards",
-      "thumbnail": "https://www.freetogame.com/g/438/thumbnail.jpg",
-      "short_description": "A free-to-play collectible World War II card game from developer 1939 Games.",
-      "game_url": "https://www.freetogame.com/open/kards",
-      "genre": "Card Game",
-      "platform": "PC (Windows)",
-      "publisher": "1939 Games",
-      "developer": "1939 Games",
-      "release_date": "2019-04-12",
-      "freetogame_profile_url": "https://www.freetogame.com/kards"
-    },
-    {
       "id": 365,
       "title": "Naruto Online",
       "thumbnail": "https://www.freetogame.com/g/365/thumbnail.jpg",
@@ -431,17 +418,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/elvenar"
     },
     {
-      "id": 620,
-      "title": "Hero Wars: Dominion Era",
-      "thumbnail": "https://www.freetogame.com/g/620/thumbnail.jpg",
-      "short_description": "A free-to-play fantasy MMORPG where players assemble teams of heroes to battle against powerful enemies.",
-      "game_url": "https://www.freetogame.com/open/hero-wars",
-      "genre": "MMORPG",
-      "platform": "Web Browser",
-      "publisher": "Nexters",
-      "developer": "Nexters",
-      "release_date": "2016-10-01",
-      "freetogame_profile_url": "https://www.freetogame.com/hero-wars"
+      "id": 438,
+      "title": "Kards",
+      "thumbnail": "https://www.freetogame.com/g/438/thumbnail.jpg",
+      "short_description": "A free-to-play collectible World War II card game from developer 1939 Games.",
+      "game_url": "https://www.freetogame.com/open/kards",
+      "genre": "Card Game",
+      "platform": "PC (Windows)",
+      "publisher": "1939 Games",
+      "developer": "1939 Games",
+      "release_date": "2019-04-12",
+      "freetogame_profile_url": "https://www.freetogame.com/kards"
     },
     {
       "id": 589,
@@ -483,17 +470,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/halo-infinite"
     },
     {
-      "id": 5,
-      "title": "Crossout",
-      "thumbnail": "https://www.freetogame.com/g/5/thumbnail.jpg",
-      "short_description": "A post-apocalyptic MMO vehicle combat game! ",
-      "game_url": "https://www.freetogame.com/open/crossout",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "Targem",
-      "developer": "Gaijin",
-      "release_date": "2017-05-30",
-      "freetogame_profile_url": "https://www.freetogame.com/crossout"
+      "id": 620,
+      "title": "Hero Wars: Dominion Era",
+      "thumbnail": "https://www.freetogame.com/g/620/thumbnail.jpg",
+      "short_description": "A free-to-play fantasy MMORPG where players assemble teams of heroes to battle against powerful enemies.",
+      "game_url": "https://www.freetogame.com/open/hero-wars",
+      "genre": "MMORPG",
+      "platform": "Web Browser",
+      "publisher": "Nexters",
+      "developer": "Nexters",
+      "release_date": "2016-10-01",
+      "freetogame_profile_url": "https://www.freetogame.com/hero-wars"
     },
     {
       "id": 575,
@@ -509,19 +496,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/one-punch-man-world"
     },
     {
-      "id": 20,
-      "title": "Splitgate",
-      "thumbnail": "https://www.freetogame.com/g/20/thumbnail.jpg",
-      "short_description": "A free-to-play multiplayer shooter developed and published by 1047 games. ",
-      "game_url": "https://www.freetogame.com/open/splitgate",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "1047 Games",
-      "developer": "1047 Games",
-      "release_date": "2019-05-22",
-      "freetogame_profile_url": "https://www.freetogame.com/splitgate"
-    },
-    {
       "id": 650,
       "title": "Tyr",
       "thumbnail": "https://www.freetogame.com/g/650/thumbnail.jpg",
@@ -533,45 +507,6 @@
       "developer": "Stoke Games",
       "release_date": "2026-09-02",
       "freetogame_profile_url": "https://www.freetogame.com/tyr"
-    },
-    {
-      "id": 614,
-      "title": "Dungeon Stalker",
-      "thumbnail": "https://www.freetogame.com/g/614/thumbnail.jpg",
-      "short_description": "A free-to-play dungeon crawler with survival elements.",
-      "game_url": "https://www.freetogame.com/open/dungeon-stalker",
-      "genre": "Dungeon Crawler",
-      "platform": "PC (Windows)",
-      "publisher": "OneUniverse",
-      "developer": "OneUniverse",
-      "release_date": "2025-08-13",
-      "freetogame_profile_url": "https://www.freetogame.com/dungeon-stalker"
-    },
-    {
-      "id": 601,
-      "title": "Delta Force",
-      "thumbnail": "https://www.freetogame.com/g/601/thumbnail.jpg",
-      "short_description": "A free-to-play team-based tactical shooter.",
-      "game_url": "https://www.freetogame.com/open/delta-force",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "TiMi Studio Group",
-      "developer": "Team Jade",
-      "release_date": "2024-12-04",
-      "freetogame_profile_url": "https://www.freetogame.com/delta-force"
-    },
-    {
-      "id": 24,
-      "title": "Counter-Strike 2",
-      "thumbnail": "https://www.freetogame.com/g/24/thumbnail.jpg",
-      "short_description": "The popular multiplayer shooter from Valve.",
-      "game_url": "https://www.freetogame.com/open/counter-strike-2",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "Valve",
-      "developer": "Valve",
-      "release_date": "2012-08-21",
-      "freetogame_profile_url": "https://www.freetogame.com/counter-strike-2"
     },
     {
       "id": 21,
@@ -587,6 +522,58 @@
       "freetogame_profile_url": "https://www.freetogame.com/destiny-2"
     },
     {
+      "id": 20,
+      "title": "Splitgate",
+      "thumbnail": "https://www.freetogame.com/g/20/thumbnail.jpg",
+      "short_description": "A free-to-play multiplayer shooter developed and published by 1047 games. ",
+      "game_url": "https://www.freetogame.com/open/splitgate",
+      "genre": "Shooter",
+      "platform": "PC (Windows)",
+      "publisher": "1047 Games",
+      "developer": "1047 Games",
+      "release_date": "2019-05-22",
+      "freetogame_profile_url": "https://www.freetogame.com/splitgate"
+    },
+    {
+      "id": 614,
+      "title": "Dungeon Stalker",
+      "thumbnail": "https://www.freetogame.com/g/614/thumbnail.jpg",
+      "short_description": "A free-to-play dungeon crawler with survival elements.",
+      "game_url": "https://www.freetogame.com/open/dungeon-stalker",
+      "genre": "Dungeon Crawler",
+      "platform": "PC (Windows)",
+      "publisher": "OneUniverse",
+      "developer": "OneUniverse",
+      "release_date": "2025-08-13",
+      "freetogame_profile_url": "https://www.freetogame.com/dungeon-stalker"
+    },
+    {
+      "id": 5,
+      "title": "Crossout",
+      "thumbnail": "https://www.freetogame.com/g/5/thumbnail.jpg",
+      "short_description": "A post-apocalyptic MMO vehicle combat game! ",
+      "game_url": "https://www.freetogame.com/open/crossout",
+      "genre": "Shooter",
+      "platform": "PC (Windows)",
+      "publisher": "Targem",
+      "developer": "Gaijin",
+      "release_date": "2017-05-30",
+      "freetogame_profile_url": "https://www.freetogame.com/crossout"
+    },
+    {
+      "id": 601,
+      "title": "Delta Force",
+      "thumbnail": "https://www.freetogame.com/g/601/thumbnail.jpg",
+      "short_description": "A free-to-play team-based tactical shooter.",
+      "game_url": "https://www.freetogame.com/open/delta-force",
+      "genre": "Shooter",
+      "platform": "PC (Windows)",
+      "publisher": "TiMi Studio Group",
+      "developer": "Team Jade",
+      "release_date": "2024-12-04",
+      "freetogame_profile_url": "https://www.freetogame.com/delta-force"
+    },
+    {
       "id": 623,
       "title": "Raven2",
       "thumbnail": "https://www.freetogame.com/g/623/thumbnail.jpg",
@@ -598,6 +585,19 @@
       "developer": "Netmarble",
       "release_date": "2025-10-22",
       "freetogame_profile_url": "https://www.freetogame.com/raven2"
+    },
+    {
+      "id": 24,
+      "title": "Counter-Strike 2",
+      "thumbnail": "https://www.freetogame.com/g/24/thumbnail.jpg",
+      "short_description": "The popular multiplayer shooter from Valve.",
+      "game_url": "https://www.freetogame.com/open/counter-strike-2",
+      "genre": "Shooter",
+      "platform": "PC (Windows)",
+      "publisher": "Valve",
+      "developer": "Valve",
+      "release_date": "2012-08-21",
+      "freetogame_profile_url": "https://www.freetogame.com/counter-strike-2"
     },
     {
       "id": 339,
@@ -613,6 +613,19 @@
       "freetogame_profile_url": "https://www.freetogame.com/tibia"
     },
     {
+      "id": 433,
+      "title": "RuneScape",
+      "thumbnail": "https://www.freetogame.com/g/433/thumbnail.jpg",
+      "short_description": "A popular 3D browser MMORPG boasting a huge player base and 15 years of content.",
+      "game_url": "https://www.freetogame.com/open/runescape",
+      "genre": "MMORPG",
+      "platform": "PC (Windows), Web Browser",
+      "publisher": "Jagex",
+      "developer": "Jagex",
+      "release_date": "2001-01-04",
+      "freetogame_profile_url": "https://www.freetogame.com/runescape"
+    },
+    {
       "id": 299,
       "title": "Combat Arms: Reloaded",
       "thumbnail": "https://www.freetogame.com/g/299/thumbnail.jpg",
@@ -626,30 +639,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/combat-arms"
     },
     {
-      "id": 560,
-      "title": "Palia",
-      "thumbnail": "https://www.freetogame.com/g/560/thumbnail.jpg",
-      "short_description": "A cozy MMO with homebuilding and some adventure.",
-      "game_url": "https://www.freetogame.com/open/palia",
-      "genre": "MMORPG",
+      "id": 454,
+      "title": "Magic: The Gathering Arena",
+      "thumbnail": "https://www.freetogame.com/g/454/thumbnail.jpg",
+      "short_description": "A free-to-play digital recreation of Wizards of the Coast's popular collectible card game.",
+      "game_url": "https://www.freetogame.com/open/mtg-arena",
+      "genre": "Card Game",
       "platform": "PC (Windows)",
-      "publisher": "Singularity Six",
-      "developer": "Singularity Six",
-      "release_date": "2023-08-10",
-      "freetogame_profile_url": "https://www.freetogame.com/palia"
-    },
-    {
-      "id": 433,
-      "title": "RuneScape",
-      "thumbnail": "https://www.freetogame.com/g/433/thumbnail.jpg",
-      "short_description": "A popular 3D browser MMORPG boasting a huge player base and 15 years of content.",
-      "game_url": "https://www.freetogame.com/open/runescape",
-      "genre": "MMORPG",
-      "platform": "PC (Windows), Web Browser",
-      "publisher": "Jagex",
-      "developer": "Jagex",
-      "release_date": "2001-01-04",
-      "freetogame_profile_url": "https://www.freetogame.com/runescape"
+      "publisher": "Wizards of the Coast",
+      "developer": "Wizards of the Coast",
+      "release_date": "2018-09-27",
+      "freetogame_profile_url": "https://www.freetogame.com/mtg-arena"
     },
     {
       "id": 474,
@@ -665,17 +665,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/rocket-league"
     },
     {
-      "id": 454,
-      "title": "Magic: The Gathering Arena",
-      "thumbnail": "https://www.freetogame.com/g/454/thumbnail.jpg",
-      "short_description": "A free-to-play digital recreation of Wizards of the Coast's popular collectible card game.",
-      "game_url": "https://www.freetogame.com/open/mtg-arena",
-      "genre": "Card Game",
+      "id": 560,
+      "title": "Palia",
+      "thumbnail": "https://www.freetogame.com/g/560/thumbnail.jpg",
+      "short_description": "A cozy MMO with homebuilding and some adventure.",
+      "game_url": "https://www.freetogame.com/open/palia",
+      "genre": "MMORPG",
       "platform": "PC (Windows)",
-      "publisher": "Wizards of the Coast",
-      "developer": "Wizards of the Coast",
-      "release_date": "2018-09-27",
-      "freetogame_profile_url": "https://www.freetogame.com/mtg-arena"
+      "publisher": "Singularity Six",
+      "developer": "Singularity Six",
+      "release_date": "2023-08-10",
+      "freetogame_profile_url": "https://www.freetogame.com/palia"
     },
     {
       "id": 617,
@@ -717,17 +717,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/guild-wars-2"
     },
     {
-      "id": 511,
-      "title": "Phantasy Star Online 2 New Genesis",
-      "thumbnail": "https://www.freetogame.com/g/511/thumbnail.jpg",
-      "short_description": "The legacy of Phantasy Star Online 2 continues a thousand years later!",
-      "game_url": "https://www.freetogame.com/open/pso2-new-genesis",
+      "id": 11,
+      "title": "Neverwinter",
+      "thumbnail": "https://www.freetogame.com/g/11/thumbnail.jpg",
+      "short_description": "A free-to-play 3D action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game. ",
+      "game_url": "https://www.freetogame.com/open/neverwinter",
       "genre": "MMORPG",
       "platform": "PC (Windows)",
-      "publisher": "Sega",
-      "developer": "Sega",
-      "release_date": "2021-06-09",
-      "freetogame_profile_url": "https://www.freetogame.com/pso2-new-genesis"
+      "publisher": "Perfect World Entertainment",
+      "developer": "Cryptic Studios",
+      "release_date": "2013-12-06",
+      "freetogame_profile_url": "https://www.freetogame.com/neverwinter"
     },
     {
       "id": 207,
@@ -743,43 +743,43 @@
       "freetogame_profile_url": "https://www.freetogame.com/warface"
     },
     {
-      "id": 11,
-      "title": "Neverwinter",
-      "thumbnail": "https://www.freetogame.com/g/11/thumbnail.jpg",
-      "short_description": "A free-to-play 3D action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game. ",
-      "game_url": "https://www.freetogame.com/open/neverwinter",
+      "id": 511,
+      "title": "Phantasy Star Online 2 New Genesis",
+      "thumbnail": "https://www.freetogame.com/g/511/thumbnail.jpg",
+      "short_description": "The legacy of Phantasy Star Online 2 continues a thousand years later!",
+      "game_url": "https://www.freetogame.com/open/pso2-new-genesis",
       "genre": "MMORPG",
       "platform": "PC (Windows)",
-      "publisher": "Perfect World Entertainment",
-      "developer": "Cryptic Studios",
-      "release_date": "2013-12-06",
-      "freetogame_profile_url": "https://www.freetogame.com/neverwinter"
+      "publisher": "Sega",
+      "developer": "Sega",
+      "release_date": "2021-06-09",
+      "freetogame_profile_url": "https://www.freetogame.com/pso2-new-genesis"
     },
     {
-      "id": 149,
-      "title": "America’s Army: Proving Grounds",
-      "thumbnail": "https://www.freetogame.com/g/149/thumbnail.jpg",
-      "short_description": "Take a first person shooter, have the game developed by the U.S. Army and you’ve got America’s Army.",
-      "game_url": "https://www.freetogame.com/open/americas-army",
+      "id": 280,
+      "title": "WolfTeam",
+      "thumbnail": "https://www.freetogame.com/g/280/thumbnail.jpg",
+      "short_description": "A free to play MMOFPS with a twist.",
+      "game_url": "https://www.freetogame.com/open/wolfteam",
       "genre": "Shooter",
       "platform": "PC (Windows)",
-      "publisher": "U.S. Army",
-      "developer": "U.S. Army",
-      "release_date": "2015-10-01",
-      "freetogame_profile_url": "https://www.freetogame.com/americas-army"
+      "publisher": "Aeria Games",
+      "developer": "Softnyx",
+      "release_date": "2009-07-09",
+      "freetogame_profile_url": "https://www.freetogame.com/wolfteam"
     },
     {
-      "id": 521,
-      "title": "Diablo Immortal",
-      "thumbnail": "https://www.freetogame.com/g/521/thumbnail.jpg",
-      "short_description": "Built for mobile and also released on PC, Diablo Immortal fills in the gaps between Diablo II and III in an MMOARPG environment.",
-      "game_url": "https://www.freetogame.com/open/diablo-immortal",
-      "genre": "MMOARPG",
+      "id": 461,
+      "title": "Shop Titans",
+      "thumbnail": "https://www.freetogame.com/g/461/thumbnail.jpg",
+      "short_description": "A free-to-play RPG shopkeeper simulation game where you are responsible for designing and maintaining your own shop.",
+      "game_url": "https://www.freetogame.com/open/shop-titans",
+      "genre": "Strategy",
       "platform": "PC (Windows)",
-      "publisher": "Blizzard Entertainment",
-      "developer": "Blizzard Entertainment",
-      "release_date": "2022-06-02",
-      "freetogame_profile_url": "https://www.freetogame.com/diablo-immortal"
+      "publisher": "Kabam Games, Inc.",
+      "developer": "Kabam Games, Inc.",
+      "release_date": "2020-05-05",
+      "freetogame_profile_url": "https://www.freetogame.com/shop-titans"
     }
   ]
 }
