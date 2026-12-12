@@ -1,9 +1,9 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-11T03:51:09.772Z",
+  "generated_at": "2026-12-12T03:44:27.838Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 56,
+  "estimated_credits_this_refresh": 55,
   "tmdb_requests_this_refresh": 49,
   "popular": [
     {
@@ -26,9 +26,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1368337,
       "watchmode_url": "https://www.watchmode.com/title/1869118/",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
     },
     {
       "id": 1914859,
@@ -50,9 +50,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1400940,
       "watchmode_url": "https://www.watchmode.com/title/1914859/",
       "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     },
     {
       "id": 11039548,
@@ -138,7 +138,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 114,
       "user_rating": 5.8,
-      "critic_score": 29,
+      "critic_score": 32,
       "us_rating": "PG",
       "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
       "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
@@ -199,52 +199,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
-      "id": 1951963,
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "release_date": "2026-11-10",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime_minutes": 126,
-      "user_rating": 6.6,
-      "critic_score": 46,
-      "us_rating": "R",
-      "plot": "A social media-savvy crew broadcasts a series of daring bank robberies, drawing the attention of a veteran federal agent and a brilliant software engineer. As the unlikely pair closes in, the criminals attempt an increasingly ambitious heist while their online fame raises the stakes.",
-      "trailer": "https://www.youtube.com/watch?v=ORxw68y3lyw",
-      "imdb_id": "tt35866986",
-      "tmdb_id": 1437511,
-      "watchmode_url": "https://www.watchmode.com/title/1951963/",
-      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
-    },
-    {
-      "id": 1798840,
-      "title": "Whalefall",
-      "year": 2026,
-      "release_date": "2026-10-14",
-      "genres": [
-        "Thriller"
-      ],
-      "runtime_minutes": 106,
-      "user_rating": 6.5,
-      "critic_score": 67,
-      "us_rating": "PG-13",
-      "plot": "After his father dies, a diver searches off the California coast for his remains and is swallowed by a massive sperm whale. With only an hour of oxygen, he must draw on lessons from his father as he struggles to escape.",
-      "trailer": "https://www.youtube.com/watch?v=67ho3OxCmmM",
-      "imdb_id": "tt28535715",
-      "tmdb_id": 1255833,
-      "watchmode_url": "https://www.watchmode.com/title/1798840/",
-      "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
-    },
-    {
       "id": 1729065,
       "title": "Street Fighter",
       "year": 2026,
@@ -279,7 +233,7 @@ window.HYPE_MOVIES={
       "runtime_minutes": 103,
       "user_rating": 7.9,
       "critic_score": 65,
-      "us_rating": "PG",
+      "us_rating": null,
       "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
       "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
       "imdb_id": "tt0099785",
@@ -289,6 +243,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+    },
+    {
+      "id": 1951963,
+      "title": "How to Rob a Bank",
+      "year": 2026,
+      "release_date": "2026-11-10",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 126,
+      "user_rating": 6.5,
+      "critic_score": 46,
+      "us_rating": "R",
+      "plot": "A social media-savvy crew broadcasts a series of daring bank robberies, drawing the attention of a veteran federal agent and a brilliant software engineer. As the unlikely pair closes in, the criminals attempt an increasingly ambitious heist while their online fame raises the stakes.",
+      "trailer": "https://www.youtube.com/watch?v=ORxw68y3lyw",
+      "imdb_id": "tt35866986",
+      "tmdb_id": 1437511,
+      "watchmode_url": "https://www.watchmode.com/title/1951963/",
+      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
     },
     {
       "id": 1929440,
@@ -378,9 +356,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt45368240",
       "tmdb_id": 1765072,
       "watchmode_url": "https://www.watchmode.com/title/11229535/",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
@@ -407,28 +385,52 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg"
     },
     {
-      "id": 1706207,
-      "title": "Hope",
+      "id": 11074119,
+      "title": "Steps",
       "year": 2026,
-      "release_date": "2026-07-15",
+      "release_date": "2026-11-20",
       "genres": [
-        "Science Fiction",
-        "Mystery",
-        "Action"
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
       ],
-      "runtime_minutes": 157,
-      "user_rating": 6.7,
-      "critic_score": 73,
+      "runtime_minutes": 107,
+      "user_rating": 6.9,
+      "critic_score": 66,
       "us_rating": null,
-      "plot": "In a remote South Korean village, local police investigate a mysterious creature causing havoc in the community. As events escalate, confusion and human conflict deepen the danger.",
-      "trailer": "https://www.youtube.com/watch?v=ODnHr2Emnf0",
-      "imdb_id": "tt27369017",
-      "tmdb_id": 1058424,
-      "watchmode_url": "https://www.watchmode.com/title/1706207/",
-      "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg"
+      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
+      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
+      "imdb_id": "tt14413964",
+      "tmdb_id": 1595124,
+      "watchmode_url": "https://www.watchmode.com/title/11074119/",
+      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
+    },
+    {
+      "id": 1798840,
+      "title": "Whalefall",
+      "year": 2026,
+      "release_date": "2026-10-14",
+      "genres": [
+        "Thriller"
+      ],
+      "runtime_minutes": 106,
+      "user_rating": 6.5,
+      "critic_score": 67,
+      "us_rating": "PG-13",
+      "plot": "After his father dies, a diver searches off the California coast for his remains and is swallowed by a massive sperm whale. With only an hour of oxygen, he must draw on lessons from his father as he struggles to escape.",
+      "trailer": "https://www.youtube.com/watch?v=67ho3OxCmmM",
+      "imdb_id": "tt28535715",
+      "tmdb_id": 1255833,
+      "watchmode_url": "https://www.watchmode.com/title/1798840/",
+      "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
     },
     {
       "id": 1700278,
@@ -479,121 +481,6 @@ window.HYPE_MOVIES={
     }
   ],
   "upcoming": [
-    {
-      "id": 1870369,
-      "title": "Tender Loving Care",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "runtime_minutes": 108,
-      "user_rating": 7.4,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
-      "trailer": "https://www.youtube.com/watch?v=-CDgxJgiQY4",
-      "imdb_id": "tt35638092",
-      "tmdb_id": 1370191,
-      "watchmode_url": "https://www.watchmode.com/title/1870369/",
-      "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
-      "backdrop_path": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg"
-    },
-    {
-      "id": 1880530,
-      "title": "Killing Castro",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "runtime_minutes": 113,
-      "user_rating": 6.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "In 1960, a Cuban leader travels to New York to speak at the United Nations and accepts an invitation to stay in a Harlem hotel. As he settles in, government agencies and organized crime groups pursue plans to eliminate him, making his visit a tense clash of competing interests.",
-      "trailer": "https://www.youtube.com/watch?v=cal1RfsmHUI",
-      "imdb_id": "tt30057115",
-      "tmdb_id": 1213643,
-      "watchmode_url": "https://www.watchmode.com/title/1880530/",
-      "poster_path": "/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "backdrop_path": "/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ilTcnOBtYq5M7gMrVKvQHNitkOq.jpg"
-    },
-    {
-      "id": 1947461,
-      "title": "Straight Circle",
-      "year": 2025,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Comedy",
-        "War",
-        "Drama"
-      ],
-      "runtime_minutes": 108,
-      "user_rating": 7,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A pair of enemy soldiers stationed on a remote border in a vast featureless desert descend into a state of profound disorientation after forgetting which side of the border is which. As they grapple with their identities, loyalties, and the absurdity of their situation, their isolation slowly gives way to an unfathomable nightmare that will blur the line between friend and foe.",
-      "trailer": "https://www.youtube.com/watch?v=rv5FRyz3DXE",
-      "imdb_id": "tt29630535",
-      "tmdb_id": 1433601,
-      "watchmode_url": "https://www.watchmode.com/title/1947461/",
-      "poster_path": "/aFrrPS7RJHkY0l36P1gXir4bP6D.jpg",
-      "backdrop_path": "/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/aFrrPS7RJHkY0l36P1gXir4bP6D.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/cX7F226WqkQ7Ly2GHEdIuGaai0u.jpg"
-    },
-    {
-      "id": 1988754,
-      "title": "Bunker",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 118,
-      "user_rating": 6.1,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-      "trailer": "https://www.youtube.com/watch?v=fdkwGvMB5zQ",
-      "imdb_id": "tt36770512",
-      "tmdb_id": 1473784,
-      "watchmode_url": "https://www.watchmode.com/title/1988754/",
-      "poster_path": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-      "backdrop_path": "/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg"
-    },
-    {
-      "id": 11098952,
-      "title": "Clarissa",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 125,
-      "user_rating": 6.6,
-      "critic_score": 81,
-      "us_rating": null,
-      "plot": "A modern reimagining of Virginia Woolf’s novel, following a society woman in Lagos as she prepares to host a party. Over one night, she reunites with once-intimate friends from her youth, and their reflections stir memories of love, hidden desires, and lost hopes.",
-      "trailer": "https://www.youtube.com/watch?v=sJAqmdXaM8U",
-      "imdb_id": "tt33335610",
-      "tmdb_id": 1630464,
-      "watchmode_url": "https://www.watchmode.com/title/11098952/",
-      "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
-      "backdrop_path": "/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg"
-    },
     {
       "id": 1831459,
       "title": "Roma Elastica",
@@ -947,6 +834,123 @@ window.HYPE_MOVIES={
       "backdrop_path": "/j1GkbYR0qS3eI1RGsWfu4rSwQgk.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/cDG734ekorOc2xW55VxTbbuuUmW.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/j1GkbYR0qS3eI1RGsWfu4rSwQgk.jpg"
+    },
+    {
+      "id": 11016190,
+      "title": "Woman Unknown",
+      "year": 2026,
+      "release_date": "2027-02-04",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime_minutes": 124,
+      "user_rating": 7.1,
+      "critic_score": 79,
+      "us_rating": null,
+      "plot": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
+      "trailer": "https://www.youtube.com/watch?v=K1kH_VhDzCM",
+      "imdb_id": "tt34888026",
+      "tmdb_id": 1511780,
+      "watchmode_url": "https://www.watchmode.com/title/11016190/",
+      "poster_path": "/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+      "backdrop_path": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
+    },
+    {
+      "id": 1937795,
+      "title": "Fucktoys",
+      "year": 2025,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime_minutes": 106,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A young woman believes she’s under a curse and is told by multiple psychics that she can lift it by paying them $1,000. She dives into a chaotic, anything-goes fundraising trek through Trashtown, USA, facing unpredictable encounters that test her resolve and sense of reality.",
+      "trailer": "https://www.youtube.com/watch?v=7GSTsiEyDN4",
+      "imdb_id": "tt35515220",
+      "tmdb_id": 1422008,
+      "watchmode_url": "https://www.watchmode.com/title/1937795/",
+      "poster_path": "/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
+    },
+    {
+      "id": 11035769,
+      "title": "Wishful Thinking",
+      "year": 2026,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 105,
+      "user_rating": 6.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A volatile couple learns that their shifting emotions can trigger supernatural effects in the world around them. As their relationship grows more unstable, personal conflict starts spilling outward in strange and dangerous ways.",
+      "trailer": null,
+      "imdb_id": "tt37599264",
+      "tmdb_id": 1514328,
+      "watchmode_url": "https://www.watchmode.com/title/11035769/",
+      "poster_path": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
+    },
+    {
+      "id": 11050223,
+      "title": "Father Joe",
+      "year": 2026,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 116,
+      "user_rating": 6.1,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
+      "trailer": null,
+      "imdb_id": "tt38677100",
+      "tmdb_id": 1562032,
+      "watchmode_url": "https://www.watchmode.com/title/11050223/",
+      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_path": "/rU13DY9MjRWAOn84AxxT92uW4kf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rU13DY9MjRWAOn84AxxT92uW4kf.jpg"
+    },
+    {
+      "id": 11225560,
+      "title": "Falling House",
+      "year": 2026,
+      "release_date": "2027-02-17",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 124,
+      "user_rating": 7.2,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A modest family on the outskirts of Tehran faces the imminent loss of their home to a vast redevelopment project. As the father, a prison guard, confronts accusations of corruption, he also learns that his eldest daughter is secretly planning to leave Iran, intensifying tensions as demolition approaches.",
+      "trailer": "https://www.youtube.com/watch?v=bFnRNbzH8QE",
+      "imdb_id": "tt43704167",
+      "tmdb_id": 1736497,
+      "watchmode_url": "https://www.watchmode.com/title/11225560/",
+      "poster_path": "/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
+      "backdrop_path": "/1bwErBkD51s4uWDytzqDTwCIMEf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1bwErBkD51s4uWDytzqDTwCIMEf.jpg"
     }
   ],
   "kids": [
@@ -964,7 +968,7 @@ window.HYPE_MOVIES={
       "runtime_minutes": 125,
       "user_rating": 8.8,
       "critic_score": 96,
-      "us_rating": "PG",
+      "us_rating": null,
       "plot": "A young girl becomes trapped in a strange world of spirits after her parents undergo a mysterious transformation. She must find the courage to help her family and make her way through this unfamiliar place.",
       "trailer": "https://www.youtube.com/watch?v=ByXuk9QqQkk",
       "imdb_id": "tt0245429",
@@ -976,52 +980,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
-      "id": 1749638,
-      "title": "The Wild Robot",
-      "year": 2024,
-      "release_date": "2024-09-12",
+      "id": 1481113,
+      "title": "Zootopia",
+      "year": 2016,
+      "release_date": "2016-02-11",
       "genres": [
-        "Family",
         "Animation",
-        "Science Fiction",
-        "Adventure"
+        "Adventure",
+        "Family",
+        "Comedy"
       ],
-      "runtime_minutes": 102,
-      "user_rating": 8.3,
-      "critic_score": 91,
-      "us_rating": null,
-      "plot": "After a shipwreck, an intelligent robot is stranded on an uninhabited island. To survive, it connects with the island’s animals and takes care of an orphaned baby goose.",
-      "trailer": "https://www.youtube.com/watch?v=67vbA5ZJdKQ",
-      "imdb_id": "tt29623480",
-      "tmdb_id": 1184918,
-      "watchmode_url": "https://www.watchmode.com/title/1749638/",
-      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
-    },
-    {
-      "id": 1168153,
-      "title": "Home Alone",
-      "year": 1990,
-      "release_date": "1990-11-16",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 7.9,
-      "critic_score": 65,
+      "runtime_minutes": 109,
+      "user_rating": 8.2,
+      "critic_score": 88,
       "us_rating": "PG",
-      "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
-      "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
-      "imdb_id": "tt0099785",
-      "tmdb_id": 771,
-      "watchmode_url": "https://www.watchmode.com/title/1168153/",
-      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+      "plot": "In a city where animals of many kinds live together, a determined young rabbit joins the police force and gets her first chance to prove herself. She teams up with a street-smart fox to investigate a puzzling case, navigating city life and the assumptions people make about one another.",
+      "trailer": "https://www.youtube.com/watch?v=jWM0ct-OLsM",
+      "imdb_id": "tt2948356",
+      "tmdb_id": 269149,
+      "watchmode_url": "https://www.watchmode.com/title/1481113/",
+      "poster_path": "/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg"
     },
     {
       "id": 1141228,
@@ -1049,6 +1030,31 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg"
     },
     {
+      "id": 1823785,
+      "title": "Toy Story 5",
+      "year": 2026,
+      "release_date": "2026-06-17",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.5,
+      "critic_score": 83,
+      "us_rating": null,
+      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
+      "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
+      "imdb_id": "tt29355505",
+      "tmdb_id": 1084244,
+      "watchmode_url": "https://www.watchmode.com/title/1823785/",
+      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
+    },
+    {
       "id": 1785478,
       "title": "Zootopia 2",
       "year": 2025,
@@ -1073,31 +1079,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg"
-    },
-    {
-      "id": 1823785,
-      "title": "Toy Story 5",
-      "year": 2026,
-      "release_date": "2026-06-17",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.5,
-      "critic_score": 83,
-      "us_rating": null,
-      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
-      "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
-      "imdb_id": "tt29355505",
-      "tmdb_id": 1084244,
-      "watchmode_url": "https://www.watchmode.com/title/1823785/",
-      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
     },
     {
       "id": 1624092,
@@ -1199,6 +1180,32 @@ window.HYPE_MOVIES={
       "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg"
+    },
+    {
+      "id": 1885279,
+      "title": "The Super Mario Galaxy Movie",
+      "year": 2026,
+      "release_date": "2026-04-01",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "runtime_minutes": 98,
+      "user_rating": 6.4,
+      "critic_score": 40,
+      "us_rating": "PG",
+      "plot": "After thwarting an earlier scheme involving Princess Peach, Mario and Luigi face a new threat from Bowser Jr., who seeks to free his father and restore the family legacy. With companions old and new, the brothers travel across the stars to stop his campaign.",
+      "trailer": "https://www.youtube.com/watch?v=FdL2GorGdKc",
+      "imdb_id": "tt28650488",
+      "tmdb_id": 1226863,
+      "watchmode_url": "https://www.watchmode.com/title/1885279/",
+      "poster_path": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "backdrop_path": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg"
     }
   ]
 };
