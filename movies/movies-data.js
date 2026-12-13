@@ -1,10 +1,10 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-12T03:44:27.838Z",
+  "generated_at": "2026-12-13T02:19:23.365Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 55,
-  "tmdb_requests_this_refresh": 49,
+  "estimated_credits_this_refresh": 56,
+  "tmdb_requests_this_refresh": 50,
   "popular": [
     {
       "id": 1869118,
@@ -31,28 +31,26 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
     },
     {
-      "id": 1914859,
-      "title": "Clayface",
+      "id": 1830264,
+      "title": "Between 2 Families",
       "year": 2026,
-      "release_date": "2026-10-19",
+      "release_date": "2026-12-03",
       "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
+        "Comedy"
       ],
-      "runtime_minutes": 109,
-      "user_rating": 7.6,
-      "critic_score": 68,
+      "runtime_minutes": 137,
+      "user_rating": 6.4,
+      "critic_score": null,
       "us_rating": null,
-      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
-      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
-      "imdb_id": "tt34890576",
-      "tmdb_id": 1400940,
-      "watchmode_url": "https://www.watchmode.com/title/1914859/",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+      "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+      "trailer": null,
+      "imdb_id": "tt43350807",
+      "tmdb_id": 1301248,
+      "watchmode_url": "https://www.watchmode.com/title/1830264/",
+      "poster_path": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+      "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
     },
     {
       "id": 11039548,
@@ -80,26 +78,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
     },
     {
-      "id": 1830264,
-      "title": "Between 2 Families",
+      "id": 1718228,
+      "title": "The Man with the Bag",
       "year": 2026,
-      "release_date": "2026-12-03",
+      "release_date": "2026-12-02",
       "genres": [
-        "Comedy"
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
       ],
-      "runtime_minutes": 137,
-      "user_rating": 6,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-      "trailer": null,
-      "imdb_id": "tt43350807",
-      "tmdb_id": 1301248,
-      "watchmode_url": "https://www.watchmode.com/title/1830264/",
-      "poster_path": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-      "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
+      "runtime_minutes": 114,
+      "user_rating": 5.8,
+      "critic_score": 32,
+      "us_rating": "PG",
+      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "imdb_id": "tt16995302",
+      "tmdb_id": 1137888,
+      "watchmode_url": "https://www.watchmode.com/title/1718228/",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
       "id": 1830085,
@@ -124,31 +125,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-    },
-    {
-      "id": 1718228,
-      "title": "The Man with the Bag",
-      "year": 2026,
-      "release_date": "2026-12-02",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 114,
-      "user_rating": 5.8,
-      "critic_score": 32,
-      "us_rating": "PG",
-      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "imdb_id": "tt16995302",
-      "tmdb_id": 1137888,
-      "watchmode_url": "https://www.watchmode.com/title/1718228/",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
       "id": 1682009,
@@ -199,50 +175,50 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
-      "id": 1729065,
-      "title": "Street Fighter",
+      "id": 1914859,
+      "title": "Clayface",
       "year": 2026,
-      "release_date": "2026-10-13",
+      "release_date": "2026-10-19",
       "genres": [
-        "Action",
-        "Fantasy"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
-      "runtime_minutes": 120,
-      "user_rating": 6,
-      "critic_score": 43,
-      "us_rating": "PG-13",
-      "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
-      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
-      "imdb_id": "tt27419420",
-      "tmdb_id": 1153576,
-      "watchmode_url": "https://www.watchmode.com/title/1729065/",
-      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
+      "runtime_minutes": 109,
+      "user_rating": 7.5,
+      "critic_score": 68,
+      "us_rating": null,
+      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
+      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
+      "imdb_id": "tt34890576",
+      "tmdb_id": 1400940,
+      "watchmode_url": "https://www.watchmode.com/title/1914859/",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     },
     {
-      "id": 1168153,
-      "title": "Home Alone",
-      "year": 1990,
-      "release_date": "1990-11-16",
+      "id": 11038894,
+      "title": "Bad Day",
+      "year": 2026,
+      "release_date": "2026-12-11",
       "genres": [
-        "Comedy",
-        "Family"
+        "Comedy"
       ],
       "runtime_minutes": 103,
-      "user_rating": 7.9,
-      "critic_score": 65,
-      "us_rating": null,
-      "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
-      "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
-      "imdb_id": "tt0099785",
-      "tmdb_id": 771,
-      "watchmode_url": "https://www.watchmode.com/title/1168153/",
-      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+      "user_rating": 6.6,
+      "critic_score": null,
+      "us_rating": "PG-13",
+      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+      "imdb_id": "tt37593192",
+      "tmdb_id": 1515392,
+      "watchmode_url": "https://www.watchmode.com/title/11038894/",
+      "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
       "id": 1951963,
@@ -269,18 +245,39 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
     },
     {
+      "id": 1168153,
+      "title": "Home Alone",
+      "year": 1990,
+      "release_date": "1990-11-16",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 7.9,
+      "critic_score": 65,
+      "us_rating": null,
+      "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
+      "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
+      "imdb_id": "tt0099785",
+      "tmdb_id": 771,
+      "watchmode_url": "https://www.watchmode.com/title/1168153/",
+      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+    },
+    {
       "id": 1929440,
       "title": "Scene",
       "year": 2026,
       "release_date": "2026-11-05",
       "genres": [
         "Comedy",
-        "Romance",
-        "Crime",
-        "Action"
+        "Thriller"
       ],
       "runtime_minutes": 149,
-      "user_rating": 7.3,
+      "user_rating": 7.9,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A police officer is drawn out of retirement when a new case resembles one he closed years earlier. Working with a chaotic, troublesome team, he must solve the case as their investigation takes unpredictable turns.",
@@ -294,27 +291,28 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
     },
     {
-      "id": 1611652,
-      "title": "Project Hail Mary",
-      "year": 2026,
-      "release_date": "2026-03-15",
+      "id": 1425737,
+      "title": "The Vanished",
+      "year": 2018,
+      "release_date": "2018-03-07",
       "genres": [
-        "Science Fiction",
-        "Adventure"
+        "Thriller",
+        "Crime",
+        "Mystery"
       ],
-      "runtime_minutes": 157,
-      "user_rating": 8.4,
-      "critic_score": 86,
-      "us_rating": "PG-13",
-      "plot": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
-      "trailer": "https://www.youtube.com/watch?v=P0XN3-n-2Lo",
-      "imdb_id": "tt12042730",
-      "tmdb_id": 687163,
-      "watchmode_url": "https://www.watchmode.com/title/1611652/",
-      "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
+      "runtime_minutes": 101,
+      "user_rating": 6.8,
+      "critic_score": 81,
+      "us_rating": null,
+      "plot": "A detective investigates the disappearance of a woman’s corpse from a morgue and tries to uncover what caused her death.",
+      "trailer": "https://www.youtube.com/watch?v=6Ed2KEaPLk8",
+      "imdb_id": "tt6955298",
+      "tmdb_id": 509467,
+      "watchmode_url": "https://www.watchmode.com/title/1425737/",
+      "poster_path": "/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg",
+      "backdrop_path": "/z3OgVzd06puEx9KD68T5zzFTrdt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/z3OgVzd06puEx9KD68T5zzFTrdt.jpg"
     },
     {
       "id": 1644435,
@@ -362,55 +360,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
     },
     {
-      "id": 1496273,
-      "title": "Dune",
-      "year": 2021,
-      "release_date": "2021-09-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 155,
-      "user_rating": 8.1,
-      "critic_score": 79,
-      "us_rating": null,
-      "plot": "A gifted young man travels with his family to a perilous desert planet, where powerful forces clash over its valuable resource. As danger closes in, he must face his fears to protect the future of his family and their people.",
-      "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
-      "imdb_id": "tt1160419",
-      "tmdb_id": 438631,
-      "watchmode_url": "https://www.watchmode.com/title/1496273/",
-      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg"
-    },
-    {
-      "id": 11074119,
-      "title": "Steps",
-      "year": 2026,
-      "release_date": "2026-11-20",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime_minutes": 107,
-      "user_rating": 6.9,
-      "critic_score": 66,
-      "us_rating": null,
-      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
-      "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
-      "imdb_id": "tt14413964",
-      "tmdb_id": 1595124,
-      "watchmode_url": "https://www.watchmode.com/title/11074119/",
-      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
-    },
-    {
       "id": 1798840,
       "title": "Whalefall",
       "year": 2026,
@@ -431,6 +380,29 @@ window.HYPE_MOVIES={
       "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
+    },
+    {
+      "id": 1729065,
+      "title": "Street Fighter",
+      "year": 2026,
+      "release_date": "2026-10-13",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "runtime_minutes": 120,
+      "user_rating": 6,
+      "critic_score": 43,
+      "us_rating": "PG-13",
+      "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
+      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
+      "imdb_id": "tt27419420",
+      "tmdb_id": 1153576,
+      "watchmode_url": "https://www.watchmode.com/title/1729065/",
+      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
     },
     {
       "id": 1700278,
@@ -478,6 +450,29 @@ window.HYPE_MOVIES={
       "backdrop_path": "/bybAHw5fenKXRFI4phanPhpljlT.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/91O7z0vo7MiNWd5xD2BoivwbQsb.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/bybAHw5fenKXRFI4phanPhpljlT.jpg"
+    },
+    {
+      "id": 1897880,
+      "title": "The Gallerist",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime_minutes": 89,
+      "user_rating": 5.7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Against the glittering excess of Art Basel Miami, a desperate gallery owner schemes to present an accidental corpse as the centerpiece of her debut show.",
+      "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
+      "imdb_id": "tt34382912",
+      "tmdb_id": 1379537,
+      "watchmode_url": "https://www.watchmode.com/title/1897880/",
+      "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
     }
   ],
   "upcoming": [
@@ -766,7 +761,7 @@ window.HYPE_MOVIES={
     {
       "id": 11143942,
       "title": "Titanic Ocean",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-28",
       "genres": [
         "Science Fiction",
@@ -790,7 +785,7 @@ window.HYPE_MOVIES={
     {
       "id": 1972674,
       "title": "Drag",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-29",
       "genres": [
         "Comedy",
@@ -815,7 +810,7 @@ window.HYPE_MOVIES={
     {
       "id": 11022311,
       "title": "The Man I Love",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-02-03",
       "genres": [
         "Drama",
@@ -974,9 +969,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt0245429",
       "tmdb_id": 129,
       "watchmode_url": "https://www.watchmode.com/title/1357583/",
-      "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "poster_path": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
       "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
@@ -1182,30 +1177,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg"
     },
     {
-      "id": 1885279,
-      "title": "The Super Mario Galaxy Movie",
-      "year": 2026,
-      "release_date": "2026-04-01",
+      "id": 1395678,
+      "title": "The Grinch",
+      "year": 2018,
+      "release_date": "2018-11-08",
       "genres": [
-        "Family",
+        "Animation",
         "Comedy",
-        "Adventure",
-        "Fantasy",
-        "Animation"
+        "Family",
+        "Fantasy"
       ],
-      "runtime_minutes": 98,
-      "user_rating": 6.4,
-      "critic_score": 40,
+      "runtime_minutes": 85,
+      "user_rating": 6.5,
+      "critic_score": 56,
       "us_rating": "PG",
-      "plot": "After thwarting an earlier scheme involving Princess Peach, Mario and Luigi face a new threat from Bowser Jr., who seeks to free his father and restore the family legacy. With companions old and new, the brothers travel across the stars to stop his campaign.",
-      "trailer": "https://www.youtube.com/watch?v=FdL2GorGdKc",
-      "imdb_id": "tt28650488",
-      "tmdb_id": 1226863,
-      "watchmode_url": "https://www.watchmode.com/title/1885279/",
-      "poster_path": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
-      "backdrop_path": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg"
+      "plot": "When Whoville prepares for its annual Christmas celebration, a grumpy creature plans to spoil the festivities. A young resident may give him reason to rethink his scheme.",
+      "trailer": "https://www.youtube.com/watch?v=vjnqABgxfO0",
+      "imdb_id": "tt2709692",
+      "tmdb_id": 360920,
+      "watchmode_url": "https://www.watchmode.com/title/1395678/",
+      "poster_path": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+      "backdrop_path": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg"
     }
   ]
 };
