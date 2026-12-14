@@ -1,10 +1,10 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-13T02:19:23.365Z",
+  "generated_at": "2026-12-14T02:11:14.380Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 56,
-  "tmdb_requests_this_refresh": 50,
+  "estimated_credits_this_refresh": 55,
+  "tmdb_requests_this_refresh": 49,
   "popular": [
     {
       "id": 1869118,
@@ -26,9 +26,33 @@
       "tmdb_id": 1368337,
       "watchmode_url": "https://www.watchmode.com/title/1869118/",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
+    },
+    {
+      "id": 1914859,
+      "title": "Clayface",
+      "year": 2026,
+      "release_date": "2026-10-19",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 109,
+      "user_rating": 7.5,
+      "critic_score": 68,
+      "us_rating": null,
+      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
+      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
+      "imdb_id": "tt34890576",
+      "tmdb_id": 1400940,
+      "watchmode_url": "https://www.watchmode.com/title/1914859/",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     },
     {
       "id": 1830264,
@@ -42,7 +66,7 @@
       "user_rating": 6.4,
       "critic_score": null,
       "us_rating": null,
-      "plot": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+      "plot": "Two families who first met amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
       "trailer": null,
       "imdb_id": "tt43350807",
       "tmdb_id": 1301248,
@@ -51,31 +75,6 @@
       "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
-    },
-    {
-      "id": 11039548,
-      "title": "Operation Kabul",
-      "year": 2025,
-      "release_date": "2025-11-20",
-      "genres": [
-        "Action",
-        "History",
-        "Drama",
-        "War"
-      ],
-      "runtime_minutes": 97,
-      "user_rating": 5.1,
-      "critic_score": null,
-      "us_rating": "NR",
-      "plot": "As NATO forces withdraw from Afghanistan, Hungarian soldiers undertake an evacuation operation to bring 540 people, including 180 children, to safety. This movie is based on a true story and is set to arrive in Fall 2025.",
-      "trailer": "https://www.youtube.com/watch?v=N7Gu6GUfazA",
-      "imdb_id": "tt34375721",
-      "tmdb_id": 1481600,
-      "watchmode_url": "https://www.watchmode.com/title/11039548/",
-      "poster_path": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "backdrop_path": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
     },
     {
       "id": 1718228,
@@ -103,28 +102,26 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
-      "id": 1830085,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "id": 11038894,
+      "title": "Bad Day",
       "year": 2026,
-      "release_date": "2026-11-18",
+      "release_date": "2026-12-11",
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Comedy"
       ],
-      "runtime_minutes": 159,
-      "user_rating": 7.6,
-      "critic_score": 61,
-      "us_rating": null,
-      "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
-      "trailer": "https://www.youtube.com/watch?v=lYXtL5TreOE",
-      "imdb_id": "tt32558705",
-      "tmdb_id": 1300968,
-      "watchmode_url": "https://www.watchmode.com/title/1830085/",
-      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+      "runtime_minutes": 103,
+      "user_rating": 5.8,
+      "critic_score": 33,
+      "us_rating": "PG-13",
+      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+      "imdb_id": "tt37593192",
+      "tmdb_id": 1515392,
+      "watchmode_url": "https://www.watchmode.com/title/11038894/",
+      "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
       "id": 1682009,
@@ -151,6 +148,30 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
     },
     {
+      "id": 1830085,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "release_date": "2026-11-18",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 159,
+      "user_rating": 7.6,
+      "critic_score": 61,
+      "us_rating": null,
+      "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
+      "trailer": "https://www.youtube.com/watch?v=lYXtL5TreOE",
+      "imdb_id": "tt32558705",
+      "tmdb_id": 1300968,
+      "watchmode_url": "https://www.watchmode.com/title/1830085/",
+      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+    },
+    {
       "id": 1773876,
       "title": "Spider-Man: Brand New Day",
       "year": 2026,
@@ -173,52 +194,6 @@
       "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
-    },
-    {
-      "id": 1914859,
-      "title": "Clayface",
-      "year": 2026,
-      "release_date": "2026-10-19",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 7.5,
-      "critic_score": 68,
-      "us_rating": null,
-      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
-      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
-      "imdb_id": "tt34890576",
-      "tmdb_id": 1400940,
-      "watchmode_url": "https://www.watchmode.com/title/1914859/",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
-    },
-    {
-      "id": 11038894,
-      "title": "Bad Day",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 6.6,
-      "critic_score": null,
-      "us_rating": "PG-13",
-      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "imdb_id": "tt37593192",
-      "tmdb_id": 1515392,
-      "watchmode_url": "https://www.watchmode.com/title/11038894/",
-      "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
       "id": 1951963,
@@ -291,28 +266,100 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
     },
     {
-      "id": 1425737,
-      "title": "The Vanished",
-      "year": 2018,
-      "release_date": "2018-03-07",
+      "id": 1740590,
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "release_date": "2026-12-15",
       "genres": [
-        "Thriller",
-        "Crime",
-        "Mystery"
+        "Science Fiction",
+        "Adventure"
       ],
-      "runtime_minutes": 101,
-      "user_rating": 6.8,
-      "critic_score": 81,
+      "runtime_minutes": 151,
+      "user_rating": 5.2,
+      "critic_score": null,
       "us_rating": null,
-      "plot": "A detective investigates the disappearance of a woman’s corpse from a morgue and tries to uncover what caused her death.",
-      "trailer": "https://www.youtube.com/watch?v=6Ed2KEaPLk8",
-      "imdb_id": "tt6955298",
-      "tmdb_id": 509467,
-      "watchmode_url": "https://www.watchmode.com/title/1425737/",
-      "poster_path": "/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg",
-      "backdrop_path": "/z3OgVzd06puEx9KD68T5zzFTrdt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lTo5AEHuZwTjrn9Sk5quioEP7FS.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/z3OgVzd06puEx9KD68T5zzFTrdt.jpg"
+      "plot": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "imdb_id": "tt31378509",
+      "tmdb_id": 1170608,
+      "watchmode_url": "https://www.watchmode.com/title/1740590/",
+      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+    },
+    {
+      "id": 11039548,
+      "title": "Operation Kabul",
+      "year": 2025,
+      "release_date": "2025-11-20",
+      "genres": [
+        "Action",
+        "History",
+        "Drama",
+        "War"
+      ],
+      "runtime_minutes": 97,
+      "user_rating": 5.1,
+      "critic_score": null,
+      "us_rating": "NR",
+      "plot": "A Hungarian doctor's story intersects with soldiers fighting to protect others and refugees trying to escape a city torn by war.",
+      "trailer": "https://www.youtube.com/watch?v=N7Gu6GUfazA",
+      "imdb_id": "tt34375721",
+      "tmdb_id": 1481600,
+      "watchmode_url": "https://www.watchmode.com/title/11039548/",
+      "poster_path": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "backdrop_path": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
+    },
+    {
+      "id": 11094026,
+      "title": "Proxies",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "runtime_minutes": 126,
+      "user_rating": 7.7,
+      "critic_score": null,
+      "us_rating": "R",
+      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "imdb_id": "tt38973703",
+      "tmdb_id": 1623160,
+      "watchmode_url": "https://www.watchmode.com/title/11094026/",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
+    },
+    {
+      "id": 1611652,
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "release_date": "2026-03-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "runtime_minutes": 157,
+      "user_rating": 8.4,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
+      "trailer": "https://www.youtube.com/watch?v=P0XN3-n-2Lo",
+      "imdb_id": "tt12042730",
+      "tmdb_id": 687163,
+      "watchmode_url": "https://www.watchmode.com/title/1611652/",
+      "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
     },
     {
       "id": 1644435,
@@ -333,9 +380,9 @@
       "tmdb_id": 693134,
       "watchmode_url": "https://www.watchmode.com/title/1644435/",
       "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eZ239CUp1d6OryZEBPnO2n87gMG.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
     },
     {
       "id": 11229535,
@@ -346,7 +393,7 @@
         "Documentary"
       ],
       "runtime_minutes": 175,
-      "user_rating": 8.6,
+      "user_rating": 8.5,
       "critic_score": 97,
       "us_rating": null,
       "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
@@ -358,6 +405,29 @@
       "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+    },
+    {
+      "id": 1496273,
+      "title": "Dune",
+      "year": 2021,
+      "release_date": "2021-09-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 155,
+      "user_rating": 8.1,
+      "critic_score": 79,
+      "us_rating": null,
+      "plot": "A gifted young man travels with his family to a perilous desert planet, where powerful forces clash over its valuable resource. As danger closes in, he must face his fears to protect the future of his family and their people.",
+      "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
+      "imdb_id": "tt1160419",
+      "tmdb_id": 438631,
+      "watchmode_url": "https://www.watchmode.com/title/1496273/",
+      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdrop_path": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
     },
     {
       "id": 1798840,
@@ -400,82 +470,57 @@
       "tmdb_id": 1153576,
       "watchmode_url": "https://www.watchmode.com/title/1729065/",
       "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "backdrop_path": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg"
-    },
-    {
-      "id": 1700278,
-      "title": "War of the Worlds",
-      "year": 2025,
-      "release_date": "2025-07-29",
-      "genres": [
-        "Science Fiction",
-        "Thriller"
-      ],
-      "runtime_minutes": 91,
-      "user_rating": 2.7,
-      "critic_score": 5,
-      "us_rating": "PG-13",
-      "plot": "A Homeland Security analyst uses a mass surveillance program to monitor potential threats. When an attack by an unknown entity begins, he starts questioning whether the government is concealing information from him and the rest of the world.",
-      "trailer": "https://www.youtube.com/watch?v=d9erkpdh5o0",
-      "imdb_id": "tt13186306",
-      "tmdb_id": 755898,
-      "watchmode_url": "https://www.watchmode.com/title/1700278/",
-      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
-    },
-    {
-      "id": 15080,
-      "title": "9 Songs",
-      "year": 2004,
-      "release_date": "2004-07-16",
-      "genres": [
-        "Drama",
-        "Music",
-        "Romance"
-      ],
-      "runtime_minutes": 70,
-      "user_rating": 4.6,
-      "critic_score": 34,
-      "us_rating": "NR",
-      "plot": "A young glaciologist looks back on a passionate relationship that began at a London rock concert. Over several months, their intimacy and nights out at live shows unfold alongside his reflections on the remote South Pole.",
-      "trailer": "https://www.youtube.com/watch?v=OpfrmygleNI",
-      "imdb_id": "tt0411705",
-      "tmdb_id": 27,
-      "watchmode_url": "https://www.watchmode.com/title/15080/",
-      "poster_path": "/91O7z0vo7MiNWd5xD2BoivwbQsb.jpg",
-      "backdrop_path": "/bybAHw5fenKXRFI4phanPhpljlT.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/91O7z0vo7MiNWd5xD2BoivwbQsb.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/bybAHw5fenKXRFI4phanPhpljlT.jpg"
-    },
-    {
-      "id": 1897880,
-      "title": "The Gallerist",
-      "year": 2026,
-      "release_date": "2026-12-04",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime_minutes": 89,
-      "user_rating": 5.7,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Against the glittering excess of Art Basel Miami, a desperate gallery owner schemes to present an accidental corpse as the centerpiece of her debut show.",
-      "trailer": "https://www.youtube.com/watch?v=2ZW9QDB_PHA",
-      "imdb_id": "tt34382912",
-      "tmdb_id": 1379537,
-      "watchmode_url": "https://www.watchmode.com/title/1897880/",
-      "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg"
     }
   ],
   "upcoming": [
+    {
+      "id": 1740590,
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "release_date": "2026-12-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 151,
+      "user_rating": 5.2,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "imdb_id": "tt31378509",
+      "tmdb_id": 1170608,
+      "watchmode_url": "https://www.watchmode.com/title/1740590/",
+      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+    },
+    {
+      "id": 11098952,
+      "title": "Clarissa",
+      "year": 2026,
+      "release_date": "2026-12-18",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 125,
+      "user_rating": 6.6,
+      "critic_score": 81,
+      "us_rating": null,
+      "plot": "Across one day in Lagos, a woman prepares to host a high-society party as her past resurfaces through old friends and loves. Meanwhile, a young soldier struggles with memories of what he has witnessed and endured.",
+      "trailer": "https://www.youtube.com/watch?v=sJAqmdXaM8U",
+      "imdb_id": "tt33335610",
+      "tmdb_id": 1630464,
+      "watchmode_url": "https://www.watchmode.com/title/11098952/",
+      "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+      "backdrop_path": "/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg"
+    },
     {
       "id": 1831459,
       "title": "Roma Elastica",
@@ -761,7 +806,7 @@
     {
       "id": 11143942,
       "title": "Titanic Ocean",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-28",
       "genres": [
         "Science Fiction",
@@ -785,7 +830,7 @@
     {
       "id": 1972674,
       "title": "Drag",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-29",
       "genres": [
         "Comedy",
@@ -810,7 +855,7 @@
     {
       "id": 11022311,
       "title": "The Man I Love",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-02-03",
       "genres": [
         "Drama",
@@ -854,6 +899,30 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
     },
     {
+      "id": 11035769,
+      "title": "Wishful Thinking",
+      "year": 2026,
+      "release_date": "2027-02-10",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 105,
+      "user_rating": 6.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A volatile couple learns that their shifting emotions can trigger supernatural effects in the world around them. As their relationship grows more unstable, personal conflict starts spilling outward in strange and dangerous ways.",
+      "trailer": "https://www.youtube.com/watch?v=Mkpes656-Hs",
+      "imdb_id": "tt37599264",
+      "tmdb_id": 1514328,
+      "watchmode_url": "https://www.watchmode.com/title/11035769/",
+      "poster_path": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
+    },
+    {
       "id": 1937795,
       "title": "Fucktoys",
       "year": 2025,
@@ -876,76 +945,6 @@
       "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
-    },
-    {
-      "id": 11035769,
-      "title": "Wishful Thinking",
-      "year": 2026,
-      "release_date": "2027-02-12",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 105,
-      "user_rating": 6.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A volatile couple learns that their shifting emotions can trigger supernatural effects in the world around them. As their relationship grows more unstable, personal conflict starts spilling outward in strange and dangerous ways.",
-      "trailer": null,
-      "imdb_id": "tt37599264",
-      "tmdb_id": 1514328,
-      "watchmode_url": "https://www.watchmode.com/title/11035769/",
-      "poster_path": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
-      "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
-    },
-    {
-      "id": 11050223,
-      "title": "Father Joe",
-      "year": 2026,
-      "release_date": "2027-02-12",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime_minutes": 116,
-      "user_rating": 6.1,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
-      "trailer": null,
-      "imdb_id": "tt38677100",
-      "tmdb_id": 1562032,
-      "watchmode_url": "https://www.watchmode.com/title/11050223/",
-      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_path": "/rU13DY9MjRWAOn84AxxT92uW4kf.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rU13DY9MjRWAOn84AxxT92uW4kf.jpg"
-    },
-    {
-      "id": 11225560,
-      "title": "Falling House",
-      "year": 2026,
-      "release_date": "2027-02-17",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 124,
-      "user_rating": 7.2,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A modest family on the outskirts of Tehran faces the imminent loss of their home to a vast redevelopment project. As the father, a prison guard, confronts accusations of corruption, he also learns that his eldest daughter is secretly planning to leave Iran, intensifying tensions as demolition approaches.",
-      "trailer": "https://www.youtube.com/watch?v=bFnRNbzH8QE",
-      "imdb_id": "tt43704167",
-      "tmdb_id": 1736497,
-      "watchmode_url": "https://www.watchmode.com/title/11225560/",
-      "poster_path": "/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
-      "backdrop_path": "/1bwErBkD51s4uWDytzqDTwCIMEf.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1bwErBkD51s4uWDytzqDTwCIMEf.jpg"
     }
   ],
   "kids": [
@@ -975,6 +974,31 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
+      "id": 1749638,
+      "title": "The Wild Robot",
+      "year": 2024,
+      "release_date": "2024-09-12",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 8.3,
+      "critic_score": 91,
+      "us_rating": null,
+      "plot": "After a shipwreck, an intelligent robot is stranded on an uninhabited island. To survive, it connects with the island’s animals and takes care of an orphaned baby goose.",
+      "trailer": "https://www.youtube.com/watch?v=67vbA5ZJdKQ",
+      "imdb_id": "tt29623480",
+      "tmdb_id": 1184918,
+      "watchmode_url": "https://www.watchmode.com/title/1749638/",
+      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
+    },
+    {
       "id": 1481113,
       "title": "Zootopia",
       "year": 2016,
@@ -998,56 +1022,6 @@
       "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg"
-    },
-    {
-      "id": 1141228,
-      "title": "Frozen",
-      "year": 2013,
-      "release_date": "2013-11-20",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.6,
-      "critic_score": 82,
-      "us_rating": "PG",
-      "plot": "A young princess sets out on a dangerous journey to end an eternal winter that has fallen over her kingdom. She travels with an ice delivery man, his reindeer, and a snowman, and discovers the importance of friendship, courage, family, and love.",
-      "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
-      "imdb_id": "tt2294629",
-      "tmdb_id": 109445,
-      "watchmode_url": "https://www.watchmode.com/title/1141228/",
-      "poster_path": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
-      "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg"
-    },
-    {
-      "id": 1823785,
-      "title": "Toy Story 5",
-      "year": 2026,
-      "release_date": "2026-06-17",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.5,
-      "critic_score": 83,
-      "us_rating": null,
-      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
-      "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
-      "imdb_id": "tt29355505",
-      "tmdb_id": 1084244,
-      "watchmode_url": "https://www.watchmode.com/title/1823785/",
-      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
     },
     {
       "id": 1785478,
@@ -1074,6 +1048,31 @@
       "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg"
+    },
+    {
+      "id": 1823785,
+      "title": "Toy Story 5",
+      "year": 2026,
+      "release_date": "2026-06-17",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.5,
+      "critic_score": 83,
+      "us_rating": null,
+      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
+      "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
+      "imdb_id": "tt29355505",
+      "tmdb_id": 1084244,
+      "watchmode_url": "https://www.watchmode.com/title/1823785/",
+      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
     },
     {
       "id": 1624092,
