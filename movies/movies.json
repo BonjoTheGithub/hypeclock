@@ -1,35 +1,11 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-14T02:11:14.380Z",
+  "generated_at": "2026-12-15T07:57:06.748Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 55,
-  "tmdb_requests_this_refresh": 49,
+  "estimated_credits_this_refresh": 54,
+  "tmdb_requests_this_refresh": 48,
   "popular": [
-    {
-      "id": 1869118,
-      "title": "The Odyssey",
-      "year": 2026,
-      "release_date": "2026-07-15",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 173,
-      "user_rating": 8.5,
-      "critic_score": 91,
-      "us_rating": "R",
-      "plot": "After the Trojan War, a king sets out on a long and dangerous journey home. He must contend with divine forces, mythological creatures, and trials that test his ingenuity and humanity.",
-      "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
-      "imdb_id": "tt33764258",
-      "tmdb_id": 1368337,
-      "watchmode_url": "https://www.watchmode.com/title/1869118/",
-      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
-    },
     {
       "id": 1914859,
       "title": "Clayface",
@@ -53,6 +29,30 @@
       "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+    },
+    {
+      "id": 1688837,
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "release_date": "2026-12-15",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 152,
+      "user_rating": 7.7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "imdb_id": "tt21357150",
+      "tmdb_id": 1003596,
+      "watchmode_url": "https://www.watchmode.com/title/1688837/",
+      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
     },
     {
       "id": 1830264,
@@ -110,7 +110,7 @@
         "Comedy"
       ],
       "runtime_minutes": 103,
-      "user_rating": 5.8,
+      "user_rating": 5.7,
       "critic_score": 33,
       "us_rating": "PG-13",
       "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
@@ -118,9 +118,9 @@
       "imdb_id": "tt37593192",
       "tmdb_id": 1515392,
       "watchmode_url": "https://www.watchmode.com/title/11038894/",
-      "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "poster_path": "/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
       "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
@@ -130,8 +130,8 @@
       "release_date": "2026-10-22",
       "genres": [
         "Animation",
-        "Adventure",
-        "Fantasy"
+        "Fantasy",
+        "Adventure"
       ],
       "runtime_minutes": 132,
       "user_rating": 8.7,
@@ -143,9 +143,9 @@
       "tmdb_id": 791523,
       "watchmode_url": "https://www.watchmode.com/title/1682009/",
       "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
     },
     {
       "id": 1830085,
@@ -170,6 +170,30 @@
       "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+    },
+    {
+      "id": 1869118,
+      "title": "The Odyssey",
+      "year": 2026,
+      "release_date": "2026-07-15",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
+      "runtime_minutes": 173,
+      "user_rating": 8.5,
+      "critic_score": 91,
+      "us_rating": "R",
+      "plot": "After the Trojan War, a king sets out on a long and dangerous journey home. He must contend with divine forces, mythological creatures, and trials that test his ingenuity and humanity.",
+      "trailer": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
+      "imdb_id": "tt33764258",
+      "tmdb_id": 1368337,
+      "watchmode_url": "https://www.watchmode.com/title/1869118/",
+      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
     },
     {
       "id": 1773876,
@@ -275,7 +299,7 @@
         "Adventure"
       ],
       "runtime_minutes": 151,
-      "user_rating": 5.2,
+      "user_rating": 5.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
@@ -283,9 +307,9 @@
       "imdb_id": "tt31378509",
       "tmdb_id": 1170608,
       "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
@@ -338,28 +362,28 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
-      "id": 1611652,
-      "title": "Project Hail Mary",
+      "id": 1939424,
+      "title": "Resident Evil",
       "year": 2026,
-      "release_date": "2026-03-15",
+      "release_date": "2026-09-16",
       "genres": [
+        "Horror",
         "Science Fiction",
-        "Adventure",
-        "Comedy"
+        "Adventure"
       ],
-      "runtime_minutes": 157,
-      "user_rating": 8.4,
-      "critic_score": 86,
-      "us_rating": "PG-13",
-      "plot": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
-      "trailer": "https://www.youtube.com/watch?v=P0XN3-n-2Lo",
-      "imdb_id": "tt12042730",
-      "tmdb_id": 687163,
-      "watchmode_url": "https://www.watchmode.com/title/1611652/",
-      "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
+      "runtime_minutes": 94,
+      "user_rating": 7.6,
+      "critic_score": 88,
+      "us_rating": null,
+      "plot": "A medical courier is caught in a horrifying outbreak during one chaotic night and must fight to survive.",
+      "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
+      "imdb_id": "tt35538033",
+      "tmdb_id": 1423191,
+      "watchmode_url": "https://www.watchmode.com/title/1939424/",
+      "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
     },
     {
       "id": 1644435,
@@ -418,7 +442,7 @@
       "runtime_minutes": 155,
       "user_rating": 8.1,
       "critic_score": 79,
-      "us_rating": null,
+      "us_rating": "PG-13",
       "plot": "A gifted young man travels with his family to a perilous desert planet, where powerful forces clash over its valuable resource. As danger closes in, he must face his fears to protect the future of his family and their people.",
       "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
       "imdb_id": "tt1160419",
@@ -428,28 +452,6 @@
       "backdrop_path": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
-    },
-    {
-      "id": 1798840,
-      "title": "Whalefall",
-      "year": 2026,
-      "release_date": "2026-10-14",
-      "genres": [
-        "Thriller"
-      ],
-      "runtime_minutes": 106,
-      "user_rating": 6.5,
-      "critic_score": 67,
-      "us_rating": "PG-13",
-      "plot": "After his father dies, a diver searches off the California coast for his remains and is swallowed by a massive sperm whale. With only an hour of oxygen, he must draw on lessons from his father as he struggles to escape.",
-      "trailer": "https://www.youtube.com/watch?v=67ho3OxCmmM",
-      "imdb_id": "tt28535715",
-      "tmdb_id": 1255833,
-      "watchmode_url": "https://www.watchmode.com/title/1798840/",
-      "poster_path": "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg"
     },
     {
       "id": 1729065,
@@ -470,12 +472,36 @@
       "tmdb_id": 1153576,
       "watchmode_url": "https://www.watchmode.com/title/1729065/",
       "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
+      "backdrop_path": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg"
     }
   ],
   "upcoming": [
+    {
+      "id": 1688837,
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "release_date": "2026-12-15",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 152,
+      "user_rating": 7.7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "imdb_id": "tt21357150",
+      "tmdb_id": 1003596,
+      "watchmode_url": "https://www.watchmode.com/title/1688837/",
+      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
+    },
     {
       "id": 1740590,
       "title": "Dune: Part Three",
@@ -486,7 +512,7 @@
         "Adventure"
       ],
       "runtime_minutes": 151,
-      "user_rating": 5.2,
+      "user_rating": 5.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
@@ -494,9 +520,9 @@
       "imdb_id": "tt31378509",
       "tmdb_id": 1170608,
       "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
@@ -675,11 +701,11 @@
         "Romance"
       ],
       "runtime_minutes": 90,
-      "user_rating": 6.5,
+      "user_rating": 6.4,
       "critic_score": null,
       "us_rating": null,
       "plot": "In a future winter, a lonely janitor cares for the grounds of a failing film studio, accompanied only by a former animal performer. His isolated routine changes when he begins a romantic journey with a woman in a beautiful virtual world.",
-      "trailer": "https://www.youtube.com/watch?v=jagG5Hwm9q0",
+      "trailer": "https://www.youtube.com/watch?v=vtJ1mgsXNZI",
       "imdb_id": "tt32409947",
       "tmdb_id": 1601885,
       "watchmode_url": "https://www.watchmode.com/title/11079242/",
@@ -921,30 +947,6 @@
       "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
-    },
-    {
-      "id": 1937795,
-      "title": "Fucktoys",
-      "year": 2025,
-      "release_date": "2027-02-12",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime_minutes": 106,
-      "user_rating": 6.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A young woman believes she’s under a curse and is told by multiple psychics that she can lift it by paying them $1,000. She dives into a chaotic, anything-goes fundraising trek through Trashtown, USA, facing unpredictable encounters that test her resolve and sense of reality.",
-      "trailer": "https://www.youtube.com/watch?v=7GSTsiEyDN4",
-      "imdb_id": "tt35515220",
-      "tmdb_id": 1422008,
-      "watchmode_url": "https://www.watchmode.com/title/1937795/",
-      "poster_path": "/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
-      "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
     }
   ],
   "kids": [
@@ -968,35 +970,10 @@
       "imdb_id": "tt0245429",
       "tmdb_id": 129,
       "watchmode_url": "https://www.watchmode.com/title/1357583/",
-      "poster_path": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
       "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
-    },
-    {
-      "id": 1749638,
-      "title": "The Wild Robot",
-      "year": 2024,
-      "release_date": "2024-09-12",
-      "genres": [
-        "Family",
-        "Animation",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 8.3,
-      "critic_score": 91,
-      "us_rating": null,
-      "plot": "After a shipwreck, an intelligent robot is stranded on an uninhabited island. To survive, it connects with the island’s animals and takes care of an orphaned baby goose.",
-      "trailer": "https://www.youtube.com/watch?v=67vbA5ZJdKQ",
-      "imdb_id": "tt29623480",
-      "tmdb_id": 1184918,
-      "watchmode_url": "https://www.watchmode.com/title/1749638/",
-      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
     },
     {
       "id": 1481113,
@@ -1022,6 +999,32 @@
       "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg"
+    },
+    {
+      "id": 1346023,
+      "title": "Shrek",
+      "year": 2001,
+      "release_date": "2001-05-18",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Fantasy",
+        "Adventure",
+        "Family"
+      ],
+      "runtime_minutes": 90,
+      "user_rating": 8.1,
+      "critic_score": 87,
+      "us_rating": null,
+      "plot": "A grumpy ogre sets out to rescue a princess from a dragon-guarded tower, hoping to reclaim his quiet home. He makes the journey with a talkative donkey, an unlikely companion.",
+      "trailer": "https://www.youtube.com/watch?v=HobeWN9DnsY",
+      "imdb_id": "tt0126029",
+      "tmdb_id": 808,
+      "watchmode_url": "https://www.watchmode.com/title/1346023/",
+      "poster_path": "/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+      "backdrop_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg"
     },
     {
       "id": 1785478,
@@ -1088,7 +1091,7 @@
       "runtime_minutes": 103,
       "user_rating": 7.4,
       "critic_score": 87,
-      "us_rating": "PG",
+      "us_rating": null,
       "plot": "After Acme products repeatedly fail during a coyote’s pursuit of a speedy bird, he hires a billboard lawyer to sue the company. Their case brings the familiar cartoon mishaps into a courtroom.",
       "trailer": "https://www.youtube.com/watch?v=H-43VeYGiPM",
       "imdb_id": "tt1756855",
