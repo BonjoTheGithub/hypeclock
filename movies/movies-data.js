@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-16T04:51:52.336Z",
+  "generated_at": "2026-12-16T20:01:46.887Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 55,
   "tmdb_requests_this_refresh": 49,
@@ -26,56 +26,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 969681,
       "watchmode_url": "https://www.watchmode.com/title/1773876/",
       "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
-    },
-    {
-      "id": 1914859,
-      "title": "Clayface",
-      "year": 2026,
-      "release_date": "2026-10-19",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 7.5,
-      "critic_score": 68,
-      "us_rating": null,
-      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
-      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
-      "imdb_id": "tt34890576",
-      "tmdb_id": 1400940,
-      "watchmode_url": "https://www.watchmode.com/title/1914859/",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
-    },
-    {
-      "id": 1740590,
-      "title": "Dune: Part Three",
-      "year": 2026,
-      "release_date": "2026-12-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 151,
-      "user_rating": 6.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "imdb_id": "tt31378509",
-      "tmdb_id": 1170608,
-      "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
       "id": 1688837,
@@ -88,7 +41,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7.6,
+      "user_rating": 7.2,
       "critic_score": null,
       "us_rating": null,
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
@@ -97,31 +50,32 @@ window.HYPE_MOVIES={
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
       "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
     },
     {
-      "id": 1830264,
-      "title": "Between 2 Families",
+      "id": 1740590,
+      "title": "Dune: Part Three",
       "year": 2026,
-      "release_date": "2026-12-03",
+      "release_date": "2026-12-15",
       "genres": [
-        "Comedy"
+        "Science Fiction",
+        "Adventure"
       ],
-      "runtime_minutes": 137,
-      "user_rating": 6.4,
+      "runtime_minutes": 151,
+      "user_rating": 7.3,
       "critic_score": null,
-      "us_rating": null,
-      "plot": "Two families who first met amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-      "trailer": null,
-      "imdb_id": "tt43350807",
-      "tmdb_id": 1301248,
-      "watchmode_url": "https://www.watchmode.com/title/1830264/",
-      "poster_path": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-      "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
+      "us_rating": "PG-13",
+      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "imdb_id": "tt31378509",
+      "tmdb_id": 1170608,
+      "watchmode_url": "https://www.watchmode.com/title/1740590/",
+      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
       "id": 11066915,
@@ -144,31 +98,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
-    },
-    {
-      "id": 1718228,
-      "title": "The Man with the Bag",
-      "year": 2026,
-      "release_date": "2026-12-02",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 114,
-      "user_rating": 5.8,
-      "critic_score": 32,
-      "us_rating": "PG",
-      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "imdb_id": "tt16995302",
-      "tmdb_id": 1137888,
-      "watchmode_url": "https://www.watchmode.com/title/1718228/",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
       "id": 11094026,
@@ -203,7 +132,7 @@ window.HYPE_MOVIES={
         "Comedy"
       ],
       "runtime_minutes": 103,
-      "user_rating": 6,
+      "user_rating": 5.9,
       "critic_score": 33,
       "us_rating": "PG-13",
       "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
@@ -212,9 +141,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1515392,
       "watchmode_url": "https://www.watchmode.com/title/11038894/",
       "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
     },
     {
       "id": 1682009,
@@ -289,6 +218,53 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
     },
     {
+      "id": 1644435,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "release_date": "2024-02-27",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 167,
+      "user_rating": 8.5,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "A young heir joins a desert people as he pursues revenge against those who destroyed his family. As he faces a choice between love and the fate of the universe, he seeks to avert a future he alone can foresee.",
+      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
+      "imdb_id": "tt15239678",
+      "tmdb_id": 693134,
+      "watchmode_url": "https://www.watchmode.com/title/1644435/",
+      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+    },
+    {
+      "id": 1914859,
+      "title": "Clayface",
+      "year": 2026,
+      "release_date": "2026-10-19",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 109,
+      "user_rating": 7.5,
+      "critic_score": 68,
+      "us_rating": null,
+      "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
+      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
+      "imdb_id": "tt34890576",
+      "tmdb_id": 1400940,
+      "watchmode_url": "https://www.watchmode.com/title/1914859/",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+    },
+    {
       "id": 1951963,
       "title": "How to Rob a Bank",
       "year": 2026,
@@ -336,27 +312,26 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
     },
     {
-      "id": 1929440,
-      "title": "Scene",
+      "id": 1830264,
+      "title": "Between 2 Families",
       "year": 2026,
-      "release_date": "2026-11-05",
+      "release_date": "2026-12-03",
       "genres": [
-        "Comedy",
-        "Thriller"
+        "Comedy"
       ],
-      "runtime_minutes": 149,
-      "user_rating": 7.9,
+      "runtime_minutes": 137,
+      "user_rating": 6.4,
       "critic_score": null,
-      "us_rating": "NR",
-      "plot": "A police officer is drawn out of retirement when a new case resembles one he closed years earlier. Working with a chaotic, troublesome team, he must solve the case as their investigation takes unpredictable turns.",
-      "trailer": "https://www.youtube.com/watch?v=1Zydh3CSMYA",
-      "imdb_id": "tt38192494",
-      "tmdb_id": 1402181,
-      "watchmode_url": "https://www.watchmode.com/title/1929440/",
-      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
+      "us_rating": null,
+      "plot": "Two families who first met amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+      "trailer": null,
+      "imdb_id": "tt43350807",
+      "tmdb_id": 1301248,
+      "watchmode_url": "https://www.watchmode.com/title/1830264/",
+      "poster_path": "/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+      "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
     },
     {
       "id": 11039548,
@@ -384,6 +359,54 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
     },
     {
+      "id": 1718228,
+      "title": "The Man with the Bag",
+      "year": 2026,
+      "release_date": "2026-12-02",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "runtime_minutes": 114,
+      "user_rating": 5.8,
+      "critic_score": 32,
+      "us_rating": "PG",
+      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
+      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
+      "imdb_id": "tt16995302",
+      "tmdb_id": 1137888,
+      "watchmode_url": "https://www.watchmode.com/title/1718228/",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
+    },
+    {
+      "id": 1897899,
+      "title": "I Play Rocky",
+      "year": 2026,
+      "release_date": "2026-11-06",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtime_minutes": 129,
+      "user_rating": 8.4,
+      "critic_score": 78,
+      "us_rating": null,
+      "plot": "An unknown actor believes he is meant not only to write a boxing story but also to play its central fighter. Told no at every turn, he risks everything to hold onto the lead role and bring his vision to life.",
+      "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
+      "imdb_id": "tt11995650",
+      "tmdb_id": 1286656,
+      "watchmode_url": "https://www.watchmode.com/title/1897899/",
+      "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
       "id": 1939424,
       "title": "Resident Evil",
       "year": 2026,
@@ -406,29 +429,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
-    },
-    {
-      "id": 1644435,
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "release_date": "2024-02-27",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 167,
-      "user_rating": 8.5,
-      "critic_score": 86,
-      "us_rating": "PG-13",
-      "plot": "A young heir joins a desert people as he pursues revenge against those who destroyed his family. As he faces a choice between love and the fate of the universe, he seeks to avert a future he alone can foresee.",
-      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
-      "imdb_id": "tt15239678",
-      "tmdb_id": 693134,
-      "watchmode_url": "https://www.watchmode.com/title/1644435/",
-      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
     },
     {
       "id": 11229535,
@@ -488,7 +488,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7.6,
+      "user_rating": 7.2,
       "critic_score": null,
       "us_rating": null,
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
@@ -497,9 +497,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
       "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
     },
     {
       "id": 11098952,
@@ -645,7 +645,7 @@ window.HYPE_MOVIES={
     {
       "id": 11079242,
       "title": "Light Pillar",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-08",
       "genres": [
         "Animation",
@@ -669,14 +669,14 @@ window.HYPE_MOVIES={
     {
       "id": 11022309,
       "title": "River",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
         "Thriller"
       ],
       "runtime_minutes": 93,
-      "user_rating": 6.6,
+      "user_rating": 6.7,
       "critic_score": null,
       "us_rating": null,
       "plot": "After becoming stranded in a boat on a country river, three siblings are stalked by a mysterious, faceless killer. As they remain trapped on the water, they must confront the danger surrounding them while searching for a way to survive and escape.",
@@ -688,28 +688,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg"
-    },
-    {
-      "id": 1821474,
-      "title": "Hello Beautiful",
-      "year": 2025,
-      "release_date": "2027-01-19",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 100,
-      "user_rating": 8.4,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A successful model’s life is upended by a breast cancer diagnosis, forcing her to face profound changes in her identity and relationships. The film follows her difficult journey and the resilience she finds amid adversity.",
-      "trailer": "https://www.youtube.com/watch?v=si-2csVcZss",
-      "imdb_id": "tt9018874",
-      "tmdb_id": 1288251,
-      "watchmode_url": "https://www.watchmode.com/title/1821474/",
-      "poster_path": "/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
-      "backdrop_path": "/uXlN8CagxZ43pEQgg5j3nEQOFdE.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uXlN8CagxZ43pEQgg5j3nEQOFdE.jpg"
     },
     {
       "id": 1938122,
@@ -737,7 +715,7 @@ window.HYPE_MOVIES={
     {
       "id": 1958617,
       "title": "Imposters",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Drama",
@@ -762,14 +740,14 @@ window.HYPE_MOVIES={
     {
       "id": 11231890,
       "title": "Gods Don't Give Gifts",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Science Fiction",
         "Animation"
       ],
       "runtime_minutes": 107,
-      "user_rating": 1.8,
+      "user_rating": 1.7,
       "critic_score": null,
       "us_rating": "R",
       "plot": "A film exploring the fallout of humanity using technology to overcome limits such as death and memory, and how those changes affect what it means to be human.",
@@ -781,28 +759,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg"
-    },
-    {
-      "id": 11111275,
-      "title": "70 Up",
-      "year": 2026,
-      "release_date": "2027-01-24",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime_minutes": 148,
-      "user_rating": 8.6,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "The final installment revisits 14 people first filmed as children, now in their seventies, after decades of returning to the camera every seven years. Their lives offer a perspective on how Britain and expectations have changed over time.",
-      "trailer": "https://www.youtube.com/watch?v=_CX2NfMsbYs",
-      "imdb_id": "tt41858262",
-      "tmdb_id": 1649424,
-      "watchmode_url": "https://www.watchmode.com/title/11111275/",
-      "poster_path": "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
-      "backdrop_path": "/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg"
     },
     {
       "id": 1866679,
@@ -878,7 +834,7 @@ window.HYPE_MOVIES={
     {
       "id": 11022311,
       "title": "The Man I Love",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-02-03",
       "genres": [
         "Drama",
@@ -944,6 +900,54 @@ window.HYPE_MOVIES={
       "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
+    },
+    {
+      "id": 1937795,
+      "title": "Fucktoys",
+      "year": 2025,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime_minutes": 106,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A young woman believes she’s under a curse and is told by multiple psychics that she can lift it by paying them $1,000. She dives into a chaotic, anything-goes fundraising trek through Trashtown, USA, facing unpredictable encounters that test her resolve and sense of reality.",
+      "trailer": "https://www.youtube.com/watch?v=7GSTsiEyDN4",
+      "imdb_id": "tt35515220",
+      "tmdb_id": 1422008,
+      "watchmode_url": "https://www.watchmode.com/title/1937795/",
+      "poster_path": "/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
+    },
+    {
+      "id": 11050223,
+      "title": "Father Joe",
+      "year": 2026,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 116,
+      "user_rating": 6.1,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
+      "trailer": null,
+      "imdb_id": "tt38677100",
+      "tmdb_id": 1562032,
+      "watchmode_url": "https://www.watchmode.com/title/11050223/",
+      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_path": "/rU13DY9MjRWAOn84AxxT92uW4kf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rU13DY9MjRWAOn84AxxT92uW4kf.jpg"
     }
   ],
   "kids": [
@@ -995,6 +999,31 @@ window.HYPE_MOVIES={
       "backdrop_path": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg"
+    },
+    {
+      "id": 1749638,
+      "title": "The Wild Robot",
+      "year": 2024,
+      "release_date": "2024-09-12",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 8.3,
+      "critic_score": 91,
+      "us_rating": null,
+      "plot": "After a shipwreck, an intelligent robot is stranded on an uninhabited island. To survive, it connects with the island’s animals and takes care of an orphaned baby goose.",
+      "trailer": "https://www.youtube.com/watch?v=67vbA5ZJdKQ",
+      "imdb_id": "tt29623480",
+      "tmdb_id": 1184918,
+      "watchmode_url": "https://www.watchmode.com/title/1749638/",
+      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
     },
     {
       "id": 1785478,
@@ -1073,30 +1102,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
     },
     {
-      "id": 1120728,
-      "title": "Elf",
-      "year": 2003,
-      "release_date": "2003-11-07",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "runtime_minutes": 97,
-      "user_rating": 7.3,
-      "critic_score": 76,
-      "us_rating": "PG",
-      "plot": "After accidentally ending up at the North Pole as a baby, a young man is raised among Santa’s helpers. As an adult, he feels out of place and travels to Manhattan to find his biological father, a work-focused businessman, bringing his cheerful elf upbringing into an unfamiliar world.",
-      "trailer": "https://www.youtube.com/watch?v=14o38xfHlXc",
-      "imdb_id": "tt0319343",
-      "tmdb_id": 10719,
-      "watchmode_url": "https://www.watchmode.com/title/1120728/",
-      "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg"
-    },
-    {
       "id": 11074119,
       "title": "Steps",
       "year": 2026,
@@ -1163,7 +1168,7 @@ window.HYPE_MOVIES={
       "critic_score": 41,
       "us_rating": "PG",
       "plot": "A young boy is accidentally separated from his family and finds himself alone in New York during the Christmas season. With his dad’s credit card, he checks into a hotel, explores the city, and crosses paths with two familiar burglars whose plans he’s determined to stop.",
-      "trailer": "https://www.youtube.com/watch?v=GVAoz3cgjTY",
+      "trailer": "https://www.youtube.com/watch?v=k0kJieJ1k6k",
       "imdb_id": "tt0104431",
       "tmdb_id": 772,
       "watchmode_url": "https://www.watchmode.com/title/1168155/",
