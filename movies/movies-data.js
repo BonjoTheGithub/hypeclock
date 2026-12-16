@@ -1,11 +1,35 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-15T07:57:06.748Z",
+  "generated_at": "2026-12-16T04:51:52.336Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 54,
-  "tmdb_requests_this_refresh": 48,
+  "estimated_credits_this_refresh": 55,
+  "tmdb_requests_this_refresh": 49,
   "popular": [
+    {
+      "id": 1773876,
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "release_date": "2026-07-29",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 145,
+      "user_rating": 8,
+      "critic_score": 78,
+      "us_rating": "PG-13",
+      "plot": "A young crimefighter works full-time in a city that no longer remembers him, while his old friends move on without him. As he faces an unsettling change within himself, he may have to master it to stop a new threat endangering the city and those he cares about.",
+      "trailer": "https://www.youtube.com/watch?v=62bIsvRcPv0",
+      "imdb_id": "tt22084616",
+      "tmdb_id": 969681,
+      "watchmode_url": "https://www.watchmode.com/title/1773876/",
+      "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+    },
     {
       "id": 1914859,
       "title": "Clayface",
@@ -31,27 +55,50 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     },
     {
+      "id": 1740590,
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "release_date": "2026-12-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 151,
+      "user_rating": 6.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "imdb_id": "tt31378509",
+      "tmdb_id": 1170608,
+      "watchmode_url": "https://www.watchmode.com/title/1740590/",
+      "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+    },
+    {
       "id": 1688837,
       "title": "Avengers: Doomsday",
       "year": 2026,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "genres": [
         "Science Fiction",
         "Action",
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7.7,
+      "user_rating": 7.6,
       "critic_score": null,
       "us_rating": null,
-      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
     },
     {
@@ -75,6 +122,28 @@ window.HYPE_MOVIES={
       "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
+    },
+    {
+      "id": 11066915,
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime_minutes": 88,
+      "user_rating": 4.6,
+      "critic_score": null,
+      "us_rating": "R",
+      "plot": "When a coffeehouse faces closure over unpaid tabs, a man steps in after learning that one of its biggest debtors has lost his job and retirement payment. Taking the debtor’s place as a security guard, he finds himself in a series of increasingly complicated adventures.",
+      "trailer": null,
+      "imdb_id": "tt49892305",
+      "tmdb_id": 1584720,
+      "watchmode_url": "https://www.watchmode.com/title/11066915/",
+      "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
     },
     {
       "id": 1718228,
@@ -102,6 +171,30 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
     },
     {
+      "id": 11094026,
+      "title": "Proxies",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime_minutes": 126,
+      "user_rating": 7.7,
+      "critic_score": null,
+      "us_rating": "R",
+      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "imdb_id": "tt38973703",
+      "tmdb_id": 1623160,
+      "watchmode_url": "https://www.watchmode.com/title/11094026/",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
+    },
+    {
       "id": 11038894,
       "title": "Bad Day",
       "year": 2026,
@@ -110,7 +203,7 @@ window.HYPE_MOVIES={
         "Comedy"
       ],
       "runtime_minutes": 103,
-      "user_rating": 5.7,
+      "user_rating": 6,
       "critic_score": 33,
       "us_rating": "PG-13",
       "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
@@ -118,9 +211,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt37593192",
       "tmdb_id": 1515392,
       "watchmode_url": "https://www.watchmode.com/title/11038894/",
-      "poster_path": "/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
@@ -134,7 +227,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 132,
-      "user_rating": 8.7,
+      "user_rating": 8.6,
       "critic_score": 92,
       "us_rating": "PG-13",
       "plot": "A young girl and her classmate venture into a magical forest filled with enchanted creatures, allies, and formidable adversaries. They set out on a desperate quest to rescue her abducted baby brother from a murder of crows.",
@@ -194,30 +287,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
-    },
-    {
-      "id": 1773876,
-      "title": "Spider-Man: Brand New Day",
-      "year": 2026,
-      "release_date": "2026-07-29",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "runtime_minutes": 145,
-      "user_rating": 8,
-      "critic_score": 78,
-      "us_rating": "PG-13",
-      "plot": "A young crimefighter works full-time in a city that no longer remembers him, while his old friends move on without him. As he faces an unsettling change within himself, he may have to master it to stop a new threat endangering the city and those he cares about.",
-      "trailer": "https://www.youtube.com/watch?v=62bIsvRcPv0",
-      "imdb_id": "tt22084616",
-      "tmdb_id": 969681,
-      "watchmode_url": "https://www.watchmode.com/title/1773876/",
-      "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
       "id": 1951963,
@@ -290,29 +359,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg"
     },
     {
-      "id": 1740590,
-      "title": "Dune: Part Three",
-      "year": 2026,
-      "release_date": "2026-12-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 151,
-      "user_rating": 5.6,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "imdb_id": "tt31378509",
-      "tmdb_id": 1170608,
-      "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
-    },
-    {
       "id": 11039548,
       "title": "Operation Kabul",
       "year": 2025,
@@ -336,30 +382,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
-    },
-    {
-      "id": 11094026,
-      "title": "Proxies",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Drama"
-      ],
-      "runtime_minutes": 126,
-      "user_rating": 7.7,
-      "critic_score": null,
-      "us_rating": "R",
-      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
-      "imdb_id": "tt38973703",
-      "tmdb_id": 1623160,
-      "watchmode_url": "https://www.watchmode.com/title/11094026/",
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
       "id": 1939424,
@@ -452,29 +474,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
-    },
-    {
-      "id": 1729065,
-      "title": "Street Fighter",
-      "year": 2026,
-      "release_date": "2026-10-13",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "runtime_minutes": 120,
-      "user_rating": 6,
-      "critic_score": 43,
-      "us_rating": "PG-13",
-      "plot": "In 1993, two estranged fighters are drawn back into the ring when a mysterious recruiter invites them to compete in the World Warrior Tournament. As old tensions resurface amid a brutal contest, they must confront a conspiracy and reckon with the past that drove them apart.",
-      "trailer": "https://www.youtube.com/watch?v=U6sbm1OaJb8",
-      "imdb_id": "tt27419420",
-      "tmdb_id": 1153576,
-      "watchmode_url": "https://www.watchmode.com/title/1729065/",
-      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_path": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg"
     }
   ],
   "upcoming": [
@@ -482,48 +481,25 @@ window.HYPE_MOVIES={
       "id": 1688837,
       "title": "Avengers: Doomsday",
       "year": 2026,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-16",
       "genres": [
         "Science Fiction",
         "Action",
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7.7,
+      "user_rating": 7.6,
       "critic_score": null,
       "us_rating": null,
-      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
-    },
-    {
-      "id": 1740590,
-      "title": "Dune: Part Three",
-      "year": 2026,
-      "release_date": "2026-12-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 151,
-      "user_rating": 5.6,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "imdb_id": "tt31378509",
-      "tmdb_id": 1170608,
-      "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
       "id": 11098952,
@@ -542,9 +518,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt33335610",
       "tmdb_id": 1630464,
       "watchmode_url": "https://www.watchmode.com/title/11098952/",
-      "poster_path": "/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+      "poster_path": "/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
       "backdrop_path": "/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg"
     },
     {
@@ -583,7 +559,7 @@ window.HYPE_MOVIES={
         "Romance"
       ],
       "runtime_minutes": 114,
-      "user_rating": 7,
+      "user_rating": 6.9,
       "critic_score": null,
       "us_rating": null,
       "plot": "In Edinburgh in 1810, two female teachers are drawn into a scandal after one of their pupils accuses them of having a love affair.",
@@ -595,30 +571,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/WXvo64J78OGrqZko0t0DWWgavY.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg"
-    },
-    {
-      "id": 11001666,
-      "title": "Artificial",
-      "year": 2026,
-      "release_date": "2026-12-25",
-      "genres": [
-        "History",
-        "Drama",
-        "Comedy"
-      ],
-      "runtime_minutes": 141,
-      "user_rating": 6.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-      "trailer": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
-      "imdb_id": "tt37171180",
-      "tmdb_id": 1492198,
-      "watchmode_url": "https://www.watchmode.com/title/11001666/",
-      "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg"
     },
     {
       "id": 11079177,
@@ -677,7 +629,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 90,
-      "user_rating": 5.5,
+      "user_rating": 5.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "After losing his father, a young man finds unfinished scripts and a handkerchief bearing the name “Billy Knight.” Drawn into a search for the mysterious, reclusive figure, he ventures through Hollywood while confronting grief, creative ambition, and the tension between imagined worlds and everyday life.",
@@ -806,6 +758,51 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg"
+    },
+    {
+      "id": 11231890,
+      "title": "Gods Don't Give Gifts",
+      "year": 2026,
+      "release_date": "2027-01-22",
+      "genres": [
+        "Science Fiction",
+        "Animation"
+      ],
+      "runtime_minutes": 107,
+      "user_rating": 1.8,
+      "critic_score": null,
+      "us_rating": "R",
+      "plot": "A film exploring the fallout of humanity using technology to overcome limits such as death and memory, and how those changes affect what it means to be human.",
+      "trailer": "https://www.youtube.com/watch?v=rTPLUIvZlz8",
+      "imdb_id": "tt43702464",
+      "tmdb_id": 1736335,
+      "watchmode_url": "https://www.watchmode.com/title/11231890/",
+      "poster_path": "/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
+      "backdrop_path": "/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg"
+    },
+    {
+      "id": 11111275,
+      "title": "70 Up",
+      "year": 2026,
+      "release_date": "2027-01-24",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime_minutes": 148,
+      "user_rating": 8.6,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "The final installment revisits 14 people first filmed as children, now in their seventies, after decades of returning to the camera every seven years. Their lives offer a perspective on how Britain and expectations have changed over time.",
+      "trailer": "https://www.youtube.com/watch?v=_CX2NfMsbYs",
+      "imdb_id": "tt41858262",
+      "tmdb_id": 1649424,
+      "watchmode_url": "https://www.watchmode.com/title/11111275/",
+      "poster_path": "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "backdrop_path": "/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg"
     },
     {
       "id": 1866679,
@@ -976,55 +973,28 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
-      "id": 1481113,
-      "title": "Zootopia",
-      "year": 2016,
-      "release_date": "2016-02-11",
+      "id": 1403455,
+      "title": "The Lion King",
+      "year": 1994,
+      "release_date": "1994-06-15",
       "genres": [
         "Animation",
-        "Adventure",
         "Family",
-        "Comedy"
+        "Drama"
       ],
-      "runtime_minutes": 109,
-      "user_rating": 8.2,
-      "critic_score": 88,
-      "us_rating": "PG",
-      "plot": "In a city where animals of many kinds live together, a determined young rabbit joins the police force and gets her first chance to prove herself. She teams up with a street-smart fox to investigate a puzzling case, navigating city life and the assumptions people make about one another.",
-      "trailer": "https://www.youtube.com/watch?v=jWM0ct-OLsM",
-      "imdb_id": "tt2948356",
-      "tmdb_id": 269149,
-      "watchmode_url": "https://www.watchmode.com/title/1481113/",
-      "poster_path": "/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
-      "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg"
-    },
-    {
-      "id": 1346023,
-      "title": "Shrek",
-      "year": 2001,
-      "release_date": "2001-05-18",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Fantasy",
-        "Adventure",
-        "Family"
-      ],
-      "runtime_minutes": 90,
-      "user_rating": 8.1,
-      "critic_score": 87,
-      "us_rating": null,
-      "plot": "A grumpy ogre sets out to rescue a princess from a dragon-guarded tower, hoping to reclaim his quiet home. He makes the journey with a talkative donkey, an unlikely companion.",
-      "trailer": "https://www.youtube.com/watch?v=HobeWN9DnsY",
-      "imdb_id": "tt0126029",
-      "tmdb_id": 808,
-      "watchmode_url": "https://www.watchmode.com/title/1346023/",
-      "poster_path": "/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
-      "backdrop_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg"
+      "runtime_minutes": 89,
+      "user_rating": 8.4,
+      "critic_score": 90,
+      "us_rating": "G",
+      "plot": "A young lion prince grows up hoping to rule the Pride Lands one day, while his uncle schemes to claim the throne. After facing betrayal and loss, the prince must reckon with his past and decide where he belongs in the circle of life.",
+      "trailer": "https://www.youtube.com/watch?v=lFzVJEksoDY",
+      "imdb_id": "tt0110357",
+      "tmdb_id": 8587,
+      "watchmode_url": "https://www.watchmode.com/title/1403455/",
+      "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "backdrop_path": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg"
     },
     {
       "id": 1785478,
@@ -1101,6 +1071,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
+    },
+    {
+      "id": 1120728,
+      "title": "Elf",
+      "year": 2003,
+      "release_date": "2003-11-07",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime_minutes": 97,
+      "user_rating": 7.3,
+      "critic_score": 76,
+      "us_rating": "PG",
+      "plot": "After accidentally ending up at the North Pole as a baby, a young man is raised among Santa’s helpers. As an adult, he feels out of place and travels to Manhattan to find his biological father, a work-focused businessman, bringing his cheerful elf upbringing into an unfamiliar world.",
+      "trailer": "https://www.youtube.com/watch?v=14o38xfHlXc",
+      "imdb_id": "tt0319343",
+      "tmdb_id": 10719,
+      "watchmode_url": "https://www.watchmode.com/title/1120728/",
+      "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "backdrop_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg"
     },
     {
       "id": 11074119,
