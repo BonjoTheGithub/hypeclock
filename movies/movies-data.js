@@ -1,11 +1,33 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-16T20:01:46.887Z",
+  "generated_at": "2026-12-17T16:56:10.748Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 55,
-  "tmdb_requests_this_refresh": 49,
+  "estimated_credits_this_refresh": 56,
+  "tmdb_requests_this_refresh": 50,
   "popular": [
+    {
+      "id": 11038894,
+      "title": "Bad Day",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 5.9,
+      "critic_score": 32,
+      "us_rating": "PG-13",
+      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+      "imdb_id": "tt37593192",
+      "tmdb_id": 1515392,
+      "watchmode_url": "https://www.watchmode.com/title/11038894/",
+      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
+    },
     {
       "id": 1773876,
       "title": "Spider-Man: Brand New Day",
@@ -31,6 +53,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
+      "id": 1740590,
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "release_date": "2026-12-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 151,
+      "user_rating": 7.8,
+      "critic_score": null,
+      "us_rating": "PG-13",
+      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "imdb_id": "tt31378509",
+      "tmdb_id": 1170608,
+      "watchmode_url": "https://www.watchmode.com/title/1740590/",
+      "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+    },
+    {
       "id": 1688837,
       "title": "Avengers: Doomsday",
       "year": 2026,
@@ -41,7 +86,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7.2,
+      "user_rating": 7.1,
       "critic_score": null,
       "us_rating": null,
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
@@ -53,29 +98,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
-    },
-    {
-      "id": 1740590,
-      "title": "Dune: Part Three",
-      "year": 2026,
-      "release_date": "2026-12-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 151,
-      "user_rating": 7.3,
-      "critic_score": null,
-      "us_rating": "PG-13",
-      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "imdb_id": "tt31378509",
-      "tmdb_id": 1170608,
-      "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
       "id": 11066915,
@@ -124,28 +146,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
-      "id": 11038894,
-      "title": "Bad Day",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 5.9,
-      "critic_score": 33,
-      "us_rating": "PG-13",
-      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "imdb_id": "tt37593192",
-      "tmdb_id": 1515392,
-      "watchmode_url": "https://www.watchmode.com/title/11038894/",
-      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
-    },
-    {
       "id": 1682009,
       "title": "Wildwood",
       "year": 2026,
@@ -189,9 +189,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1300968,
       "watchmode_url": "https://www.watchmode.com/title/1830085/",
       "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdrop_path": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
     },
     {
       "id": 1869118,
@@ -213,9 +213,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1368337,
       "watchmode_url": "https://www.watchmode.com/title/1869118/",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "backdrop_path": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
     },
     {
       "id": 1644435,
@@ -265,6 +265,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     },
     {
+      "id": 1496273,
+      "title": "Dune",
+      "year": 2021,
+      "release_date": "2021-09-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 155,
+      "user_rating": 8.1,
+      "critic_score": 79,
+      "us_rating": "PG-13",
+      "plot": "A gifted young man travels with his family to a perilous desert planet, where powerful forces clash over its valuable resource. As danger closes in, he must face his fears to protect the future of his family and their people.",
+      "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
+      "imdb_id": "tt1160419",
+      "tmdb_id": 438631,
+      "watchmode_url": "https://www.watchmode.com/title/1496273/",
+      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdrop_path": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
+    },
+    {
       "id": 1951963,
       "title": "How to Rob a Bank",
       "year": 2026,
@@ -275,7 +298,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 126,
-      "user_rating": 6.5,
+      "user_rating": 6.4,
       "critic_score": 46,
       "us_rating": "R",
       "plot": "A social media-savvy crew broadcasts a series of daring bank robberies, drawing the attention of a veteran federal agent and a brilliant software engineer. As the unlikely pair closes in, the criminals attempt an increasingly ambitious heist while their online fame raises the stakes.",
@@ -345,7 +368,7 @@ window.HYPE_MOVIES={
         "War"
       ],
       "runtime_minutes": 97,
-      "user_rating": 5.1,
+      "user_rating": 5.2,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A Hungarian doctor's story intersects with soldiers fighting to protect others and refugees trying to escape a city torn by war.",
@@ -392,7 +415,7 @@ window.HYPE_MOVIES={
         "Drama",
         "History"
       ],
-      "runtime_minutes": 129,
+      "runtime_minutes": 128,
       "user_rating": 8.4,
       "critic_score": 78,
       "us_rating": null,
@@ -451,56 +474,9 @@ window.HYPE_MOVIES={
       "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
-    },
-    {
-      "id": 1496273,
-      "title": "Dune",
-      "year": 2021,
-      "release_date": "2021-09-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 155,
-      "user_rating": 8.1,
-      "critic_score": 79,
-      "us_rating": "PG-13",
-      "plot": "A gifted young man travels with his family to a perilous desert planet, where powerful forces clash over its valuable resource. As danger closes in, he must face his fears to protect the future of his family and their people.",
-      "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
-      "imdb_id": "tt1160419",
-      "tmdb_id": 438631,
-      "watchmode_url": "https://www.watchmode.com/title/1496273/",
-      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_path": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
     }
   ],
   "upcoming": [
-    {
-      "id": 1688837,
-      "title": "Avengers: Doomsday",
-      "year": 2026,
-      "release_date": "2026-12-16",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "runtime_minutes": 152,
-      "user_rating": 7.2,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
-      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "imdb_id": "tt21357150",
-      "tmdb_id": 1003596,
-      "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
-    },
     {
       "id": 11098952,
       "title": "Clarissa",
@@ -510,7 +486,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 125,
-      "user_rating": 6.6,
+      "user_rating": 6.7,
       "critic_score": 81,
       "us_rating": null,
       "plot": "Across one day in Lagos, a woman prepares to host a high-society party as her past resurfaces through old friends and loves. Meanwhile, a young soldier struggles with memories of what he has witnessed and endured.",
@@ -645,7 +621,7 @@ window.HYPE_MOVIES={
     {
       "id": 11079242,
       "title": "Light Pillar",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-08",
       "genres": [
         "Animation",
@@ -692,7 +668,7 @@ window.HYPE_MOVIES={
     {
       "id": 1938122,
       "title": "5 More Minutes",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Fantasy",
@@ -732,9 +708,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt37340919",
       "tmdb_id": 1439881,
       "watchmode_url": "https://www.watchmode.com/title/1958617/",
-      "poster_path": "/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
+      "poster_path": "/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
       "backdrop_path": "/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/alMUBF4Nryh0qI3omnK5qPkciWD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hELYsbzIFP5ECm0RXxMrcz2ZcIc.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ekUqspB5SSRXF4Sy2ZC8eSLhMxt.jpg"
     },
     {
@@ -743,8 +719,9 @@ window.HYPE_MOVIES={
       "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
+        "Animation",
         "Science Fiction",
-        "Animation"
+        "Thriller"
       ],
       "runtime_minutes": 107,
       "user_rating": 1.7,
@@ -834,7 +811,7 @@ window.HYPE_MOVIES={
     {
       "id": 11022311,
       "title": "The Man I Love",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-02-03",
       "genres": [
         "Drama",
@@ -857,7 +834,7 @@ window.HYPE_MOVIES={
     {
       "id": 11016190,
       "title": "Woman Unknown",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-02-04",
       "genres": [
         "Drama",
@@ -948,6 +925,28 @@ window.HYPE_MOVIES={
       "backdrop_path": "/rU13DY9MjRWAOn84AxxT92uW4kf.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rU13DY9MjRWAOn84AxxT92uW4kf.jpg"
+    },
+    {
+      "id": 11225560,
+      "title": "Falling House",
+      "year": 2026,
+      "release_date": "2027-02-17",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 124,
+      "user_rating": 7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A modest family on the outskirts of Tehran faces the imminent loss of their home to a vast redevelopment project. As the father, a prison guard, confronts accusations of corruption, he also learns that his eldest daughter is secretly planning to leave Iran, intensifying tensions as demolition approaches.",
+      "trailer": "https://www.youtube.com/watch?v=bFnRNbzH8QE",
+      "imdb_id": "tt43704167",
+      "tmdb_id": 1736497,
+      "watchmode_url": "https://www.watchmode.com/title/11225560/",
+      "poster_path": "/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
+      "backdrop_path": "/1bwErBkD51s4uWDytzqDTwCIMEf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1bwErBkD51s4uWDytzqDTwCIMEf.jpg"
     }
   ],
   "kids": [
@@ -975,30 +974,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
-    },
-    {
-      "id": 1403455,
-      "title": "The Lion King",
-      "year": 1994,
-      "release_date": "1994-06-15",
-      "genres": [
-        "Animation",
-        "Family",
-        "Drama"
-      ],
-      "runtime_minutes": 89,
-      "user_rating": 8.4,
-      "critic_score": 90,
-      "us_rating": "G",
-      "plot": "A young lion prince grows up hoping to rule the Pride Lands one day, while his uncle schemes to claim the throne. After facing betrayal and loss, the prince must reckon with his past and decide where he belongs in the circle of life.",
-      "trailer": "https://www.youtube.com/watch?v=lFzVJEksoDY",
-      "imdb_id": "tt0110357",
-      "tmdb_id": 8587,
-      "watchmode_url": "https://www.watchmode.com/title/1403455/",
-      "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
-      "backdrop_path": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg"
     },
     {
       "id": 1749638,
@@ -1100,6 +1075,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
+    },
+    {
+      "id": 1120728,
+      "title": "Elf",
+      "year": 2003,
+      "release_date": "2003-11-07",
+      "genres": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "runtime_minutes": 97,
+      "user_rating": 7.3,
+      "critic_score": 76,
+      "us_rating": "PG",
+      "plot": "After accidentally ending up at the North Pole as a baby, a young man is raised among Santa’s helpers. As an adult, he feels out of place and travels to Manhattan to find his biological father, a work-focused businessman, bringing his cheerful elf upbringing into an unfamiliar world.",
+      "trailer": "https://www.youtube.com/watch?v=14o38xfHlXc",
+      "imdb_id": "tt0319343",
+      "tmdb_id": 10719,
+      "watchmode_url": "https://www.watchmode.com/title/1120728/",
+      "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "backdrop_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg"
     },
     {
       "id": 11074119,
