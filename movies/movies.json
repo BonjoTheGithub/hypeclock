@@ -1,33 +1,11 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-17T16:56:10.748Z",
+  "generated_at": "2026-12-18T16:29:39.095Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 56,
-  "tmdb_requests_this_refresh": 50,
+  "estimated_credits_this_refresh": 57,
+  "tmdb_requests_this_refresh": 49,
   "popular": [
-    {
-      "id": 11038894,
-      "title": "Bad Day",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 5.9,
-      "critic_score": 32,
-      "us_rating": "PG-13",
-      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "imdb_id": "tt37593192",
-      "tmdb_id": 1515392,
-      "watchmode_url": "https://www.watchmode.com/title/11038894/",
-      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
-    },
     {
       "id": 1773876,
       "title": "Spider-Man: Brand New Day",
@@ -62,8 +40,8 @@
         "Adventure"
       ],
       "runtime_minutes": 151,
-      "user_rating": 7.8,
-      "critic_score": null,
+      "user_rating": 8,
+      "critic_score": 71,
       "us_rating": "PG-13",
       "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
@@ -88,7 +66,7 @@
       "runtime_minutes": 152,
       "user_rating": 7.1,
       "critic_score": null,
-      "us_rating": null,
+      "us_rating": "PG-13",
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
       "imdb_id": "tt21357150",
@@ -146,28 +124,26 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
-      "id": 1682009,
-      "title": "Wildwood",
+      "id": 11038894,
+      "title": "Bad Day",
       "year": 2026,
-      "release_date": "2026-10-22",
+      "release_date": "2026-12-11",
       "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
+        "Comedy"
       ],
-      "runtime_minutes": 132,
-      "user_rating": 8.6,
-      "critic_score": 92,
+      "runtime_minutes": 103,
+      "user_rating": 5.9,
+      "critic_score": 32,
       "us_rating": "PG-13",
-      "plot": "A young girl and her classmate venture into a magical forest filled with enchanted creatures, allies, and formidable adversaries. They set out on a desperate quest to rescue her abducted baby brother from a murder of crows.",
-      "trailer": "https://www.youtube.com/watch?v=POneS8h1jyU",
-      "imdb_id": "tt2056785",
-      "tmdb_id": 791523,
-      "watchmode_url": "https://www.watchmode.com/title/1682009/",
-      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
+      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
+      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+      "imdb_id": "tt37593192",
+      "tmdb_id": 1515392,
+      "watchmode_url": "https://www.watchmode.com/title/11038894/",
+      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
     },
     {
       "id": 1830085,
@@ -182,7 +158,7 @@
       "runtime_minutes": 159,
       "user_rating": 7.6,
       "critic_score": 61,
-      "us_rating": null,
+      "us_rating": "PG-13",
       "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
       "trailer": "https://www.youtube.com/watch?v=lYXtL5TreOE",
       "imdb_id": "tt32558705",
@@ -253,7 +229,7 @@
       "runtime_minutes": 109,
       "user_rating": 7.5,
       "critic_score": 68,
-      "us_rating": null,
+      "us_rating": "R",
       "plot": "A Hollywood actor’s rise is cut short when a crime boss’s actions leave him disfigured. After an experimental treatment restores his appearance, it also unsettles his grip on reality, sending him down a destructive path of revenge.",
       "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
       "imdb_id": "tt34890576",
@@ -283,9 +259,9 @@
       "tmdb_id": 438631,
       "watchmode_url": "https://www.watchmode.com/title/1496273/",
       "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_path": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+      "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
       "id": 1951963,
@@ -323,7 +299,7 @@
       "runtime_minutes": 103,
       "user_rating": 7.9,
       "critic_score": 65,
-      "us_rating": null,
+      "us_rating": "PG",
       "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
       "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
       "imdb_id": "tt0099785",
@@ -382,29 +358,28 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg"
     },
     {
-      "id": 1718228,
-      "title": "The Man with the Bag",
+      "id": 1682009,
+      "title": "Wildwood",
       "year": 2026,
-      "release_date": "2026-12-02",
+      "release_date": "2026-10-22",
       "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
+        "Animation",
+        "Fantasy",
+        "Adventure"
       ],
-      "runtime_minutes": 114,
-      "user_rating": 5.8,
-      "critic_score": 32,
-      "us_rating": "PG",
-      "plot": "After Santa’s magic bag is stolen, he enlists a thief from his naughty list to help retrieve it. With Santa, the thief’s daughter, and a group of misfits, they set out to save Christmas.",
-      "trailer": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
-      "imdb_id": "tt16995302",
-      "tmdb_id": 1137888,
-      "watchmode_url": "https://www.watchmode.com/title/1718228/",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"
+      "runtime_minutes": 132,
+      "user_rating": 8.6,
+      "critic_score": 92,
+      "us_rating": "PG-13",
+      "plot": "A young girl and her classmate venture into a magical forest filled with enchanted creatures, allies, and formidable adversaries. They set out on a desperate quest to rescue her abducted baby brother from a murder of crows.",
+      "trailer": "https://www.youtube.com/watch?v=POneS8h1jyU",
+      "imdb_id": "tt2056785",
+      "tmdb_id": 791523,
+      "watchmode_url": "https://www.watchmode.com/title/1682009/",
+      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
     },
     {
       "id": 1897899,
@@ -417,9 +392,9 @@
       ],
       "runtime_minutes": 128,
       "user_rating": 8.4,
-      "critic_score": 78,
-      "us_rating": null,
-      "plot": "An unknown actor believes he is meant not only to write a boxing story but also to play its central fighter. Told no at every turn, he risks everything to hold onto the lead role and bring his vision to life.",
+      "critic_score": 77,
+      "us_rating": "PG-13",
+      "plot": "A struggling actor with a speech impediment writes a script that a major studio wants to buy, but insists on playing the lead himself. Rather than accept a life-changing offer, he works for little pay to get the film made on his terms.",
       "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
       "imdb_id": "tt11995650",
       "tmdb_id": 1286656,
@@ -454,26 +429,51 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
     },
     {
-      "id": 11229535,
-      "title": "You Can See Everything",
-      "year": 2026,
-      "release_date": "2026-10-16",
+      "id": 1184713,
+      "title": "Interstellar",
+      "year": 2014,
+      "release_date": "2014-11-04",
       "genres": [
-        "Documentary"
+        "Adventure",
+        "Drama",
+        "Science Fiction"
       ],
-      "runtime_minutes": 175,
-      "user_rating": 8.5,
-      "critic_score": 97,
-      "us_rating": null,
-      "plot": "Thirty-four days before she is due to begin a prison sentence, a notorious Silicon Valley founder invites a skeptical film crew to document her daily life. What starts as an intimate portrait develops into a three-year journey.",
-      "trailer": "https://www.youtube.com/watch?v=HvW_N5p1q44",
-      "imdb_id": "tt45368240",
-      "tmdb_id": 1765072,
-      "watchmode_url": "https://www.watchmode.com/title/11229535/",
-      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg"
+      "runtime_minutes": 169,
+      "user_rating": 8.6,
+      "critic_score": 74,
+      "us_rating": "PG-13",
+      "plot": "As Earth becomes increasingly difficult to live on, a former pilot joins a group of explorers on a mission to seek a possible new home for humanity. Using a newly discovered wormhole to travel vast distances, the team faces an uncertain journey with the future of people on Earth at stake.",
+      "trailer": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "imdb_id": "tt0816692",
+      "tmdb_id": 157336,
+      "watchmode_url": "https://www.watchmode.com/title/1184713/",
+      "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
+    },
+    {
+      "id": 1700278,
+      "title": "War of the Worlds",
+      "year": 2025,
+      "release_date": "2025-07-29",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "runtime_minutes": 91,
+      "user_rating": 2.6,
+      "critic_score": 5,
+      "us_rating": "PG-13",
+      "plot": "A Homeland Security analyst uses a mass surveillance program to monitor potential threats. When an attack by an unknown entity begins, he starts questioning whether the government is concealing information from him and the rest of the world.",
+      "trailer": "https://www.youtube.com/watch?v=d9erkpdh5o0",
+      "imdb_id": "tt13186306",
+      "tmdb_id": 755898,
+      "watchmode_url": "https://www.watchmode.com/title/1700278/",
+      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+      "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
     }
   ],
   "upcoming": [
@@ -488,15 +488,15 @@
       "runtime_minutes": 125,
       "user_rating": 6.7,
       "critic_score": 81,
-      "us_rating": null,
+      "us_rating": "R",
       "plot": "Across one day in Lagos, a woman prepares to host a high-society party as her past resurfaces through old friends and loves. Meanwhile, a young soldier struggles with memories of what he has witnessed and endured.",
       "trailer": "https://www.youtube.com/watch?v=sJAqmdXaM8U",
       "imdb_id": "tt33335610",
       "tmdb_id": 1630464,
       "watchmode_url": "https://www.watchmode.com/title/11098952/",
-      "poster_path": "/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
+      "poster_path": "/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
       "backdrop_path": "/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dRa0MqKx6HHMsO0ju6KAp6F8fHK.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg"
     },
     {
@@ -679,7 +679,7 @@
       "critic_score": null,
       "us_rating": null,
       "plot": "An on-the-rocks couple retreat to a secluded countryside home for the weekend in an effort to repair their marriage. They're greeted by the singular head of the real estate agency who shows them around the place and hands over the keys. Just before he leaves, however, the entire world slips into a time loop, and the last five minutes begin to repeat endlessly.",
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=MIN6dmv9YzM",
       "imdb_id": "tt38632412",
       "tmdb_id": 1422441,
       "watchmode_url": "https://www.watchmode.com/title/1938122/",
@@ -736,6 +736,28 @@
       "backdrop_path": "/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg"
+    },
+    {
+      "id": 11111275,
+      "title": "70 Up",
+      "year": 2027,
+      "release_date": "2027-01-24",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime_minutes": 148,
+      "user_rating": 8.6,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "The final installment revisits 14 people first filmed as children, now in their seventies, after decades of returning to the camera every seven years. Their lives offer a perspective on how Britain and expectations have changed over time.",
+      "trailer": "https://www.youtube.com/watch?v=_CX2NfMsbYs",
+      "imdb_id": "tt41858262",
+      "tmdb_id": 1649424,
+      "watchmode_url": "https://www.watchmode.com/title/11111275/",
+      "poster_path": "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "backdrop_path": "/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg"
     },
     {
       "id": 1866679,
@@ -922,31 +944,9 @@
       "tmdb_id": 1562032,
       "watchmode_url": "https://www.watchmode.com/title/11050223/",
       "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_path": "/rU13DY9MjRWAOn84AxxT92uW4kf.jpg",
+      "backdrop_path": "/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rU13DY9MjRWAOn84AxxT92uW4kf.jpg"
-    },
-    {
-      "id": 11225560,
-      "title": "Falling House",
-      "year": 2026,
-      "release_date": "2027-02-17",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 124,
-      "user_rating": 7,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A modest family on the outskirts of Tehran faces the imminent loss of their home to a vast redevelopment project. As the father, a prison guard, confronts accusations of corruption, he also learns that his eldest daughter is secretly planning to leave Iran, intensifying tensions as demolition approaches.",
-      "trailer": "https://www.youtube.com/watch?v=bFnRNbzH8QE",
-      "imdb_id": "tt43704167",
-      "tmdb_id": 1736497,
-      "watchmode_url": "https://www.watchmode.com/title/11225560/",
-      "poster_path": "/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
-      "backdrop_path": "/1bwErBkD51s4uWDytzqDTwCIMEf.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1bwErBkD51s4uWDytzqDTwCIMEf.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg"
     }
   ],
   "kids": [
@@ -976,6 +976,30 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
+      "id": 1403455,
+      "title": "The Lion King",
+      "year": 1994,
+      "release_date": "1994-06-15",
+      "genres": [
+        "Animation",
+        "Family",
+        "Drama"
+      ],
+      "runtime_minutes": 89,
+      "user_rating": 8.4,
+      "critic_score": 90,
+      "us_rating": "G",
+      "plot": "A young lion prince grows up hoping to rule the Pride Lands one day, while his uncle schemes to claim the throne. After facing betrayal and loss, the prince must reckon with his past and decide where he belongs in the circle of life.",
+      "trailer": "https://www.youtube.com/watch?v=lFzVJEksoDY",
+      "imdb_id": "tt0110357",
+      "tmdb_id": 8587,
+      "watchmode_url": "https://www.watchmode.com/title/1403455/",
+      "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "backdrop_path": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg"
+    },
+    {
       "id": 1749638,
       "title": "The Wild Robot",
       "year": 2024,
@@ -999,6 +1023,79 @@
       "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
+    },
+    {
+      "id": 1168153,
+      "title": "Home Alone",
+      "year": 1990,
+      "release_date": "1990-11-16",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 7.9,
+      "critic_score": 65,
+      "us_rating": "PG",
+      "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
+      "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
+      "imdb_id": "tt0099785",
+      "tmdb_id": 771,
+      "watchmode_url": "https://www.watchmode.com/title/1168153/",
+      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+    },
+    {
+      "id": 1141228,
+      "title": "Frozen",
+      "year": 2013,
+      "release_date": "2013-11-20",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.6,
+      "critic_score": 82,
+      "us_rating": "PG",
+      "plot": "A young princess sets out on a dangerous journey to end an eternal winter that has fallen over her kingdom. She travels with an ice delivery man, his reindeer, and a snowman, and discovers the importance of friendship, courage, family, and love.",
+      "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
+      "imdb_id": "tt2294629",
+      "tmdb_id": 109445,
+      "watchmode_url": "https://www.watchmode.com/title/1141228/",
+      "poster_path": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg"
+    },
+    {
+      "id": 1823785,
+      "title": "Toy Story 5",
+      "year": 2026,
+      "release_date": "2026-06-17",
+      "genres": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.5,
+      "critic_score": 83,
+      "us_rating": "PG",
+      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
+      "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
+      "imdb_id": "tt29355505",
+      "tmdb_id": 1084244,
+      "watchmode_url": "https://www.watchmode.com/title/1823785/",
+      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
     },
     {
       "id": 1785478,
@@ -1025,56 +1122,6 @@
       "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg"
-    },
-    {
-      "id": 1823785,
-      "title": "Toy Story 5",
-      "year": 2026,
-      "release_date": "2026-06-17",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.5,
-      "critic_score": 83,
-      "us_rating": null,
-      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
-      "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
-      "imdb_id": "tt29355505",
-      "tmdb_id": 1084244,
-      "watchmode_url": "https://www.watchmode.com/title/1823785/",
-      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
-    },
-    {
-      "id": 1624092,
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "release_date": "2026-08-20",
-      "genres": [
-        "Comedy",
-        "Adventure",
-        "Family",
-        "Animation"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 7.4,
-      "critic_score": 87,
-      "us_rating": null,
-      "plot": "After Acme products repeatedly fail during a coyote’s pursuit of a speedy bird, he hires a billboard lawyer to sue the company. Their case brings the familiar cartoon mishaps into a courtroom.",
-      "trailer": "https://www.youtube.com/watch?v=H-43VeYGiPM",
-      "imdb_id": "tt1756855",
-      "tmdb_id": 1204680,
-      "watchmode_url": "https://www.watchmode.com/title/1624092/",
-      "poster_path": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-      "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
     },
     {
       "id": 1120728,
@@ -1151,55 +1198,6 @@
       "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-    },
-    {
-      "id": 1168155,
-      "title": "Home Alone 2: Lost in New York",
-      "year": 1992,
-      "release_date": "1992-11-15",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Adventure"
-      ],
-      "runtime_minutes": 120,
-      "user_rating": 6.8,
-      "critic_score": 41,
-      "us_rating": "PG",
-      "plot": "A young boy is accidentally separated from his family and finds himself alone in New York during the Christmas season. With his dad’s credit card, he checks into a hotel, explores the city, and crosses paths with two familiar burglars whose plans he’s determined to stop.",
-      "trailer": "https://www.youtube.com/watch?v=k0kJieJ1k6k",
-      "imdb_id": "tt0104431",
-      "tmdb_id": 772,
-      "watchmode_url": "https://www.watchmode.com/title/1168155/",
-      "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-      "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg"
-    },
-    {
-      "id": 1395678,
-      "title": "The Grinch",
-      "year": 2018,
-      "release_date": "2018-11-08",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "runtime_minutes": 85,
-      "user_rating": 6.5,
-      "critic_score": 56,
-      "us_rating": "PG",
-      "plot": "When Whoville prepares for its annual Christmas celebration, a grumpy creature plans to spoil the festivities. A young resident may give him reason to rethink his scheme.",
-      "trailer": "https://www.youtube.com/watch?v=vjnqABgxfO0",
-      "imdb_id": "tt2709692",
-      "tmdb_id": 360920,
-      "watchmode_url": "https://www.watchmode.com/title/1395678/",
-      "poster_path": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-      "backdrop_path": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg"
     }
   ]
 }
