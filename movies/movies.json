@@ -1,7 +1,7 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-19T15:36:27.348Z",
+  "generated_at": "2026-12-20T15:50:21.629Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -44,7 +44,7 @@
       "user_rating": 8,
       "critic_score": 78,
       "us_rating": "PG-13",
-      "plot": "A young crimefighter works full-time in a city that no longer remembers him, while his old friends move on without him. As he faces an unsettling change within himself, he may have to master it to stop a new threat endangering the city and those he cares about.",
+      "plot": "As Spider-Man, a young man fights crime in a world that no longer remembers him while watching his old friends move on. The strain sparks a change he may not be able to control, just as an unseen threat puts the city and those he loves in danger.",
       "trailer": "https://www.youtube.com/watch?v=62bIsvRcPv0",
       "imdb_id": "tt22084616",
       "tmdb_id": 969681,
@@ -88,8 +88,8 @@
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7,
-      "critic_score": 49,
+      "user_rating": 7.1,
+      "critic_score": 45,
       "us_rating": "PG-13",
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
       "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
@@ -124,6 +124,31 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
     },
     {
+      "id": 1901213,
+      "title": "Ray Gunn",
+      "year": 2026,
+      "release_date": "2026-12-02",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "runtime_minutes": 120,
+      "user_rating": 7.7,
+      "critic_score": 83,
+      "us_rating": "PG",
+      "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
+      "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+      "imdb_id": "tt18270542",
+      "tmdb_id": 940009,
+      "watchmode_url": "https://www.watchmode.com/title/1901213/",
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop_path": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
+    },
+    {
       "id": 11038894,
       "title": "Bad Day",
       "year": 2026,
@@ -146,6 +171,29 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
     },
     {
+      "id": 1897899,
+      "title": "I Play Rocky",
+      "year": 2026,
+      "release_date": "2026-11-06",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "runtime_minutes": 128,
+      "user_rating": 8.4,
+      "critic_score": 77,
+      "us_rating": "PG-13",
+      "plot": "A struggling actor with a speech impediment writes a script that a major studio wants to buy, but insists on playing the lead himself. Rather than accept a life-changing offer, he works for little pay to get the film made on his terms.",
+      "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
+      "imdb_id": "tt11995650",
+      "tmdb_id": 1286656,
+      "watchmode_url": "https://www.watchmode.com/title/1897899/",
+      "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
       "id": 1869118,
       "title": "The Odyssey",
       "year": 2026,
@@ -165,9 +213,9 @@
       "tmdb_id": 1368337,
       "watchmode_url": "https://www.watchmode.com/title/1869118/",
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_path": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg"
     },
     {
       "id": 1644435,
@@ -182,7 +230,7 @@
       "user_rating": 8.5,
       "critic_score": 86,
       "us_rating": "PG-13",
-      "plot": "A young heir joins a desert people as he pursues revenge against those who destroyed his family. As he faces a choice between love and the fate of the universe, he seeks to avert a future he alone can foresee.",
+      "plot": "On a desert planet, a young heir joins its native people and sets out on a path of revenge against those who destroyed his family. As he faces a choice between love and the fate of the known universe, he tries to avert a terrible future he alone can foresee.",
       "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
       "imdb_id": "tt15239678",
       "tmdb_id": 693134,
@@ -212,9 +260,9 @@
       "tmdb_id": 1300968,
       "watchmode_url": "https://www.watchmode.com/title/1830085/",
       "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+      "backdrop_path": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
     },
     {
       "id": 1914859,
@@ -264,30 +312,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
-      "id": 1951963,
-      "title": "How to Rob a Bank",
-      "year": 2026,
-      "release_date": "2026-11-10",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime_minutes": 126,
-      "user_rating": 6.4,
-      "critic_score": 46,
-      "us_rating": "R",
-      "plot": "A social media-savvy crew broadcasts a series of daring bank robberies, drawing the attention of a veteran federal agent and a brilliant software engineer. As the unlikely pair closes in, the criminals attempt an increasingly ambitious heist while their online fame raises the stakes.",
-      "trailer": "https://www.youtube.com/watch?v=ORxw68y3lyw",
-      "imdb_id": "tt35866986",
-      "tmdb_id": 1437511,
-      "watchmode_url": "https://www.watchmode.com/title/1951963/",
-      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"
-    },
-    {
       "id": 1168153,
       "title": "Home Alone",
       "year": 1990,
@@ -312,7 +336,7 @@
     },
     {
       "id": 1885275,
-      "title": "Ramayana: Rise of a Legend",
+      "title": "Ramayana",
       "year": 2026,
       "release_date": "2026-11-05",
       "genres": [
@@ -357,31 +381,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg"
     },
     {
-      "id": 1901213,
-      "title": "Ray Gunn",
-      "year": 2026,
-      "release_date": "2026-12-02",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "runtime_minutes": 120,
-      "user_rating": 7.8,
-      "critic_score": 83,
-      "us_rating": "PG",
-      "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
-      "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
-      "imdb_id": "tt18270542",
-      "tmdb_id": 940009,
-      "watchmode_url": "https://www.watchmode.com/title/1901213/",
-      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_path": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
-    },
-    {
       "id": 1682009,
       "title": "Wildwood",
       "year": 2026,
@@ -406,53 +405,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg"
     },
     {
-      "id": 1897899,
-      "title": "I Play Rocky",
-      "year": 2026,
-      "release_date": "2026-11-06",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "runtime_minutes": 128,
-      "user_rating": 8.4,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "A struggling actor with a speech impediment writes a script that a major studio wants to buy, but insists on playing the lead himself. Rather than accept a life-changing offer, he works for little pay to get the film made on his terms.",
-      "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
-      "imdb_id": "tt11995650",
-      "tmdb_id": 1286656,
-      "watchmode_url": "https://www.watchmode.com/title/1897899/",
-      "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
-    },
-    {
-      "id": 1939424,
-      "title": "Resident Evil",
-      "year": 2026,
-      "release_date": "2026-09-16",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 94,
-      "user_rating": 7.6,
-      "critic_score": 88,
-      "us_rating": "R",
-      "plot": "A medical courier is caught in a horrifying outbreak during one chaotic night and must fight to survive.",
-      "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
-      "imdb_id": "tt35538033",
-      "tmdb_id": 1423191,
-      "watchmode_url": "https://www.watchmode.com/title/1939424/",
-      "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
-    },
-    {
       "id": 1184713,
       "title": "Interstellar",
       "year": 2014,
@@ -475,6 +427,54 @@
       "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
+    },
+    {
+      "id": 138100,
+      "title": "Avengers: Infinity War",
+      "year": 2018,
+      "release_date": "2018-04-25",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 149,
+      "user_rating": 8.5,
+      "critic_score": 77,
+      "us_rating": "PG-13",
+      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
+      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+      "imdb_id": "tt4154756",
+      "tmdb_id": 299536,
+      "watchmode_url": "https://www.watchmode.com/title/138100/",
+      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    },
+    {
+      "id": 1182444,
+      "title": "Inception",
+      "year": 2010,
+      "release_date": "2010-07-15",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Crime"
+      ],
+      "runtime_minutes": 148,
+      "user_rating": 9,
+      "critic_score": 80,
+      "us_rating": "PG-13",
+      "plot": "A skilled thief who enters people’s subconscious to steal secrets is offered a chance to reclaim his former life. The difficult task is to plant an idea in someone’s mind rather than take one out.",
+      "trailer": "https://www.youtube.com/watch?v=Jvurpf91omw",
+      "imdb_id": "tt1375666",
+      "tmdb_id": 27205,
+      "watchmode_url": "https://www.watchmode.com/title/1182444/",
+      "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg"
     }
   ],
   "upcoming": [
@@ -526,6 +526,29 @@
       "backdrop_path": "/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/WXvo64J78OGrqZko0t0DWWgavY.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg"
+    },
+    {
+      "id": 11001666,
+      "title": "Artificial",
+      "year": 2026,
+      "release_date": "2026-12-25",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime_minutes": 141,
+      "user_rating": 7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "In November 2023, during a global AI boom, a company co-founder and board make a decision to fire the CEO. The move sparks backlash and reshapes the company.",
+      "trailer": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
+      "imdb_id": "tt37171180",
+      "tmdb_id": 1492198,
+      "watchmode_url": "https://www.watchmode.com/title/11001666/",
+      "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg"
     },
     {
       "id": 11079177,
@@ -624,7 +647,7 @@
     {
       "id": 11022309,
       "title": "River",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
@@ -744,8 +767,8 @@
     },
     {
       "id": 11042242,
-      "title": "The Dog",
-      "year": 2027,
+      "title": "La perra",
+      "year": 2026,
       "release_date": "2027-01-26",
       "genres": [
         "Drama"
@@ -767,7 +790,7 @@
     {
       "id": 1866679,
       "title": "A Girl Unknown",
-      "year": 2027,
+      "year": 2025,
       "release_date": "2027-01-27",
       "genres": [
         "Drama"
@@ -838,7 +861,7 @@
     {
       "id": 11022311,
       "title": "The Man I Love",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-02-03",
       "genres": [
         "Drama",
@@ -854,9 +877,9 @@
       "tmdb_id": 1458914,
       "watchmode_url": "https://www.watchmode.com/title/11022311/",
       "poster_path": "/lYdb1WnVZxytHsNdUhtZ6eQBXKE.jpg",
-      "backdrop_path": "/uRX55IogUFUoFolR059mPHs1jSG.jpg",
+      "backdrop_path": "/c8n5G7w2xCNgHkBrXgXEOeYNjn8.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/lYdb1WnVZxytHsNdUhtZ6eQBXKE.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uRX55IogUFUoFolR059mPHs1jSG.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/c8n5G7w2xCNgHkBrXgXEOeYNjn8.jpg"
     },
     {
       "id": 11016190,
@@ -928,30 +951,6 @@
       "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
-    },
-    {
-      "id": 11050223,
-      "title": "Father Joe",
-      "year": 2027,
-      "release_date": "2027-02-12",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime_minutes": 116,
-      "user_rating": 6.2,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
-      "trailer": null,
-      "imdb_id": "tt38677100",
-      "tmdb_id": 1562032,
-      "watchmode_url": "https://www.watchmode.com/title/11050223/",
-      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_path": "/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg"
     }
   ],
   "kids": [
@@ -981,53 +980,29 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
-      "id": 1403455,
-      "title": "The Lion King",
-      "year": 1994,
-      "release_date": "1994-06-15",
-      "genres": [
-        "Animation",
-        "Family",
-        "Drama"
-      ],
-      "runtime_minutes": 89,
-      "user_rating": 8.4,
-      "critic_score": 90,
-      "us_rating": "G",
-      "plot": "A young lion prince grows up hoping to rule the Pride Lands, while his uncle schemes to claim the throne. After betrayal and tragedy, the prince must face his past and find his place in the Circle of Life.",
-      "trailer": "https://www.youtube.com/watch?v=lFzVJEksoDY",
-      "imdb_id": "tt0110357",
-      "tmdb_id": 8587,
-      "watchmode_url": "https://www.watchmode.com/title/1403455/",
-      "poster_path": "/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
-      "backdrop_path": "/wXsQvli6tWqja51pYxXNG1LFIGV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wXsQvli6tWqja51pYxXNG1LFIGV.jpg"
-    },
-    {
-      "id": 1749638,
-      "title": "The Wild Robot",
-      "year": 2024,
-      "release_date": "2024-09-12",
+      "id": 1438466,
+      "title": "Toy Story",
+      "year": 1995,
+      "release_date": "1995-11-22",
       "genres": [
         "Family",
+        "Comedy",
         "Animation",
-        "Science Fiction",
         "Adventure"
       ],
-      "runtime_minutes": 102,
-      "user_rating": 8.3,
-      "critic_score": 91,
-      "us_rating": null,
-      "plot": "After a shipwreck, an intelligent robot is stranded on an uninhabited island. To survive, it connects with the island’s animals and takes care of an orphaned baby goose.",
-      "trailer": "https://www.youtube.com/watch?v=67vbA5ZJdKQ",
-      "imdb_id": "tt29623480",
-      "tmdb_id": 1184918,
-      "watchmode_url": "https://www.watchmode.com/title/1749638/",
-      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
+      "runtime_minutes": 81,
+      "user_rating": 8.4,
+      "critic_score": 98,
+      "us_rating": "G",
+      "plot": "When a new toy arrives on a boy’s birthday, his longtime favorite worries about losing his place. After the two toys become separated from their owner, they must overcome their rivalry and work together.",
+      "trailer": "https://www.youtube.com/watch?v=CxwTLktovTU",
+      "imdb_id": "tt0114709",
+      "tmdb_id": 862,
+      "watchmode_url": "https://www.watchmode.com/title/1438466/",
+      "poster_path": "/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "backdrop_path": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg"
     },
     {
       "id": 1168153,
@@ -1067,7 +1042,7 @@
       "user_rating": 7.6,
       "critic_score": 82,
       "us_rating": "PG",
-      "plot": "A young princess sets out on a dangerous journey to end an eternal winter that has fallen over her kingdom. She travels with an ice delivery man, his reindeer, and a snowman, and discovers the importance of friendship, courage, family, and love.",
+      "plot": "A young princess sets out on a dangerous journey to end an endless winter that has fallen over her kingdom. With an ice delivery man, his reindeer, and a snowman beside her, she discovers the meaning of friendship, courage, family, and true love.",
       "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
       "imdb_id": "tt2294629",
       "tmdb_id": 109445,
@@ -1092,7 +1067,7 @@
       "user_rating": 7.5,
       "critic_score": 83,
       "us_rating": "PG",
-      "plot": "When a young girl becomes absorbed in a new tablet, the toys find their efforts to keep playtime going much harder. They must face a new challenge as technology competes for her attention.",
+      "plot": "When a child becomes absorbed in a new tablet, the toys find it harder to hold her attention and face a new challenge to playtime.",
       "trailer": "https://www.youtube.com/watch?v=c51ND9Hdbw0",
       "imdb_id": "tt29355505",
       "tmdb_id": 1084244,
@@ -1118,7 +1093,7 @@
       "user_rating": 7.5,
       "critic_score": 83,
       "us_rating": "PG",
-      "plot": "After solving a major case, two rookie police partners pursue a new mystery when a snake’s arrival disrupts the animal metropolis. Their investigation takes them undercover into unfamiliar parts of town, testing their partnership along the way.",
+      "plot": "After solving a major case, two rookie cops follow a new mystery when a snake’s arrival throws their animal metropolis into turmoil. They go undercover in unfamiliar parts of town, where the investigation tests their growing partnership.",
       "trailer": "https://www.youtube.com/watch?v=BjkIOU5PhyQ",
       "imdb_id": "tt26443597",
       "tmdb_id": 1084242,
@@ -1127,6 +1102,31 @@
       "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg"
+    },
+    {
+      "id": 1624092,
+      "title": "Coyote vs. Acme",
+      "year": 2026,
+      "release_date": "2026-08-20",
+      "genres": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
+      "runtime_minutes": 103,
+      "user_rating": 7.4,
+      "critic_score": 87,
+      "us_rating": "PG",
+      "plot": "After Acme products repeatedly fail during a coyote’s pursuit of a speedy bird, he hires a billboard lawyer to sue the company. Their case brings the familiar cartoon mishaps into a courtroom.",
+      "trailer": "https://www.youtube.com/watch?v=H-43VeYGiPM",
+      "imdb_id": "tt1756855",
+      "tmdb_id": 1204680,
+      "watchmode_url": "https://www.watchmode.com/title/1624092/",
+      "poster_path": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
     },
     {
       "id": 1120728,
@@ -1168,7 +1168,7 @@
       "user_rating": 6.9,
       "critic_score": 66,
       "us_rating": null,
-      "plot": "A misunderstood stepsister is blamed for disrupting a royal ball with a stolen magic wand. After a spell goes wrong, she teams up with Cinderella and an unexpected ally to try to save the kingdom and mend a fractured fairytale.",
+      "plot": "After a misunderstood stepsister is blamed for disrupting the Royal Ball with a stolen magic wand, she accidentally turns her sister into a frog. She joins forces with Cinderella and an unlikely ally to try to save the kingdom and reshape their fairytale story.",
       "trailer": "https://www.youtube.com/watch?v=tNV4i3BqUGY",
       "imdb_id": "tt14413964",
       "tmdb_id": 1595124,
@@ -1179,30 +1179,28 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg"
     },
     {
-      "id": 11033933,
-      "title": "Hexed",
-      "year": 2026,
-      "release_date": "2026-11-25",
+      "id": 1168155,
+      "title": "Home Alone 2: Lost in New York",
+      "year": 1992,
+      "release_date": "1992-11-15",
       "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy",
+        "Comedy",
         "Family",
-        "Comedy"
+        "Adventure"
       ],
-      "runtime_minutes": 103,
+      "runtime_minutes": 120,
       "user_rating": 6.8,
-      "critic_score": 63,
+      "critic_score": 41,
       "us_rating": "PG",
-      "plot": "An impulsive teenage girl discovers magical abilities that take her from suburbia into a vast witch realm. There, she must work with her cautious mother as they explore family mysteries with far-reaching consequences for witches.",
-      "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
-      "imdb_id": "tt38077943",
-      "tmdb_id": 1538497,
-      "watchmode_url": "https://www.watchmode.com/title/11033933/",
-      "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
+      "plot": "A boy ends up alone in New York after a travel mix-up and checks into a hotel using his father's credit card, despite suspicion from hotel staff. When he encounters two familiar thieves planning a Christmas Eve robbery, he sets out to stop them.",
+      "trailer": "https://www.youtube.com/watch?v=k0kJieJ1k6k",
+      "imdb_id": "tt0104431",
+      "tmdb_id": 772,
+      "watchmode_url": "https://www.watchmode.com/title/1168155/",
+      "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+      "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg"
     }
   ]
 }
