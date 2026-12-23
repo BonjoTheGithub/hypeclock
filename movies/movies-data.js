@@ -1,9 +1,9 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-22T17:40:58.570Z",
+  "generated_at": "2026-12-23T17:34:19.832Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 57,
+  "estimated_credits_this_refresh": 56,
   "tmdb_requests_this_refresh": 49,
   "popular": [
     {
@@ -18,7 +18,7 @@ window.HYPE_MOVIES={
         "Mystery"
       ],
       "runtime_minutes": 120,
-      "user_rating": 7.7,
+      "user_rating": 7.6,
       "critic_score": 83,
       "us_rating": "PG",
       "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
@@ -43,7 +43,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 126,
       "user_rating": 7.7,
-      "critic_score": null,
+      "critic_score": 75,
       "us_rating": "R",
       "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
       "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
@@ -90,7 +90,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 7,
+      "user_rating": 6.9,
       "critic_score": 39,
       "us_rating": "PG-13",
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
@@ -115,7 +115,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 151,
       "user_rating": 8,
-      "critic_score": 71,
+      "critic_score": 72,
       "us_rating": "PG-13",
       "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
       "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
@@ -221,30 +221,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
     },
     {
-      "id": 1914859,
-      "title": "Clayface",
-      "year": 2026,
-      "release_date": "2026-10-19",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 109,
-      "user_rating": 7.5,
-      "critic_score": 68,
-      "us_rating": "R",
-      "plot": "A rising Hollywood actor is left disfigured after a crime boss’s actions derail his career. Desperate to regain his former appearance, he turns to an experimental treatment that restores his looks but unsettles his grip on reality and sends him down a destructive path.",
-      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
-      "imdb_id": "tt34890576",
-      "tmdb_id": 1400940,
-      "watchmode_url": "https://www.watchmode.com/title/1914859/",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
-    },
-    {
       "id": 1496273,
       "title": "Dune",
       "year": 2021,
@@ -268,6 +244,30 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
+      "id": 138100,
+      "title": "Avengers: Infinity War",
+      "year": 2018,
+      "release_date": "2018-04-25",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 149,
+      "user_rating": 8.5,
+      "critic_score": 77,
+      "us_rating": "PG-13",
+      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
+      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+      "imdb_id": "tt4154756",
+      "tmdb_id": 299536,
+      "watchmode_url": "https://www.watchmode.com/title/138100/",
+      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    },
+    {
       "id": 1168153,
       "title": "Home Alone",
       "year": 1990,
@@ -281,7 +281,7 @@ window.HYPE_MOVIES={
       "critic_score": 65,
       "us_rating": "PG",
       "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
-      "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
+      "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
       "imdb_id": "tt0099785",
       "tmdb_id": 771,
       "watchmode_url": "https://www.watchmode.com/title/1168153/",
@@ -313,6 +313,29 @@ window.HYPE_MOVIES={
       "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
+    },
+    {
+      "id": 1700278,
+      "title": "War of the Worlds",
+      "year": 2025,
+      "release_date": "2025-07-29",
+      "genres": [
+        "Science Fiction",
+        "Thriller"
+      ],
+      "runtime_minutes": 91,
+      "user_rating": 2.6,
+      "critic_score": 5,
+      "us_rating": "PG-13",
+      "plot": "A Homeland Security analyst monitors potential threats through a mass-surveillance program. When an unknown entity launches an attack, he begins to question whether the government is concealing something from him and the public.",
+      "trailer": "https://www.youtube.com/watch?v=d9erkpdh5o0",
+      "imdb_id": "tt13186306",
+      "tmdb_id": 755898,
+      "watchmode_url": "https://www.watchmode.com/title/1700278/",
+      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+      "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
     },
     {
       "id": 11038894,
@@ -358,6 +381,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
+    },
+    {
+      "id": 1611652,
+      "title": "Project Hail Mary",
+      "year": 2026,
+      "release_date": "2026-03-15",
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
+      ],
+      "runtime_minutes": 157,
+      "user_rating": 8.4,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "A science teacher wakes aboard a spaceship light-years from home with no memory of who he is or how he got there. As he pieces together his mission, he must use science and ingenuity to investigate a mysterious substance threatening the sun and life on Earth.",
+      "trailer": "https://www.youtube.com/watch?v=P0XN3-n-2Lo",
+      "imdb_id": "tt12042730",
+      "tmdb_id": 687163,
+      "watchmode_url": "https://www.watchmode.com/title/1611652/",
+      "poster_path": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "backdrop_path": "/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg"
     },
     {
       "id": 1939424,
@@ -408,79 +455,82 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
     },
     {
-      "id": 1377874,
-      "title": "The Avengers",
-      "year": 2012,
-      "release_date": "2012-04-25",
+      "id": 1914859,
+      "title": "Clayface",
+      "year": 2026,
+      "release_date": "2026-10-19",
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "runtime_minutes": 143,
-      "user_rating": 8.2,
-      "critic_score": 80,
-      "us_rating": "PG-13",
-      "plot": "When a new threat endangers global security, an international peacekeeping agency seeks to assemble a team capable of stopping a disaster. A worldwide recruitment effort begins.",
-      "trailer": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
-      "imdb_id": "tt0848228",
-      "tmdb_id": 24428,
-      "watchmode_url": "https://www.watchmode.com/title/1377874/",
-      "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
-    },
-    {
-      "id": 1184713,
-      "title": "Interstellar",
-      "year": 2014,
-      "release_date": "2014-11-04",
-      "genres": [
-        "Adventure",
-        "Drama",
+        "Horror",
+        "Thriller",
         "Science Fiction"
       ],
-      "runtime_minutes": 169,
-      "user_rating": 8.6,
-      "critic_score": 74,
-      "us_rating": "PG-13",
-      "plot": "A group of explorers travel through a newly discovered wormhole in an effort to overcome the limits of human spaceflight and cover the vast distances of an interstellar journey.",
-      "trailer": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
-      "imdb_id": "tt0816692",
-      "tmdb_id": 157336,
-      "watchmode_url": "https://www.watchmode.com/title/1184713/",
-      "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-      "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
-    },
-    {
-      "id": 138100,
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "release_date": "2018-04-25",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 149,
-      "user_rating": 8.5,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
-      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
-      "imdb_id": "tt4154756",
-      "tmdb_id": 299536,
-      "watchmode_url": "https://www.watchmode.com/title/138100/",
-      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+      "runtime_minutes": 109,
+      "user_rating": 7.5,
+      "critic_score": 68,
+      "us_rating": "R",
+      "plot": "A rising Hollywood actor is left disfigured after a crime boss’s actions derail his career. Desperate to regain his former appearance, he turns to an experimental treatment that restores his looks but unsettles his grip on reality and sends him down a destructive path.",
+      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
+      "imdb_id": "tt34890576",
+      "tmdb_id": 1400940,
+      "watchmode_url": "https://www.watchmode.com/title/1914859/",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     }
   ],
   "upcoming": [
+    {
+      "id": 1802236,
+      "title": "Jumanji: Open World",
+      "year": 2026,
+      "release_date": "2026-12-23",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "runtime_minutes": 121,
+      "user_rating": 7.1,
+      "critic_score": null,
+      "us_rating": "PG-13",
+      "plot": "After escaping Jumanji’s ever-changing jungles before, a group of heroes faces a new threat when the game breaks free of its console and brings its chaos into the real world.",
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "imdb_id": "tt26735127",
+      "tmdb_id": 1260649,
+      "watchmode_url": "https://www.watchmode.com/title/1802236/",
+      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
+    },
+    {
+      "id": 1830054,
+      "title": "The Angry Birds Movie 3",
+      "year": 2026,
+      "release_date": "2026-12-23",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 96,
+      "user_rating": 5.6,
+      "critic_score": null,
+      "us_rating": "PG",
+      "plot": "A bird faces the challenge of fatherhood while trying to save the world.",
+      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+      "imdb_id": "tt32557122",
+      "tmdb_id": 1300926,
+      "watchmode_url": "https://www.watchmode.com/title/1830054/",
+      "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
+    },
     {
       "id": 1831459,
       "title": "Roma Elastica",
@@ -496,7 +546,7 @@ window.HYPE_MOVIES={
       "user_rating": 5.3,
       "critic_score": null,
       "us_rating": null,
-      "plot": "In 1982, a French actress on the brink of collapse travels to Rome to shoot a science-fiction film, with her loyal makeup artist by her side. As the production pushes forward, it may prove to be her final project.",
+      "plot": "In 1982, a French actress on the verge of collapse travels to Rome with her loyal makeup artist to shoot a science-fiction film that may be her last.",
       "trailer": "https://www.youtube.com/watch?v=Hh2YDdO3Hao",
       "imdb_id": "tt32596720",
       "tmdb_id": 1302994,
@@ -539,7 +589,7 @@ window.HYPE_MOVIES={
         "Documentary"
       ],
       "runtime_minutes": 90,
-      "user_rating": 7.1,
+      "user_rating": 6.8,
       "critic_score": null,
       "us_rating": null,
       "plot": "A doctor from Paris returns to Tristan da Cunha after maintaining a 30-year friendship with a local fisherman. This time, he arrives with plans to remain on the world’s most isolated inhabited island, reconnecting with a place and relationship that have shaped his life.",
@@ -601,7 +651,7 @@ window.HYPE_MOVIES={
     {
       "id": 1829488,
       "title": "Danger in the Dorm",
-      "year": 2027,
+      "year": 2024,
       "release_date": "2027-01-07",
       "genres": [
         "Drama",
@@ -815,7 +865,7 @@ window.HYPE_MOVIES={
     {
       "id": 11133320,
       "title": "Half",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-28",
       "genres": [
         "Horror",
@@ -823,7 +873,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 96,
-      "user_rating": 6.7,
+      "user_rating": 6.8,
       "critic_score": null,
       "us_rating": null,
       "plot": "Twin half-blooded vampires wage war with desert highway hijackers.",
@@ -839,7 +889,7 @@ window.HYPE_MOVIES={
     {
       "id": 11143942,
       "title": "Titanic Ocean",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-28",
       "genres": [
         "Science Fiction",
@@ -888,7 +938,7 @@ window.HYPE_MOVIES={
     {
       "id": 11022311,
       "title": "The Man I Love",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-02-03",
       "genres": [
         "Drama",
@@ -907,53 +957,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/c8n5G7w2xCNgHkBrXgXEOeYNjn8.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xcyqBrVnYSKx09Z0Gojddhxep58.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/c8n5G7w2xCNgHkBrXgXEOeYNjn8.jpg"
-    },
-    {
-      "id": 1909845,
-      "title": "The Tiger",
-      "year": 2027,
-      "release_date": "2027-02-04",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 85,
-      "user_rating": 6.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A family of silat fighters in a small village has protected a secret tiger-style martial art for generations. After a market incident goes viral, their hidden tradition draws the attention of an outsider and his followers, who set out to find its practitioner and claim its legendary knowledge.",
-      "trailer": "https://www.youtube.com/watch?v=lFzhHr_lwcs",
-      "imdb_id": "tt34867385",
-      "tmdb_id": 1397462,
-      "watchmode_url": "https://www.watchmode.com/title/1909845/",
-      "poster_path": "/be9jyH6arqy7mlRtgA7XPv2lYDu.jpg",
-      "backdrop_path": "/aBQjLC3VuDrm2JG1mcdGvAG8m7A.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/be9jyH6arqy7mlRtgA7XPv2lYDu.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aBQjLC3VuDrm2JG1mcdGvAG8m7A.jpg"
-    },
-    {
-      "id": 11016190,
-      "title": "Woman Unknown",
-      "year": 2026,
-      "release_date": "2027-02-04",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 124,
-      "user_rating": 7.1,
-      "critic_score": 79,
-      "us_rating": null,
-      "plot": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
-      "trailer": "https://www.youtube.com/watch?v=K1kH_VhDzCM",
-      "imdb_id": "tt34888026",
-      "tmdb_id": 1511780,
-      "watchmode_url": "https://www.watchmode.com/title/11016190/",
-      "poster_path": "/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
-      "backdrop_path": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
     }
   ],
   "kids": [
@@ -1020,7 +1023,7 @@ window.HYPE_MOVIES={
       "critic_score": 65,
       "us_rating": "PG",
       "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
-      "trailer": "https://www.youtube.com/watch?v=KsKosCOH7iY",
+      "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
       "imdb_id": "tt0099785",
       "tmdb_id": 771,
       "watchmode_url": "https://www.watchmode.com/title/1168153/",
@@ -1053,32 +1056,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
-    },
-    {
-      "id": 1785478,
-      "title": "Zootopia 2",
-      "year": 2025,
-      "release_date": "2025-11-26",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Mystery",
-        "Family"
-      ],
-      "runtime_minutes": 108,
-      "user_rating": 7.5,
-      "critic_score": 83,
-      "us_rating": "PG",
-      "plot": "After solving a major case, two rookie cops follow a new mystery when a snake’s arrival throws their animal metropolis into turmoil. They go undercover in unfamiliar parts of town, where the investigation tests their growing partnership.",
-      "trailer": "https://www.youtube.com/watch?v=BjkIOU5PhyQ",
-      "imdb_id": "tt26443597",
-      "tmdb_id": 1084242,
-      "watchmode_url": "https://www.watchmode.com/title/1785478/",
-      "poster_path": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
-      "backdrop_path": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg"
     },
     {
       "id": 1624092,
@@ -1203,6 +1180,32 @@ window.HYPE_MOVIES={
       "backdrop_path": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg"
+    },
+    {
+      "id": 1881180,
+      "title": "The Cat in the Hat",
+      "year": 2026,
+      "release_date": "2026-10-31",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "runtime_minutes": 108,
+      "user_rating": 6.6,
+      "critic_score": 48,
+      "us_rating": "PG",
+      "plot": "A mischievous agent known for pushing boundaries is given a tough mission: cheer up two siblings adjusting to life in a new town. He must succeed to keep his magical hat.",
+      "trailer": "https://www.youtube.com/watch?v=jz8pLlPhSeY",
+      "imdb_id": "tt2321555",
+      "tmdb_id": 1117898,
+      "watchmode_url": "https://www.watchmode.com/title/1881180/",
+      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
     }
   ]
 };
