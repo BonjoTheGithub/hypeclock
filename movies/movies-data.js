@@ -1,9 +1,9 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-23T17:34:19.832Z",
+  "generated_at": "2026-12-24T17:27:19.517Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 56,
+  "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
   "popular": [
     {
@@ -19,7 +19,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 120,
       "user_rating": 7.6,
-      "critic_score": 83,
+      "critic_score": 82,
       "us_rating": "PG",
       "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
       "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
@@ -98,9 +98,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
     },
     {
@@ -128,26 +128,28 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
-      "id": 11066915,
-      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "id": 1977439,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "year": 2026,
-      "release_date": "2026-12-11",
+      "release_date": "2026-11-24",
       "genres": [
-        "Comedy"
+        "Thriller",
+        "Comedy",
+        "Drama"
       ],
-      "runtime_minutes": 88,
-      "user_rating": 4.9,
-      "critic_score": null,
+      "runtime_minutes": 141,
+      "user_rating": 7.9,
+      "critic_score": 73,
       "us_rating": "R",
-      "plot": "When a coffeehouse faces closure over unpaid tabs, a man steps in after learning that one of its biggest debtors has lost his job and retirement payment. Taking the debtor’s place as a security guard, he finds himself in a series of increasingly complicated adventures.",
-      "trailer": null,
-      "imdb_id": "tt49892305",
-      "tmdb_id": 1584720,
-      "watchmode_url": "https://www.watchmode.com/title/11066915/",
-      "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
+      "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
+      "trailer": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
+      "imdb_id": "tt36408401",
+      "tmdb_id": 1457866,
+      "watchmode_url": "https://www.watchmode.com/title/1977439/",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
     },
     {
       "id": 1869118,
@@ -338,26 +340,26 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
     },
     {
-      "id": 11038894,
-      "title": "Bad Day",
+      "id": 11066915,
+      "title": "Recep Ivedik 8 - Part 1: On Tab",
       "year": 2026,
       "release_date": "2026-12-11",
       "genres": [
         "Comedy"
       ],
-      "runtime_minutes": 103,
-      "user_rating": 5.9,
-      "critic_score": 34,
-      "us_rating": "PG-13",
-      "plot": "On one of the worst and wildest days of her life, a single mother fights to keep a small promise to her daughter.",
-      "trailer": "https://www.youtube.com/watch?v=zHSYXDLH4io",
-      "imdb_id": "tt37593192",
-      "tmdb_id": 1515392,
-      "watchmode_url": "https://www.watchmode.com/title/11038894/",
-      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
+      "runtime_minutes": 88,
+      "user_rating": 4.9,
+      "critic_score": null,
+      "us_rating": "R",
+      "plot": "When a coffeehouse faces closure over unpaid tabs, a man steps in after learning that one of its biggest debtors has lost his job and retirement payment. Taking the debtor’s place as a security guard, he finds himself in a series of increasingly complicated adventures.",
+      "trailer": null,
+      "imdb_id": "tt49892305",
+      "tmdb_id": 1584720,
+      "watchmode_url": "https://www.watchmode.com/title/11066915/",
+      "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
     },
     {
       "id": 1897899,
@@ -370,7 +372,7 @@ window.HYPE_MOVIES={
       ],
       "runtime_minutes": 128,
       "user_rating": 8.3,
-      "critic_score": 77,
+      "critic_score": 78,
       "us_rating": "PG-13",
       "plot": "A struggling actor with a speech impediment writes a script that a major studio wants to buy, but insists on playing the lead himself. Rather than accept a life-changing offer, he works for little pay to get the film made on his terms.",
       "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
@@ -481,106 +483,6 @@ window.HYPE_MOVIES={
   ],
   "upcoming": [
     {
-      "id": 1802236,
-      "title": "Jumanji: Open World",
-      "year": 2026,
-      "release_date": "2026-12-23",
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Action"
-      ],
-      "runtime_minutes": 121,
-      "user_rating": 7.1,
-      "critic_score": null,
-      "us_rating": "PG-13",
-      "plot": "After escaping Jumanji’s ever-changing jungles before, a group of heroes faces a new threat when the game breaks free of its console and brings its chaos into the real world.",
-      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-      "imdb_id": "tt26735127",
-      "tmdb_id": 1260649,
-      "watchmode_url": "https://www.watchmode.com/title/1802236/",
-      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
-    },
-    {
-      "id": 1830054,
-      "title": "The Angry Birds Movie 3",
-      "year": 2026,
-      "release_date": "2026-12-23",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 96,
-      "user_rating": 5.6,
-      "critic_score": null,
-      "us_rating": "PG",
-      "plot": "A bird faces the challenge of fatherhood while trying to save the world.",
-      "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-      "imdb_id": "tt32557122",
-      "tmdb_id": 1300926,
-      "watchmode_url": "https://www.watchmode.com/title/1830054/",
-      "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg"
-    },
-    {
-      "id": 1831459,
-      "title": "Roma Elastica",
-      "year": 2026,
-      "release_date": "2026-12-23",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Horror",
-        "Thriller"
-      ],
-      "runtime_minutes": 107,
-      "user_rating": 5.3,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "In 1982, a French actress on the verge of collapse travels to Rome with her loyal makeup artist to shoot a science-fiction film that may be her last.",
-      "trailer": "https://www.youtube.com/watch?v=Hh2YDdO3Hao",
-      "imdb_id": "tt32596720",
-      "tmdb_id": 1302994,
-      "watchmode_url": "https://www.watchmode.com/title/1831459/",
-      "poster_path": "/6NDVZATsvrgYEQuWPIJrPFC4bXk.jpg",
-      "backdrop_path": "/aVPp9XJeYhAbGSaXOXgX8AtUq6g.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6NDVZATsvrgYEQuWPIJrPFC4bXk.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aVPp9XJeYhAbGSaXOXgX8AtUq6g.jpg"
-    },
-    {
-      "id": 11084536,
-      "title": "The Education of Jane Cumming",
-      "year": 2026,
-      "release_date": "2026-12-23",
-      "genres": [
-        "Drama",
-        "History",
-        "Romance"
-      ],
-      "runtime_minutes": 114,
-      "user_rating": 6.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "In Edinburgh in 1810, two female teachers are drawn into a scandal after one of their pupils accuses them of having a love affair.",
-      "trailer": "https://www.youtube.com/watch?v=oh-vhL-iz2Y",
-      "imdb_id": "tt27811182",
-      "tmdb_id": 1609274,
-      "watchmode_url": "https://www.watchmode.com/title/11084536/",
-      "poster_path": "/WXvo64J78OGrqZko0t0DWWgavY.jpg",
-      "backdrop_path": "/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/WXvo64J78OGrqZko0t0DWWgavY.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/oEUKetllZMCOXB9oLzisi0s3ZaV.jpg"
-    },
-    {
       "id": 11089041,
       "title": "Tristan Forever",
       "year": 2026,
@@ -592,7 +494,7 @@ window.HYPE_MOVIES={
       "user_rating": 6.8,
       "critic_score": null,
       "us_rating": null,
-      "plot": "A doctor from Paris returns to Tristan da Cunha after maintaining a 30-year friendship with a local fisherman. This time, he arrives with plans to remain on the world’s most isolated inhabited island, reconnecting with a place and relationship that have shaped his life.",
+      "plot": "For 30 years, a doctor from Paris has maintained a friendship with a fisherman on Tristan da Cunha, the world’s most isolated inhabited island. Now the doctor returns with plans to stay for good.",
       "trailer": "https://www.youtube.com/watch?v=kvYNRMtwjCc",
       "imdb_id": "tt39370293",
       "tmdb_id": 1616138,
@@ -676,7 +578,7 @@ window.HYPE_MOVIES={
     {
       "id": 1704104,
       "title": "Billy Knight",
-      "year": 2025,
+      "year": 2027,
       "release_date": "2027-01-08",
       "genres": [
         "Drama"
@@ -690,15 +592,15 @@ window.HYPE_MOVIES={
       "imdb_id": "tt22379462",
       "tmdb_id": 1029639,
       "watchmode_url": "https://www.watchmode.com/title/1704104/",
-      "poster_path": "/aiva43A64GM59u2rUYc9HK02NP7.jpg",
+      "poster_path": "/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
       "backdrop_path": "/94w7oop5Dp6Q1NSqRad7lS1O283.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/aiva43A64GM59u2rUYc9HK02NP7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/94w7oop5Dp6Q1NSqRad7lS1O283.jpg"
     },
     {
       "id": 11079242,
       "title": "Light Pillar",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-08",
       "genres": [
         "Animation",
@@ -794,7 +696,7 @@ window.HYPE_MOVIES={
     {
       "id": 1958617,
       "title": "Imposters",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Drama",
@@ -949,7 +851,7 @@ window.HYPE_MOVIES={
       "critic_score": 72,
       "us_rating": null,
       "plot": "Set in late 1980s New York, the story follows a theater artist living with AIDS as they chase one possibly last great role. The personal stakes and artistic drive collide, creating a tense, emotional journey.",
-      "trailer": "https://www.youtube.com/watch?v=EGhpLI5BxD8",
+      "trailer": "https://www.youtube.com/watch?v=3VrLb0PbBHY",
       "imdb_id": "tt37522972",
       "tmdb_id": 1458914,
       "watchmode_url": "https://www.watchmode.com/title/11022311/",
@@ -957,6 +859,99 @@ window.HYPE_MOVIES={
       "backdrop_path": "/c8n5G7w2xCNgHkBrXgXEOeYNjn8.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xcyqBrVnYSKx09Z0Gojddhxep58.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/c8n5G7w2xCNgHkBrXgXEOeYNjn8.jpg"
+    },
+    {
+      "id": 1909845,
+      "title": "The Tiger",
+      "year": 2025,
+      "release_date": "2027-02-04",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "runtime_minutes": 85,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A family of silat fighters in a small village has protected a secret tiger-style martial art for generations. After a market incident goes viral, their hidden tradition draws the attention of an outsider and his followers, who set out to find its practitioner and claim its legendary knowledge.",
+      "trailer": "https://www.youtube.com/watch?v=lFzhHr_lwcs",
+      "imdb_id": "tt34867385",
+      "tmdb_id": 1397462,
+      "watchmode_url": "https://www.watchmode.com/title/1909845/",
+      "poster_path": "/be9jyH6arqy7mlRtgA7XPv2lYDu.jpg",
+      "backdrop_path": "/aBQjLC3VuDrm2JG1mcdGvAG8m7A.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/be9jyH6arqy7mlRtgA7XPv2lYDu.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/aBQjLC3VuDrm2JG1mcdGvAG8m7A.jpg"
+    },
+    {
+      "id": 11016190,
+      "title": "Woman Unknown",
+      "year": 2026,
+      "release_date": "2027-02-04",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "runtime_minutes": 124,
+      "user_rating": 7.1,
+      "critic_score": 79,
+      "us_rating": null,
+      "plot": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
+      "trailer": "https://www.youtube.com/watch?v=K1kH_VhDzCM",
+      "imdb_id": "tt34888026",
+      "tmdb_id": 1511780,
+      "watchmode_url": "https://www.watchmode.com/title/11016190/",
+      "poster_path": "/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+      "backdrop_path": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
+    },
+    {
+      "id": 1987820,
+      "title": "Dua",
+      "year": 2026,
+      "release_date": "2027-02-10",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 101,
+      "user_rating": 7.2,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "In late-1990s Prishtina, a 13-year-old girl struggles to fit in as war looms and tensions rise around her. After an incident shakes her community, she becomes a target and forms a bond with a fearless girl, whose influence draws her toward resistance amid daily violence and the threat of exile.",
+      "trailer": "https://www.youtube.com/watch?v=g9blNQZLPE8",
+      "imdb_id": "tt38765198",
+      "tmdb_id": 1472825,
+      "watchmode_url": "https://www.watchmode.com/title/1987820/",
+      "poster_path": "/kt5kyQVL8zWXQH3mAlW4gyFG3KP.jpg",
+      "backdrop_path": "/mf6bttTibBGvqdlqjXgU7SaknTr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kt5kyQVL8zWXQH3mAlW4gyFG3KP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mf6bttTibBGvqdlqjXgU7SaknTr.jpg"
+    },
+    {
+      "id": 11035769,
+      "title": "Wishful Thinking",
+      "year": 2026,
+      "release_date": "2027-02-10",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 105,
+      "user_rating": 6.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A volatile couple learns that their shifting emotions can trigger supernatural effects in the world around them. As their relationship grows more unstable, personal conflict starts spilling outward in strange and dangerous ways.",
+      "trailer": "https://www.youtube.com/watch?v=Mkpes656-Hs",
+      "imdb_id": "tt37599264",
+      "tmdb_id": 1514328,
+      "watchmode_url": "https://www.watchmode.com/title/11035769/",
+      "poster_path": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
     }
   ],
   "kids": [
