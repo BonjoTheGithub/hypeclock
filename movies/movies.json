@@ -1,7 +1,7 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-24T17:27:19.517Z",
+  "generated_at": "2026-12-25T17:23:50.374Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -32,28 +32,52 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
     },
     {
-      "id": 11094026,
-      "title": "Proxies",
+      "id": 1977439,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "year": 2026,
-      "release_date": "2026-12-11",
+      "release_date": "2026-11-24",
       "genres": [
-        "Mystery",
-        "Thriller",
+        "Comedy",
+        "Drama",
         "Crime"
       ],
-      "runtime_minutes": 126,
+      "runtime_minutes": 143,
       "user_rating": 7.7,
-      "critic_score": 75,
+      "critic_score": 73,
       "us_rating": "R",
-      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
-      "imdb_id": "tt38973703",
-      "tmdb_id": 1623160,
-      "watchmode_url": "https://www.watchmode.com/title/11094026/",
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
+      "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
+      "trailer": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
+      "imdb_id": "tt36408401",
+      "tmdb_id": 1457866,
+      "watchmode_url": "https://www.watchmode.com/title/1977439/",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
+    },
+    {
+      "id": 1740590,
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "release_date": "2026-12-15",
+      "genres": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ],
+      "runtime_minutes": 151,
+      "user_rating": 8,
+      "critic_score": 71,
+      "us_rating": "PG-13",
+      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
+      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
+      "imdb_id": "tt31378509",
+      "tmdb_id": 1170608,
+      "watchmode_url": "https://www.watchmode.com/title/1740590/",
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
     },
     {
       "id": 1773876,
@@ -104,52 +128,28 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
     },
     {
-      "id": 1740590,
-      "title": "Dune: Part Three",
+      "id": 11094026,
+      "title": "Proxies",
       "year": 2026,
-      "release_date": "2026-12-15",
+      "release_date": "2026-12-11",
       "genres": [
-        "Science Fiction",
-        "Drama",
-        "Action"
-      ],
-      "runtime_minutes": 151,
-      "user_rating": 8,
-      "critic_score": 72,
-      "us_rating": "PG-13",
-      "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
-      "trailer": "https://www.youtube.com/watch?v=3_9vCamtuPY",
-      "imdb_id": "tt31378509",
-      "tmdb_id": 1170608,
-      "watchmode_url": "https://www.watchmode.com/title/1740590/",
-      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
-    },
-    {
-      "id": 1977439,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "year": 2026,
-      "release_date": "2026-11-24",
-      "genres": [
+        "Mystery",
         "Thriller",
-        "Comedy",
-        "Drama"
+        "Crime"
       ],
-      "runtime_minutes": 141,
-      "user_rating": 7.9,
-      "critic_score": 73,
+      "runtime_minutes": 126,
+      "user_rating": 7.7,
+      "critic_score": 75,
       "us_rating": "R",
-      "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
-      "trailer": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
-      "imdb_id": "tt36408401",
-      "tmdb_id": 1457866,
-      "watchmode_url": "https://www.watchmode.com/title/1977439/",
-      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
+      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "imdb_id": "tt38973703",
+      "tmdb_id": 1623160,
+      "watchmode_url": "https://www.watchmode.com/title/11094026/",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
       "id": 1869118,
@@ -246,30 +246,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
-      "id": 138100,
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "release_date": "2018-04-25",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 149,
-      "user_rating": 8.5,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
-      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
-      "imdb_id": "tt4154756",
-      "tmdb_id": 299536,
-      "watchmode_url": "https://www.watchmode.com/title/138100/",
-      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
-    },
-    {
       "id": 1168153,
       "title": "Home Alone",
       "year": 1990,
@@ -291,30 +267,6 @@
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
-    },
-    {
-      "id": 1885275,
-      "title": "Ramayana: Rise of a Legend",
-      "year": 2026,
-      "release_date": "2026-11-05",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime_minutes": 195,
-      "user_rating": 7.5,
-      "critic_score": 69,
-      "us_rating": "PG-13",
-      "plot": "An ancient epic follows a young prince and princess whose marriage and exile begin a legendary journey. Their story of love, duty and destiny leads toward greater challenges.",
-      "trailer": "https://www.youtube.com/watch?v=AYkPRN874m8",
-      "imdb_id": "tt27988879",
-      "tmdb_id": 656908,
-      "watchmode_url": "https://www.watchmode.com/title/1885275/",
-      "poster_path": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
     },
     {
       "id": 1700278,
@@ -360,29 +312,6 @@
       "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
-    },
-    {
-      "id": 1897899,
-      "title": "I Play Rocky",
-      "year": 2026,
-      "release_date": "2026-11-06",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "runtime_minutes": 128,
-      "user_rating": 8.3,
-      "critic_score": 78,
-      "us_rating": "PG-13",
-      "plot": "A struggling actor with a speech impediment writes a script that a major studio wants to buy, but insists on playing the lead himself. Rather than accept a life-changing offer, he works for little pay to get the film made on his terms.",
-      "trailer": "https://www.youtube.com/watch?v=V_g_Ut0jO-0",
-      "imdb_id": "tt11995650",
-      "tmdb_id": 1286656,
-      "watchmode_url": "https://www.watchmode.com/title/1897899/",
-      "poster_path": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
     },
     {
       "id": 1611652,
@@ -433,30 +362,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
     },
     {
-      "id": 1643798,
-      "title": "Oppenheimer",
-      "year": 2023,
-      "release_date": "2023-07-19",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "runtime_minutes": 181,
-      "user_rating": 8.3,
-      "critic_score": 92,
-      "us_rating": "R",
-      "plot": "During World War II, physicist J. Robert Oppenheimer plays a role in developing the atomic bomb.",
-      "trailer": "https://www.youtube.com/watch?v=uYPbbksJxIg",
-      "imdb_id": "tt15398776",
-      "tmdb_id": 872585,
-      "watchmode_url": "https://www.watchmode.com/title/1643798/",
-      "poster_path": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-      "backdrop_path": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
-    },
-    {
       "id": 1914859,
       "title": "Clayface",
       "year": 2026,
@@ -479,30 +384,126 @@
       "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+    },
+    {
+      "id": 1377874,
+      "title": "The Avengers",
+      "year": 2012,
+      "release_date": "2012-04-25",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 143,
+      "user_rating": 8.2,
+      "critic_score": 80,
+      "us_rating": "PG-13",
+      "plot": "When a new threat endangers global security, an international peacekeeping agency seeks to assemble a team capable of stopping a disaster. A worldwide recruitment effort begins.",
+      "trailer": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
+      "imdb_id": "tt0848228",
+      "tmdb_id": 24428,
+      "watchmode_url": "https://www.watchmode.com/title/1377874/",
+      "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
+    },
+    {
+      "id": 1184713,
+      "title": "Interstellar",
+      "year": 2014,
+      "release_date": "2014-11-04",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 169,
+      "user_rating": 8.6,
+      "critic_score": 74,
+      "us_rating": "PG-13",
+      "plot": "A group of explorers travel through a newly discovered wormhole in an effort to overcome the limits of human spaceflight and cover the vast distances of an interstellar journey.",
+      "trailer": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "imdb_id": "tt0816692",
+      "tmdb_id": 157336,
+      "watchmode_url": "https://www.watchmode.com/title/1184713/",
+      "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
+    },
+    {
+      "id": 138100,
+      "title": "Avengers: Infinity War",
+      "year": 2018,
+      "release_date": "2018-04-25",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 149,
+      "user_rating": 8.5,
+      "critic_score": 77,
+      "us_rating": "PG-13",
+      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
+      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+      "imdb_id": "tt4154756",
+      "tmdb_id": 299536,
+      "watchmode_url": "https://www.watchmode.com/title/138100/",
+      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    },
+    {
+      "id": 1182444,
+      "title": "Inception",
+      "year": 2010,
+      "release_date": "2010-07-15",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Crime"
+      ],
+      "runtime_minutes": 148,
+      "user_rating": 9,
+      "critic_score": 80,
+      "us_rating": "PG-13",
+      "plot": "A skilled thief who infiltrates people’s subconscious to steal secrets is offered a chance to regain his old life in exchange for an exceptionally difficult task: planting an idea in someone’s mind.",
+      "trailer": "https://www.youtube.com/watch?v=Jvurpf91omw",
+      "imdb_id": "tt1375666",
+      "tmdb_id": 27205,
+      "watchmode_url": "https://www.watchmode.com/title/1182444/",
+      "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg"
     }
   ],
   "upcoming": [
     {
-      "id": 11089041,
-      "title": "Tristan Forever",
+      "id": 1816478,
+      "title": "Without Remorse",
       "year": 2026,
-      "release_date": "2026-12-24",
+      "release_date": "2026-12-25",
       "genres": [
-        "Documentary"
+        "Action"
       ],
-      "runtime_minutes": 90,
-      "user_rating": 6.8,
+      "runtime_minutes": null,
+      "user_rating": 7.7,
       "critic_score": null,
       "us_rating": null,
-      "plot": "For 30 years, a doctor from Paris has maintained a friendship with a fisherman on Tristan da Cunha, the world’s most isolated inhabited island. Now the doctor returns with plans to stay for good.",
-      "trailer": "https://www.youtube.com/watch?v=kvYNRMtwjCc",
-      "imdb_id": "tt39370293",
-      "tmdb_id": 1616138,
-      "watchmode_url": "https://www.watchmode.com/title/11089041/",
-      "poster_path": "/9DPBGoVwxnGtEkUaB0YwpBTPaSc.jpg",
-      "backdrop_path": "/hrq7JDH3oN9XojIqQOxxMZPGoNo.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9DPBGoVwxnGtEkUaB0YwpBTPaSc.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hrq7JDH3oN9XojIqQOxxMZPGoNo.jpg"
+      "plot": "A personal bodyguard takes a dangerous job to help his daughter, searching for a missing woman and a cryptocurrency wallet. When the job turns against him, he must fight to protect his family and survive.",
+      "trailer": null,
+      "imdb_id": "tt33318654",
+      "tmdb_id": 1280790,
+      "watchmode_url": "https://www.watchmode.com/title/1816478/",
+      "poster_path": "/xI5rWNMVLDOMtslGeCdT368K1iS.jpg",
+      "backdrop_path": "/eBQZFOhNDGqN28xCluDRiOwduA7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xI5rWNMVLDOMtslGeCdT368K1iS.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/eBQZFOhNDGqN28xCluDRiOwduA7.jpg"
     },
     {
       "id": 11001666,
@@ -578,7 +579,7 @@
     {
       "id": 1704104,
       "title": "Billy Knight",
-      "year": 2027,
+      "year": 2025,
       "release_date": "2027-01-08",
       "genres": [
         "Drama"
@@ -657,7 +658,7 @@
         "Science Fiction"
       ],
       "runtime_minutes": 97,
-      "user_rating": 6.1,
+      "user_rating": 6.2,
       "critic_score": null,
       "us_rating": null,
       "plot": "A pair of indulgent librarians venture deep into the jungle to find their demanding daughter a rare creature called a Fing. Their unusual family adventure becomes complicated when a powerful nobleman also sets his sights on the mysterious animal.",
@@ -791,7 +792,7 @@
     {
       "id": 11143942,
       "title": "Titanic Ocean",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-28",
       "genres": [
         "Science Fiction",
