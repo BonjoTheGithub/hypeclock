@@ -1,36 +1,11 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-25T17:23:50.374Z",
+  "generated_at": "2026-12-26T16:39:32.661Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
   "popular": [
-    {
-      "id": 1901213,
-      "title": "Ray Gunn",
-      "year": 2026,
-      "release_date": "2026-12-02",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "runtime_minutes": 120,
-      "user_rating": 7.6,
-      "critic_score": 82,
-      "us_rating": "PG",
-      "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
-      "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
-      "imdb_id": "tt18270542",
-      "tmdb_id": 940009,
-      "watchmode_url": "https://www.watchmode.com/title/1901213/",
-      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
-    },
     {
       "id": 1977439,
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
@@ -42,7 +17,7 @@
         "Crime"
       ],
       "runtime_minutes": 143,
-      "user_rating": 7.7,
+      "user_rating": 7.6,
       "critic_score": 73,
       "us_rating": "R",
       "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
@@ -56,6 +31,30 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
     },
     {
+      "id": 1688837,
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "release_date": "2026-12-16",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 152,
+      "user_rating": 6.8,
+      "critic_score": 39,
+      "us_rating": "PG-13",
+      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
+      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "imdb_id": "tt21357150",
+      "tmdb_id": 1003596,
+      "watchmode_url": "https://www.watchmode.com/title/1688837/",
+      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+    },
+    {
       "id": 1740590,
       "title": "Dune: Part Three",
       "year": 2026,
@@ -66,7 +65,7 @@
         "Action"
       ],
       "runtime_minutes": 151,
-      "user_rating": 8,
+      "user_rating": 7.9,
       "critic_score": 71,
       "us_rating": "PG-13",
       "plot": "Nearly two decades after taking control of the Imperium, an emperor faces the consequences of his reign as old allies return, new threats emerge, and a conspiracy takes shape. Haunted by visions of collapse, he must reckon with the cost of power and the fate of those he loves.",
@@ -104,28 +103,53 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
     },
     {
-      "id": 1688837,
-      "title": "Avengers: Doomsday",
+      "id": 11091998,
+      "title": "Revenge",
       "year": 2026,
-      "release_date": "2026-12-16",
+      "release_date": "2026-12-23",
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Comedy",
+        "Thriller",
+        "Crime"
       ],
-      "runtime_minutes": 152,
-      "user_rating": 6.9,
-      "critic_score": 39,
-      "us_rating": "PG-13",
-      "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
-      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
-      "imdb_id": "tt21357150",
-      "tmdb_id": 1003596,
-      "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+      "runtime_minutes": 96,
+      "user_rating": 4.3,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A detective agency run by women helps people who accuse their partners of betrayal.",
+      "trailer": null,
+      "imdb_id": "tt39384188",
+      "tmdb_id": 1620334,
+      "watchmode_url": "https://www.watchmode.com/title/11091998/",
+      "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+      "backdrop_path": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg"
+    },
+    {
+      "id": 1901213,
+      "title": "Ray Gunn",
+      "year": 2026,
+      "release_date": "2026-12-02",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "runtime_minutes": 120,
+      "user_rating": 7.6,
+      "critic_score": 82,
+      "us_rating": "PG",
+      "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
+      "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+      "imdb_id": "tt18270542",
+      "tmdb_id": 940009,
+      "watchmode_url": "https://www.watchmode.com/title/1901213/",
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
     },
     {
       "id": 11094026,
@@ -269,27 +293,52 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
     },
     {
-      "id": 1700278,
-      "title": "War of the Worlds",
-      "year": 2025,
-      "release_date": "2025-07-29",
+      "id": 1723281,
+      "title": "King",
+      "year": 2026,
+      "release_date": "2026-12-23",
       "genres": [
-        "Science Fiction",
+        "Action",
         "Thriller"
       ],
-      "runtime_minutes": 91,
-      "user_rating": 2.6,
-      "critic_score": 5,
+      "runtime_minutes": 197,
+      "user_rating": 5.7,
+      "critic_score": null,
+      "us_rating": "NR",
+      "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+      "imdb_id": "tt28228084",
+      "tmdb_id": 1145110,
+      "watchmode_url": "https://www.watchmode.com/title/1723281/",
+      "poster_path": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+      "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg"
+    },
+    {
+      "id": 1802236,
+      "title": "Jumanji: Open World",
+      "year": 2026,
+      "release_date": "2026-12-23",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "runtime_minutes": 121,
+      "user_rating": 6.5,
+      "critic_score": null,
       "us_rating": "PG-13",
-      "plot": "A Homeland Security analyst monitors potential threats through a mass-surveillance program. When an unknown entity launches an attack, he begins to question whether the government is concealing something from him and the public.",
-      "trailer": "https://www.youtube.com/watch?v=d9erkpdh5o0",
-      "imdb_id": "tt13186306",
-      "tmdb_id": 755898,
-      "watchmode_url": "https://www.watchmode.com/title/1700278/",
-      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg"
+      "plot": "After escaping Jumanji’s ever-changing jungles before, a group of heroes faces a new threat when the game breaks free of its console and brings its chaos into the real world.",
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "imdb_id": "tt26735127",
+      "tmdb_id": 1260649,
+      "watchmode_url": "https://www.watchmode.com/title/1802236/",
+      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg"
     },
     {
       "id": 11066915,
@@ -300,7 +349,7 @@
         "Comedy"
       ],
       "runtime_minutes": 88,
-      "user_rating": 4.9,
+      "user_rating": 4.8,
       "critic_score": null,
       "us_rating": "R",
       "plot": "When a coffeehouse faces closure over unpaid tabs, a man steps in after learning that one of its biggest debtors has lost his job and retirement payment. Taking the debtor’s place as a security guard, he finds himself in a series of increasingly complicated adventures.",
@@ -312,6 +361,29 @@
       "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
+    },
+    {
+      "id": 11054185,
+      "title": "Ebenezer",
+      "year": 2026,
+      "release_date": "2026-11-11",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "runtime_minutes": 115,
+      "user_rating": 7.4,
+      "critic_score": 51,
+      "us_rating": "PG-13",
+      "plot": "An elderly miser is swept into a supernatural journey after his former business partner’s ghost and the Spirits of Christmas Past, Present, and Yet to Come confront him. As he faces his history and the choices before him, he must fight for a second chance at happiness.",
+      "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
+      "imdb_id": "tt38773219",
+      "tmdb_id": 1567605,
+      "watchmode_url": "https://www.watchmode.com/title/11054185/",
+      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
     },
     {
       "id": 1611652,
@@ -386,30 +458,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
     },
     {
-      "id": 1377874,
-      "title": "The Avengers",
-      "year": 2012,
-      "release_date": "2012-04-25",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "runtime_minutes": 143,
-      "user_rating": 8.2,
-      "critic_score": 80,
-      "us_rating": "PG-13",
-      "plot": "When a new threat endangers global security, an international peacekeeping agency seeks to assemble a team capable of stopping a disaster. A worldwide recruitment effort begins.",
-      "trailer": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
-      "imdb_id": "tt0848228",
-      "tmdb_id": 24428,
-      "watchmode_url": "https://www.watchmode.com/title/1377874/",
-      "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
-    },
-    {
       "id": 1184713,
       "title": "Interstellar",
       "year": 2014,
@@ -432,102 +480,9 @@
       "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
-    },
-    {
-      "id": 138100,
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "release_date": "2018-04-25",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 149,
-      "user_rating": 8.5,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
-      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
-      "imdb_id": "tt4154756",
-      "tmdb_id": 299536,
-      "watchmode_url": "https://www.watchmode.com/title/138100/",
-      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
-    },
-    {
-      "id": 1182444,
-      "title": "Inception",
-      "year": 2010,
-      "release_date": "2010-07-15",
-      "genres": [
-        "Action",
-        "Science Fiction",
-        "Crime"
-      ],
-      "runtime_minutes": 148,
-      "user_rating": 9,
-      "critic_score": 80,
-      "us_rating": "PG-13",
-      "plot": "A skilled thief who infiltrates people’s subconscious to steal secrets is offered a chance to regain his old life in exchange for an exceptionally difficult task: planting an idea in someone’s mind.",
-      "trailer": "https://www.youtube.com/watch?v=Jvurpf91omw",
-      "imdb_id": "tt1375666",
-      "tmdb_id": 27205,
-      "watchmode_url": "https://www.watchmode.com/title/1182444/",
-      "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
-      "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg"
     }
   ],
   "upcoming": [
-    {
-      "id": 1816478,
-      "title": "Without Remorse",
-      "year": 2026,
-      "release_date": "2026-12-25",
-      "genres": [
-        "Action"
-      ],
-      "runtime_minutes": null,
-      "user_rating": 7.7,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A personal bodyguard takes a dangerous job to help his daughter, searching for a missing woman and a cryptocurrency wallet. When the job turns against him, he must fight to protect his family and survive.",
-      "trailer": null,
-      "imdb_id": "tt33318654",
-      "tmdb_id": 1280790,
-      "watchmode_url": "https://www.watchmode.com/title/1816478/",
-      "poster_path": "/xI5rWNMVLDOMtslGeCdT368K1iS.jpg",
-      "backdrop_path": "/eBQZFOhNDGqN28xCluDRiOwduA7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xI5rWNMVLDOMtslGeCdT368K1iS.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eBQZFOhNDGqN28xCluDRiOwduA7.jpg"
-    },
-    {
-      "id": 11001666,
-      "title": "Artificial",
-      "year": 2026,
-      "release_date": "2026-12-25",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "runtime_minutes": 141,
-      "user_rating": 7,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "In November 2023, during a global AI boom, a company co-founder and board make a decision to fire the CEO. The move sparks backlash and reshapes the company.",
-      "trailer": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
-      "imdb_id": "tt37171180",
-      "tmdb_id": 1492198,
-      "watchmode_url": "https://www.watchmode.com/title/11001666/",
-      "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg"
-    },
     {
       "id": 11079177,
       "title": "The 12 Dates of Christmas",
@@ -601,7 +556,7 @@
     {
       "id": 11079242,
       "title": "Light Pillar",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-08",
       "genres": [
         "Animation",
@@ -697,7 +652,7 @@
     {
       "id": 1958617,
       "title": "Imposters",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-22",
       "genres": [
         "Drama",
@@ -776,7 +731,7 @@
         "Thriller"
       ],
       "runtime_minutes": 96,
-      "user_rating": 6.8,
+      "user_rating": 6.9,
       "critic_score": null,
       "us_rating": null,
       "plot": "Twin half-blooded vampires wage war with desert highway hijackers.",
@@ -792,7 +747,7 @@
     {
       "id": 11143942,
       "title": "Titanic Ocean",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-28",
       "genres": [
         "Science Fiction",
@@ -888,7 +843,7 @@
     {
       "id": 11016190,
       "title": "Woman Unknown",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-02-04",
       "genres": [
         "Drama",
@@ -953,6 +908,54 @@
       "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
+    },
+    {
+      "id": 1937795,
+      "title": "Fucktoys",
+      "year": 2025,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime_minutes": 106,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A young woman believes she’s under a curse and is told by multiple psychics that she can lift it by paying them $1,000. She dives into a chaotic, anything-goes fundraising trek through Trashtown, USA, facing unpredictable encounters that test her resolve and sense of reality.",
+      "trailer": "https://www.youtube.com/watch?v=7GSTsiEyDN4",
+      "imdb_id": "tt35515220",
+      "tmdb_id": 1422008,
+      "watchmode_url": "https://www.watchmode.com/title/1937795/",
+      "poster_path": "/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
+    },
+    {
+      "id": 11050223,
+      "title": "Father Joe",
+      "year": 2026,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 116,
+      "user_rating": 6.2,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
+      "trailer": null,
+      "imdb_id": "tt38677100",
+      "tmdb_id": 1562032,
+      "watchmode_url": "https://www.watchmode.com/title/11050223/",
+      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_path": "/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg"
     }
   ],
   "kids": [
@@ -1178,30 +1181,28 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg"
     },
     {
-      "id": 1881180,
-      "title": "The Cat in the Hat",
-      "year": 2026,
-      "release_date": "2026-10-31",
+      "id": 1171157,
+      "title": "How the Grinch Stole Christmas",
+      "year": 2000,
+      "release_date": "2000-11-17",
       "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
         "Family",
-        "Comedy"
+        "Comedy",
+        "Fantasy"
       ],
-      "runtime_minutes": 108,
+      "runtime_minutes": 105,
       "user_rating": 6.6,
       "critic_score": 48,
       "us_rating": "PG",
-      "plot": "A mischievous agent known for pushing boundaries is given a tough mission: cheer up two siblings adjusting to life in a new town. He must succeed to keep his magical hat.",
-      "trailer": "https://www.youtube.com/watch?v=jz8pLlPhSeY",
-      "imdb_id": "tt2321555",
-      "tmdb_id": 1117898,
-      "watchmode_url": "https://www.watchmode.com/title/1881180/",
-      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9QkFzfMS35nj21MMzqmLkfQq55a.jpg"
+      "plot": "A Christmas-hating recluse sets out to take the holiday away from the cheerful residents of Whoville. When a kind young girl and her family reach out to him, their warmth may help him see the season differently.",
+      "trailer": "https://www.youtube.com/watch?v=myTaigPrbsg",
+      "imdb_id": "tt0170016",
+      "tmdb_id": 8871,
+      "watchmode_url": "https://www.watchmode.com/title/1171157/",
+      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg"
     }
   ]
 }
