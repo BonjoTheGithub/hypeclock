@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-26T16:39:32.661Z",
+  "generated_at": "2026-12-27T17:06:18.032Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -13,7 +13,6 @@ window.HYPE_MOVIES={
       "release_date": "2026-11-24",
       "genres": [
         "Comedy",
-        "Drama",
         "Crime"
       ],
       "runtime_minutes": 143,
@@ -50,9 +49,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
       "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop_path": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
     },
     {
       "id": 1740590,
@@ -113,7 +112,7 @@ window.HYPE_MOVIES={
         "Crime"
       ],
       "runtime_minutes": 96,
-      "user_rating": 4.3,
+      "user_rating": 4,
       "critic_score": null,
       "us_rating": null,
       "plot": "A detective agency run by women helps people who accuse their partners of betrayal.",
@@ -147,9 +146,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 940009,
       "watchmode_url": "https://www.watchmode.com/title/1901213/",
       "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "backdrop_path": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
     },
     {
       "id": 11094026,
@@ -302,7 +301,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 197,
-      "user_rating": 5.7,
+      "user_rating": 7.3,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
@@ -310,9 +309,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt28228084",
       "tmdb_id": 1145110,
       "watchmode_url": "https://www.watchmode.com/title/1723281/",
-      "poster_path": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg"
     },
     {
@@ -327,7 +326,7 @@ window.HYPE_MOVIES={
         "Action"
       ],
       "runtime_minutes": 121,
-      "user_rating": 6.5,
+      "user_rating": 6.4,
       "critic_score": null,
       "us_rating": "PG-13",
       "plot": "After escaping Jumanji’s ever-changing jungles before, a group of heroes faces a new threat when the game breaks free of its console and brings its chaos into the real world.",
@@ -349,7 +348,7 @@ window.HYPE_MOVIES={
         "Comedy"
       ],
       "runtime_minutes": 88,
-      "user_rating": 4.8,
+      "user_rating": 4.9,
       "critic_score": null,
       "us_rating": "R",
       "plot": "When a coffeehouse faces closure over unpaid tabs, a man steps in after learning that one of its biggest debtors has lost his job and retirement payment. Taking the debtor’s place as a security guard, he finds himself in a series of increasingly complicated adventures.",
@@ -410,30 +409,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg"
     },
     {
-      "id": 1939424,
-      "title": "Resident Evil",
-      "year": 2026,
-      "release_date": "2026-09-16",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 94,
-      "user_rating": 7.6,
-      "critic_score": 88,
-      "us_rating": "R",
-      "plot": "A medical courier finds himself fighting to survive as one horrifying night descends into chaos.",
-      "trailer": "https://www.youtube.com/watch?v=mNd1gb19A-c",
-      "imdb_id": "tt35538033",
-      "tmdb_id": 1423191,
-      "watchmode_url": "https://www.watchmode.com/title/1939424/",
-      "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg"
-    },
-    {
       "id": 1914859,
       "title": "Clayface",
       "year": 2026,
@@ -480,6 +455,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
+    },
+    {
+      "id": 138100,
+      "title": "Avengers: Infinity War",
+      "year": 2018,
+      "release_date": "2018-04-25",
+      "genres": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 149,
+      "user_rating": 8.5,
+      "critic_score": 77,
+      "us_rating": "PG-13",
+      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
+      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+      "imdb_id": "tt4154756",
+      "tmdb_id": 299536,
+      "watchmode_url": "https://www.watchmode.com/title/138100/",
+      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
     }
   ],
   "upcoming": [
@@ -556,7 +555,7 @@ window.HYPE_MOVIES={
     {
       "id": 11079242,
       "title": "Light Pillar",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-08",
       "genres": [
         "Animation",
@@ -627,6 +626,28 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/k1cwtvXOfzqcARtFSNKIS5L7EUh.jpg"
     },
     {
+      "id": 11038328,
+      "title": "Holy Father",
+      "year": 2026,
+      "release_date": "2027-01-16",
+      "genres": [
+        "Horror"
+      ],
+      "runtime_minutes": null,
+      "user_rating": 3.3,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Father Isaac Wales, a seasoned exorcist, battles an ancient demon possessing Father Michael while investigating ritualistic murders. With a skeptical detective, he races to stop evil before it unleashes unstoppable terror.",
+      "trailer": null,
+      "imdb_id": "tt36465142",
+      "tmdb_id": 1544948,
+      "watchmode_url": "https://www.watchmode.com/title/11038328/",
+      "poster_path": "/y8vwsMGUm7Bcur2wnAwXmZ5UV1I.jpg",
+      "backdrop_path": "/kGsXLFBwFC8URDVDZ2t0Wjydzx.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/y8vwsMGUm7Bcur2wnAwXmZ5UV1I.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/kGsXLFBwFC8URDVDZ2t0Wjydzx.jpg"
+    },
+    {
       "id": 1938122,
       "title": "5 More Minutes",
       "year": 2026,
@@ -677,7 +698,7 @@ window.HYPE_MOVIES={
     {
       "id": 11231890,
       "title": "Gods Don't Give Gifts",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Animation",
@@ -747,7 +768,7 @@ window.HYPE_MOVIES={
     {
       "id": 11143942,
       "title": "Titanic Ocean",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-28",
       "genres": [
         "Science Fiction",
@@ -819,7 +840,7 @@ window.HYPE_MOVIES={
     {
       "id": 1909845,
       "title": "The Tiger",
-      "year": 2025,
+      "year": 2027,
       "release_date": "2027-02-04",
       "genres": [
         "Action",
@@ -835,10 +856,10 @@ window.HYPE_MOVIES={
       "imdb_id": "tt34867385",
       "tmdb_id": 1397462,
       "watchmode_url": "https://www.watchmode.com/title/1909845/",
-      "poster_path": "/be9jyH6arqy7mlRtgA7XPv2lYDu.jpg",
-      "backdrop_path": "/aBQjLC3VuDrm2JG1mcdGvAG8m7A.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/be9jyH6arqy7mlRtgA7XPv2lYDu.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aBQjLC3VuDrm2JG1mcdGvAG8m7A.jpg"
+      "poster_path": "/5HZjTZHQ3Ti2wlEtBV0q425r6V9.jpg",
+      "backdrop_path": "/fWYMYUNQ6iIXDQbyYXLQtaj42UV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5HZjTZHQ3Ti2wlEtBV0q425r6V9.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fWYMYUNQ6iIXDQbyYXLQtaj42UV.jpg"
     },
     {
       "id": 11016190,
@@ -888,7 +909,7 @@ window.HYPE_MOVIES={
     {
       "id": 11035769,
       "title": "Wishful Thinking",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-02-10",
       "genres": [
         "Romance",
@@ -904,9 +925,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt37599264",
       "tmdb_id": 1514328,
       "watchmode_url": "https://www.watchmode.com/title/11035769/",
-      "poster_path": "/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "poster_path": "/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
       "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/36vsIO0FkNNm9CfzDQargqWjktC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
     },
     {
@@ -932,30 +953,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
-    },
-    {
-      "id": 11050223,
-      "title": "Father Joe",
-      "year": 2026,
-      "release_date": "2027-02-12",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "runtime_minutes": 116,
-      "user_rating": 6.2,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
-      "trailer": null,
-      "imdb_id": "tt38677100",
-      "tmdb_id": 1562032,
-      "watchmode_url": "https://www.watchmode.com/title/11050223/",
-      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_path": "/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg"
     }
   ],
   "kids": [
@@ -973,7 +970,7 @@ window.HYPE_MOVIES={
       "runtime_minutes": 125,
       "user_rating": 8.8,
       "critic_score": 96,
-      "us_rating": null,
+      "us_rating": "PG",
       "plot": "A young girl becomes trapped in a strange world of spirits after her parents undergo a mysterious transformation. She must find the courage to help her family and make her way through this unfamiliar place.",
       "trailer": "https://www.youtube.com/watch?v=ByXuk9QqQkk",
       "imdb_id": "tt0245429",
@@ -1116,7 +1113,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 120,
-      "user_rating": 6.8,
+      "user_rating": 6.9,
       "critic_score": 41,
       "us_rating": "PG",
       "plot": "A boy ends up alone in New York after a travel mix-up and checks into a hotel using his father's credit card, despite suspicion from hotel staff. When he encounters two familiar thieves planning a Christmas Eve robbery, he sets out to stop them.",
