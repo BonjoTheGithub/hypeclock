@@ -1,7 +1,7 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-27T17:06:18.032Z",
+  "generated_at": "2026-12-28T21:09:38.054Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -49,9 +49,9 @@
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
       "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_path": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
     },
     {
       "id": 1740590,
@@ -112,7 +112,7 @@
         "Crime"
       ],
       "runtime_minutes": 96,
-      "user_rating": 4,
+      "user_rating": 4.5,
       "critic_score": null,
       "us_rating": null,
       "plot": "A detective agency run by women helps people who accuse their partners of betrayal.",
@@ -199,6 +199,29 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg"
     },
     {
+      "id": 11054185,
+      "title": "Ebenezer",
+      "year": 2026,
+      "release_date": "2026-11-11",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "runtime_minutes": 115,
+      "user_rating": 7.3,
+      "critic_score": 51,
+      "us_rating": "PG-13",
+      "plot": "An elderly miser is swept into a supernatural journey after his former business partner’s ghost and the Spirits of Christmas Past, Present, and Yet to Come confront him. As he faces his history and the choices before him, he must fight for a second chance at happiness.",
+      "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
+      "imdb_id": "tt38773219",
+      "tmdb_id": 1567605,
+      "watchmode_url": "https://www.watchmode.com/title/11054185/",
+      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
+    },
+    {
       "id": 1830085,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
@@ -244,29 +267,6 @@
       "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
-    },
-    {
-      "id": 1496273,
-      "title": "Dune",
-      "year": 2021,
-      "release_date": "2021-09-15",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "runtime_minutes": 155,
-      "user_rating": 8.1,
-      "critic_score": 79,
-      "us_rating": "PG-13",
-      "plot": "A gifted young man travels with his family to a dangerous desert planet, where conflict over its precious resource threatens their future. As powerful forces collide, he must confront fear and the weight of a destiny he does not yet understand.",
-      "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
-      "imdb_id": "tt1160419",
-      "tmdb_id": 438631,
-      "watchmode_url": "https://www.watchmode.com/title/1496273/",
-      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
       "id": 1168153,
@@ -340,49 +340,27 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg"
     },
     {
-      "id": 11066915,
-      "title": "Recep Ivedik 8 - Part 1: On Tab",
+      "id": 11050656,
+      "title": "Ghost Soldier",
       "year": 2026,
-      "release_date": "2026-12-11",
+      "release_date": "2026-11-04",
       "genres": [
-        "Comedy"
+        "Action",
+        "Thriller"
       ],
-      "runtime_minutes": 88,
-      "user_rating": 4.9,
+      "runtime_minutes": 90,
+      "user_rating": 6.3,
       "critic_score": null,
-      "us_rating": "R",
-      "plot": "When a coffeehouse faces closure over unpaid tabs, a man steps in after learning that one of its biggest debtors has lost his job and retirement payment. Taking the debtor’s place as a security guard, he finds himself in a series of increasingly complicated adventures.",
-      "trailer": null,
-      "imdb_id": "tt49892305",
-      "tmdb_id": 1584720,
-      "watchmode_url": "https://www.watchmode.com/title/11066915/",
-      "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg"
-    },
-    {
-      "id": 11054185,
-      "title": "Ebenezer",
-      "year": 2026,
-      "release_date": "2026-11-11",
-      "genres": [
-        "Fantasy",
-        "Comedy"
-      ],
-      "runtime_minutes": 115,
-      "user_rating": 7.4,
-      "critic_score": 51,
       "us_rating": "PG-13",
-      "plot": "An elderly miser is swept into a supernatural journey after his former business partner’s ghost and the Spirits of Christmas Past, Present, and Yet to Come confront him. As he faces his history and the choices before him, he must fight for a second chance at happiness.",
-      "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-      "imdb_id": "tt38773219",
-      "tmdb_id": 1567605,
-      "watchmode_url": "https://www.watchmode.com/title/11054185/",
-      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
+      "plot": "A former special forces soldier living off the grid is drawn into a fight when a powerful foreign corporation threatens his hometown neighbors’ land. He uses advanced weapons and combat skills to defend them.",
+      "trailer": "https://www.youtube.com/watch?v=l0pTZqZWs-c",
+      "imdb_id": "tt38686316",
+      "tmdb_id": 1562642,
+      "watchmode_url": "https://www.watchmode.com/title/11050656/",
+      "poster_path": "/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop_path": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
     },
     {
       "id": 1611652,
@@ -404,33 +382,32 @@
       "tmdb_id": 687163,
       "watchmode_url": "https://www.watchmode.com/title/1611652/",
       "poster_path": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdrop_path": "/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+      "backdrop_path": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg"
     },
     {
-      "id": 1914859,
-      "title": "Clayface",
-      "year": 2026,
-      "release_date": "2026-10-19",
+      "id": 1496273,
+      "title": "Dune",
+      "year": 2021,
+      "release_date": "2021-09-15",
       "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
+        "Science Fiction",
+        "Adventure"
       ],
-      "runtime_minutes": 109,
-      "user_rating": 7.5,
-      "critic_score": 68,
-      "us_rating": "R",
-      "plot": "A rising Hollywood actor is left disfigured after a crime boss’s actions derail his career. Desperate to regain his former appearance, he turns to an experimental treatment that restores his looks but unsettles his grip on reality and sends him down a destructive path.",
-      "trailer": "https://www.youtube.com/watch?v=OGO4Mqvo3jI",
-      "imdb_id": "tt34890576",
-      "tmdb_id": 1400940,
-      "watchmode_url": "https://www.watchmode.com/title/1914859/",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg"
+      "runtime_minutes": 155,
+      "user_rating": 8.1,
+      "critic_score": 79,
+      "us_rating": "PG-13",
+      "plot": "A gifted young man travels with his family to a dangerous desert planet, where conflict over its precious resource threatens their future. As powerful forces collide, he must confront fear and the weight of a destiny he does not yet understand.",
+      "trailer": "https://www.youtube.com/watch?v=n9xhJrPXop4",
+      "imdb_id": "tt1160419",
+      "tmdb_id": 438631,
+      "watchmode_url": "https://www.watchmode.com/title/1496273/",
+      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
       "id": 1184713,
@@ -479,6 +456,30 @@
       "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
+    },
+    {
+      "id": 1182444,
+      "title": "Inception",
+      "year": 2010,
+      "release_date": "2010-07-15",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Crime"
+      ],
+      "runtime_minutes": 148,
+      "user_rating": 9,
+      "critic_score": 80,
+      "us_rating": "PG-13",
+      "plot": "A skilled thief who infiltrates people’s subconscious to steal secrets is offered a chance to regain his old life in exchange for an exceptionally difficult task: planting an idea in someone’s mind.",
+      "trailer": "https://www.youtube.com/watch?v=Jvurpf91omw",
+      "imdb_id": "tt1375666",
+      "tmdb_id": 27205,
+      "watchmode_url": "https://www.watchmode.com/title/1182444/",
+      "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg"
     }
   ],
   "upcoming": [
@@ -579,14 +580,14 @@
     {
       "id": 11022309,
       "title": "River",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
         "Thriller"
       ],
       "runtime_minutes": 93,
-      "user_rating": 6.7,
+      "user_rating": 6.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "After becoming stranded in a boat on a country river, three siblings are stalked by a mysterious, faceless killer. As they remain trapped on the water, they must confront the danger surrounding them while searching for a way to survive and escape.",
@@ -698,7 +699,7 @@
     {
       "id": 11231890,
       "title": "Gods Don't Give Gifts",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-22",
       "genres": [
         "Animation",
@@ -840,7 +841,7 @@
     {
       "id": 1909845,
       "title": "The Tiger",
-      "year": 2027,
+      "year": 2025,
       "release_date": "2027-02-04",
       "genres": [
         "Action",
@@ -864,7 +865,7 @@
     {
       "id": 11016190,
       "title": "Woman Unknown",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-02-04",
       "genres": [
         "Drama",
@@ -893,7 +894,7 @@
         "Drama"
       ],
       "runtime_minutes": 101,
-      "user_rating": 7.2,
+      "user_rating": 7.1,
       "critic_score": null,
       "us_rating": null,
       "plot": "In late-1990s Prishtina, a 13-year-old girl struggles to fit in as war looms and tensions rise around her. After an incident shakes her community, she becomes a target and forms a bond with a fearless girl, whose influence draws her toward resistance amid daily violence and the threat of exile.",
@@ -909,7 +910,7 @@
     {
       "id": 11035769,
       "title": "Wishful Thinking",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-02-10",
       "genres": [
         "Romance",
