@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:29:02.539Z",
+  "generated_at": "2026-12-28T06:59:55.084Z",
   "games": [
     {
       "id": 642,
@@ -119,19 +119,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/aniimo"
     },
     {
-      "id": 475,
-      "title": "Genshin Impact",
-      "thumbnail": "https://www.freetogame.com/g/475/thumbnail.jpg",
-      "short_description": "If you’ve been looking for a game to scratch that open-world action RPG itch, one with perhaps a bit of Asian flair, then you’re going to want to check out miHoYo’s Genshin Impact.",
-      "game_url": "https://www.freetogame.com/open/genshin-impact",
-      "genre": "Action RPG",
-      "platform": "PC (Windows)",
-      "publisher": "miHoYo",
-      "developer": "miHoYo",
-      "release_date": "2020-09-28",
-      "freetogame_profile_url": "https://www.freetogame.com/genshin-impact"
-    },
-    {
       "id": 16,
       "title": "Roblox",
       "thumbnail": "https://www.freetogame.com/g/16/thumbnail.jpg",
@@ -156,6 +143,19 @@
       "developer": "Epic Games",
       "release_date": "2017-09-26",
       "freetogame_profile_url": "https://www.freetogame.com/fortnite-battle-royale"
+    },
+    {
+      "id": 475,
+      "title": "Genshin Impact",
+      "thumbnail": "https://www.freetogame.com/g/475/thumbnail.jpg",
+      "short_description": "If you’ve been looking for a game to scratch that open-world action RPG itch, one with perhaps a bit of Asian flair, then you’re going to want to check out miHoYo’s Genshin Impact.",
+      "game_url": "https://www.freetogame.com/open/genshin-impact",
+      "genre": "Action RPG",
+      "platform": "PC (Windows)",
+      "publisher": "miHoYo",
+      "developer": "miHoYo",
+      "release_date": "2020-09-28",
+      "freetogame_profile_url": "https://www.freetogame.com/genshin-impact"
     },
     {
       "id": 508,
@@ -210,30 +210,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/call-of-duty-warzone"
     },
     {
-      "id": 655,
-      "title": "Steel Aces",
-      "thumbnail": "https://www.freetogame.com/g/655/thumbnail.jpg",
-      "short_description": "A free-to-play tank MMO from developer and publisher Armative Studios.",
-      "game_url": "https://www.freetogame.com/open/steel-aces",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "Armative Studios",
-      "developer": "Armative Studios",
-      "release_date": "2026-10-30",
-      "freetogame_profile_url": "https://www.freetogame.com/steel-aces"
-    },
-    {
-      "id": 652,
-      "title": "Aion 2",
-      "thumbnail": "https://www.freetogame.com/g/652/thumbnail.jpg",
-      "short_description": "The sequel to NC's original Aion featuring vertical exploration and combat.",
-      "game_url": "https://www.freetogame.com/open/aion-2",
+      "id": 600,
+      "title": "Path of Exile 2",
+      "thumbnail": "https://www.freetogame.com/g/600/thumbnail.jpg",
+      "short_description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
+      "game_url": "https://www.freetogame.com/open/path-of-exile-2",
       "genre": "MMORPG",
       "platform": "PC (Windows)",
-      "publisher": "NC",
-      "developer": "NC",
-      "release_date": "2026-10-05",
-      "freetogame_profile_url": "https://www.freetogame.com/aion-2"
+      "publisher": "Grinding Gear Games",
+      "developer": "Grinding Gear Games",
+      "release_date": "2026-12-11",
+      "freetogame_profile_url": "https://www.freetogame.com/path-of-exile-2"
     },
     {
       "id": 523,
@@ -249,30 +236,30 @@
       "freetogame_profile_url": "https://www.freetogame.com/fall-guys"
     },
     {
-      "id": 600,
-      "title": "Path of Exile 2",
-      "thumbnail": "https://www.freetogame.com/g/600/thumbnail.jpg",
-      "short_description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
-      "game_url": "https://www.freetogame.com/open/path-of-exile-2",
+      "id": 652,
+      "title": "Aion 2",
+      "thumbnail": "https://www.freetogame.com/g/652/thumbnail.jpg",
+      "short_description": "The sequel to NC's original Aion featuring vertical exploration and combat.",
+      "game_url": "https://www.freetogame.com/open/aion-2",
       "genre": "MMORPG",
       "platform": "PC (Windows)",
-      "publisher": "Grinding Gear Games",
-      "developer": "Grinding Gear Games",
-      "release_date": "2026-12-11",
-      "freetogame_profile_url": "https://www.freetogame.com/path-of-exile-2"
+      "publisher": "NC",
+      "developer": "NC",
+      "release_date": "2026-10-05",
+      "freetogame_profile_url": "https://www.freetogame.com/aion-2"
     },
     {
-      "id": 628,
-      "title": "World of Sea Battle",
-      "thumbnail": "https://www.freetogame.com/g/628/thumbnail.jpg",
-      "short_description": "A free-to-play historical open-sea MMORPG.",
-      "game_url": "https://www.freetogame.com/open/world-of-sea-battle",
-      "genre": "MMORPG",
+      "id": 655,
+      "title": "Steel Aces",
+      "thumbnail": "https://www.freetogame.com/g/655/thumbnail.jpg",
+      "short_description": "A free-to-play tank MMO from developer and publisher Armative Studios.",
+      "game_url": "https://www.freetogame.com/open/steel-aces",
+      "genre": "Shooter",
       "platform": "PC (Windows)",
-      "publisher": "Thera Interactive",
-      "developer": "Thera Interactive",
-      "release_date": "2025-10-21",
-      "freetogame_profile_url": "https://www.freetogame.com/world-of-sea-battle"
+      "publisher": "Armative Studios",
+      "developer": "Armative Studios",
+      "release_date": "2026-10-30",
+      "freetogame_profile_url": "https://www.freetogame.com/steel-aces"
     },
     {
       "id": 615,
@@ -286,6 +273,19 @@
       "developer": "MoreFun Studios",
       "release_date": "2025-09-16",
       "freetogame_profile_url": "https://www.freetogame.com/arena-breakout-infinite"
+    },
+    {
+      "id": 628,
+      "title": "World of Sea Battle",
+      "thumbnail": "https://www.freetogame.com/g/628/thumbnail.jpg",
+      "short_description": "A free-to-play historical open-sea MMORPG.",
+      "game_url": "https://www.freetogame.com/open/world-of-sea-battle",
+      "genre": "MMORPG",
+      "platform": "PC (Windows)",
+      "publisher": "Thera Interactive",
+      "developer": "Thera Interactive",
+      "release_date": "2025-10-21",
+      "freetogame_profile_url": "https://www.freetogame.com/world-of-sea-battle"
     },
     {
       "id": 654,
@@ -314,19 +314,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/crystal-saga-nova"
     },
     {
-      "id": 630,
-      "title": "My Hero Ultra Rumble",
-      "thumbnail": "https://www.freetogame.com/g/630/thumbnail.jpg",
-      "short_description": "A free-to-play 24-person battle royale based on My Hero Academia.",
-      "game_url": "https://www.freetogame.com/open/my-hero-ultra-rumble",
-      "genre": "Battle Royale",
-      "platform": "PC (Windows)",
-      "publisher": "Bandai Namco",
-      "developer": "Bandai Namco",
-      "release_date": "2023-09-28",
-      "freetogame_profile_url": "https://www.freetogame.com/my-hero-ultra-rumble"
-    },
-    {
       "id": 556,
       "title": "Naraka: Bladepoint",
       "thumbnail": "https://www.freetogame.com/g/556/thumbnail.jpg",
@@ -338,6 +325,19 @@
       "developer": "NetEase",
       "release_date": "2023-07-13",
       "freetogame_profile_url": "https://www.freetogame.com/naraka-bladepoint"
+    },
+    {
+      "id": 20,
+      "title": "Splitgate",
+      "thumbnail": "https://www.freetogame.com/g/20/thumbnail.jpg",
+      "short_description": "A free-to-play multiplayer shooter developed and published by 1047 games. ",
+      "game_url": "https://www.freetogame.com/open/splitgate",
+      "genre": "Shooter",
+      "platform": "PC (Windows)",
+      "publisher": "1047 Games",
+      "developer": "1047 Games",
+      "release_date": "2019-05-22",
+      "freetogame_profile_url": "https://www.freetogame.com/splitgate"
     },
     {
       "id": 632,
@@ -366,19 +366,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/delta-force"
     },
     {
-      "id": 606,
-      "title": "Steel Hunters",
-      "thumbnail": "https://www.freetogame.com/g/606/thumbnail.jpg",
-      "short_description": "A post-apocalyptic extraction shooter with giant mechs.",
-      "game_url": "https://www.freetogame.com/open/steel-hunters",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "Wargaming ",
-      "developer": "Wargaming",
-      "release_date": "2025-04-02",
-      "freetogame_profile_url": "https://www.freetogame.com/steel-hunters"
-    },
-    {
       "id": 618,
       "title": "skate.",
       "thumbnail": "https://www.freetogame.com/g/618/thumbnail.jpg",
@@ -405,6 +392,19 @@
       "freetogame_profile_url": "https://www.freetogame.com/elvenar"
     },
     {
+      "id": 630,
+      "title": "My Hero Ultra Rumble",
+      "thumbnail": "https://www.freetogame.com/g/630/thumbnail.jpg",
+      "short_description": "A free-to-play 24-person battle royale based on My Hero Academia.",
+      "game_url": "https://www.freetogame.com/open/my-hero-ultra-rumble",
+      "genre": "Battle Royale",
+      "platform": "PC (Windows)",
+      "publisher": "Bandai Namco",
+      "developer": "Bandai Namco",
+      "release_date": "2023-09-28",
+      "freetogame_profile_url": "https://www.freetogame.com/my-hero-ultra-rumble"
+    },
+    {
       "id": 433,
       "title": "RuneScape",
       "thumbnail": "https://www.freetogame.com/g/433/thumbnail.jpg",
@@ -418,17 +418,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/runescape"
     },
     {
-      "id": 351,
-      "title": "Grand Prix Racing Online",
-      "thumbnail": "https://www.freetogame.com/g/351/thumbnail.jpg",
-      "short_description": "A free-to-play web-based motorsport management game.",
-      "game_url": "https://www.freetogame.com/open/gpro",
-      "genre": "Strategy",
-      "platform": "Web Browser",
-      "publisher": "GPRO.net",
-      "developer": "GPRO.net",
-      "release_date": "2006-08-01",
-      "freetogame_profile_url": "https://www.freetogame.com/gpro"
+      "id": 606,
+      "title": "Steel Hunters",
+      "thumbnail": "https://www.freetogame.com/g/606/thumbnail.jpg",
+      "short_description": "A post-apocalyptic extraction shooter with giant mechs.",
+      "game_url": "https://www.freetogame.com/open/steel-hunters",
+      "genre": "Shooter",
+      "platform": "PC (Windows)",
+      "publisher": "Wargaming ",
+      "developer": "Wargaming",
+      "release_date": "2025-04-02",
+      "freetogame_profile_url": "https://www.freetogame.com/steel-hunters"
     },
     {
       "id": 515,
@@ -444,17 +444,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/halo-infinite"
     },
     {
-      "id": 20,
-      "title": "Splitgate",
-      "thumbnail": "https://www.freetogame.com/g/20/thumbnail.jpg",
-      "short_description": "A free-to-play multiplayer shooter developed and published by 1047 games. ",
-      "game_url": "https://www.freetogame.com/open/splitgate",
-      "genre": "Shooter",
+      "id": 657,
+      "title": "Petit Planet",
+      "thumbnail": "https://www.freetogame.com/g/657/thumbnail.jpg",
+      "short_description": "An adorable free-to-play life sim.",
+      "game_url": "https://www.freetogame.com/open/petit-planet",
+      "genre": "Simulation",
       "platform": "PC (Windows)",
-      "publisher": "1047 Games",
-      "developer": "1047 Games",
-      "release_date": "2019-05-22",
-      "freetogame_profile_url": "https://www.freetogame.com/splitgate"
+      "publisher": "HoYoverse",
+      "developer": "HoYoverse",
+      "release_date": "2026-12-04",
+      "freetogame_profile_url": "https://www.freetogame.com/petit-planet"
     },
     {
       "id": 365,
@@ -470,6 +470,19 @@
       "freetogame_profile_url": "https://www.freetogame.com/naruto-online"
     },
     {
+      "id": 351,
+      "title": "Grand Prix Racing Online",
+      "thumbnail": "https://www.freetogame.com/g/351/thumbnail.jpg",
+      "short_description": "A free-to-play web-based motorsport management game.",
+      "game_url": "https://www.freetogame.com/open/gpro",
+      "genre": "Strategy",
+      "platform": "Web Browser",
+      "publisher": "GPRO.net",
+      "developer": "GPRO.net",
+      "release_date": "2006-08-01",
+      "freetogame_profile_url": "https://www.freetogame.com/gpro"
+    },
+    {
       "id": 575,
       "title": "One Punch Man: World",
       "thumbnail": "https://www.freetogame.com/g/575/thumbnail.jpg",
@@ -483,17 +496,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/one-punch-man-world"
     },
     {
-      "id": 614,
-      "title": "Dungeon Stalker",
-      "thumbnail": "https://www.freetogame.com/g/614/thumbnail.jpg",
-      "short_description": "A free-to-play dungeon crawler with survival elements.",
-      "game_url": "https://www.freetogame.com/open/dungeon-stalker",
-      "genre": "Dungeon Crawler",
+      "id": 604,
+      "title": "FragPunk",
+      "thumbnail": "https://www.freetogame.com/g/604/thumbnail.jpg",
+      "short_description": "A free-to-play 5v5 hero shooter that uses cards to modify matches.",
+      "game_url": "https://www.freetogame.com/open/fragpunk",
+      "genre": "Shooter",
       "platform": "PC (Windows)",
-      "publisher": "OneUniverse",
-      "developer": "OneUniverse",
-      "release_date": "2025-08-13",
-      "freetogame_profile_url": "https://www.freetogame.com/dungeon-stalker"
+      "publisher": "Bad Guitar Studio",
+      "developer": "Bad Guitar Studio",
+      "release_date": "2025-03-06",
+      "freetogame_profile_url": "https://www.freetogame.com/fragpunk"
     },
     {
       "id": 620,
@@ -522,30 +535,30 @@
       "freetogame_profile_url": "https://www.freetogame.com/world-of-warships"
     },
     {
-      "id": 604,
-      "title": "FragPunk",
-      "thumbnail": "https://www.freetogame.com/g/604/thumbnail.jpg",
-      "short_description": "A free-to-play 5v5 hero shooter that uses cards to modify matches.",
-      "game_url": "https://www.freetogame.com/open/fragpunk",
-      "genre": "Shooter",
+      "id": 474,
+      "title": "Rocket League",
+      "thumbnail": "https://www.freetogame.com/g/474/thumbnail.jpg",
+      "short_description": "Get your car-soccer gaming on for free with Psyonix’s Rocket League. The popular competitive multi-player game is a popular offering with over 57 million players.",
+      "game_url": "https://www.freetogame.com/open/rocket-league",
+      "genre": "Sports",
       "platform": "PC (Windows)",
-      "publisher": "Bad Guitar Studio",
-      "developer": "Bad Guitar Studio",
-      "release_date": "2025-03-06",
-      "freetogame_profile_url": "https://www.freetogame.com/fragpunk"
+      "publisher": "Psyonix LLC",
+      "developer": "Psyonix LLC",
+      "release_date": "2020-09-24",
+      "freetogame_profile_url": "https://www.freetogame.com/rocket-league"
     },
     {
-      "id": 657,
-      "title": "Petit Planet",
-      "thumbnail": "https://www.freetogame.com/g/657/thumbnail.jpg",
-      "short_description": "An adorable free-to-play life sim.",
-      "game_url": "https://www.freetogame.com/open/petit-planet",
-      "genre": "Simulation",
+      "id": 614,
+      "title": "Dungeon Stalker",
+      "thumbnail": "https://www.freetogame.com/g/614/thumbnail.jpg",
+      "short_description": "A free-to-play dungeon crawler with survival elements.",
+      "game_url": "https://www.freetogame.com/open/dungeon-stalker",
+      "genre": "Dungeon Crawler",
       "platform": "PC (Windows)",
-      "publisher": "HoYoverse",
-      "developer": "HoYoverse",
-      "release_date": "2026-12-04",
-      "freetogame_profile_url": "https://www.freetogame.com/petit-planet"
+      "publisher": "OneUniverse",
+      "developer": "OneUniverse",
+      "release_date": "2025-08-13",
+      "freetogame_profile_url": "https://www.freetogame.com/dungeon-stalker"
     },
     {
       "id": 454,
@@ -561,17 +574,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/mtg-arena"
     },
     {
-      "id": 474,
-      "title": "Rocket League",
-      "thumbnail": "https://www.freetogame.com/g/474/thumbnail.jpg",
-      "short_description": "Get your car-soccer gaming on for free with Psyonix’s Rocket League. The popular competitive multi-player game is a popular offering with over 57 million players.",
-      "game_url": "https://www.freetogame.com/open/rocket-league",
-      "genre": "Sports",
+      "id": 11,
+      "title": "Neverwinter",
+      "thumbnail": "https://www.freetogame.com/g/11/thumbnail.jpg",
+      "short_description": "A free-to-play 3D action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game. ",
+      "game_url": "https://www.freetogame.com/open/neverwinter",
+      "genre": "MMORPG",
       "platform": "PC (Windows)",
-      "publisher": "Psyonix LLC",
-      "developer": "Psyonix LLC",
-      "release_date": "2020-09-24",
-      "freetogame_profile_url": "https://www.freetogame.com/rocket-league"
+      "publisher": "Perfect World Entertainment",
+      "developer": "Cryptic Studios",
+      "release_date": "2013-12-06",
+      "freetogame_profile_url": "https://www.freetogame.com/neverwinter"
     },
     {
       "id": 517,
@@ -587,19 +600,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/lost-ark"
     },
     {
-      "id": 11,
-      "title": "Neverwinter",
-      "thumbnail": "https://www.freetogame.com/g/11/thumbnail.jpg",
-      "short_description": "A free-to-play 3D action MMORPG based on the acclaimed Dungeons & Dragons fantasy roleplaying game. ",
-      "game_url": "https://www.freetogame.com/open/neverwinter",
-      "genre": "MMORPG",
-      "platform": "PC (Windows)",
-      "publisher": "Perfect World Entertainment",
-      "developer": "Cryptic Studios",
-      "release_date": "2013-12-06",
-      "freetogame_profile_url": "https://www.freetogame.com/neverwinter"
-    },
-    {
       "id": 5,
       "title": "Crossout",
       "thumbnail": "https://www.freetogame.com/g/5/thumbnail.jpg",
@@ -611,6 +611,19 @@
       "developer": "Gaijin",
       "release_date": "2017-05-30",
       "freetogame_profile_url": "https://www.freetogame.com/crossout"
+    },
+    {
+      "id": 659,
+      "title": "UFL",
+      "thumbnail": "https://www.freetogame.com/g/659/thumbnail.jpg",
+      "short_description": "A free-to-play football game featuring online PvP and couch co-op.",
+      "game_url": "https://www.freetogame.com/open/ufl",
+      "genre": "Sports",
+      "platform": "PC (Windows)",
+      "publisher": "XTEN Limited",
+      "developer": "XTEN Limited",
+      "release_date": "2026-12-05",
+      "freetogame_profile_url": "https://www.freetogame.com/ufl"
     },
     {
       "id": 650,
@@ -652,6 +665,19 @@
       "freetogame_profile_url": "https://www.freetogame.com/kards"
     },
     {
+      "id": 653,
+      "title": "SPAM",
+      "thumbnail": "https://www.freetogame.com/g/653/thumbnail.jpg",
+      "short_description": "A free-to-play turn-based competitive card game.",
+      "game_url": "https://www.freetogame.com/open/spam",
+      "genre": "Card",
+      "platform": "PC (Windows)",
+      "publisher": "Ticroco Enterprise",
+      "developer": "Ticroco Enterprise",
+      "release_date": "2026-10-07",
+      "freetogame_profile_url": "https://www.freetogame.com/spam"
+    },
+    {
       "id": 617,
       "title": "Eterspire",
       "thumbnail": "https://www.freetogame.com/g/617/thumbnail.jpg",
@@ -678,19 +704,6 @@
       "freetogame_profile_url": "https://www.freetogame.com/tibia"
     },
     {
-      "id": 21,
-      "title": "Destiny 2",
-      "thumbnail": "https://www.freetogame.com/g/21/thumbnail.jpg",
-      "short_description": "A free-to-play multiplayer Sci-Fi MMOFPS from Bungie.",
-      "game_url": "https://www.freetogame.com/open/destiny-2",
-      "genre": "Shooter",
-      "platform": "PC (Windows)",
-      "publisher": "Bungie",
-      "developer": "Bungie",
-      "release_date": "2019-10-01",
-      "freetogame_profile_url": "https://www.freetogame.com/destiny-2"
-    },
-    {
       "id": 345,
       "title": "Forge of Empires",
       "thumbnail": "https://www.freetogame.com/g/345/thumbnail.jpg",
@@ -704,17 +717,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/forge-of-empires"
     },
     {
-      "id": 625,
-      "title": "Superball",
-      "thumbnail": "https://www.freetogame.com/g/625/thumbnail.jpg",
-      "short_description": "A free-to-play futuristic sports game.",
-      "game_url": "https://www.freetogame.com/open/superball",
-      "genre": "Sports",
+      "id": 21,
+      "title": "Destiny 2",
+      "thumbnail": "https://www.freetogame.com/g/21/thumbnail.jpg",
+      "short_description": "A free-to-play multiplayer Sci-Fi MMOFPS from Bungie.",
+      "game_url": "https://www.freetogame.com/open/destiny-2",
+      "genre": "Shooter",
       "platform": "PC (Windows)",
-      "publisher": "Logoi Games",
-      "developer": "Pathea Games",
-      "release_date": "2025-10-28",
-      "freetogame_profile_url": "https://www.freetogame.com/superball"
+      "publisher": "Bungie",
+      "developer": "Bungie",
+      "release_date": "2019-10-01",
+      "freetogame_profile_url": "https://www.freetogame.com/destiny-2"
     },
     {
       "id": 643,
@@ -756,30 +769,17 @@
       "freetogame_profile_url": "https://www.freetogame.com/pso2-new-genesis"
     },
     {
-      "id": 371,
-      "title": "League of Angels 2",
-      "thumbnail": "https://www.freetogame.com/g/371/thumbnail.jpg",
-      "short_description": "A free to play browser MMORPG that captures all the beauty and elegance of its predecessor.",
-      "game_url": "https://www.freetogame.com/open/league-angels-2",
-      "genre": "MMORPG",
-      "platform": "Web Browser",
-      "publisher": "GTArcade",
-      "developer": "GTArcade",
-      "release_date": "2016-04-06",
-      "freetogame_profile_url": "https://www.freetogame.com/league-angels-2"
-    },
-    {
-      "id": 343,
-      "title": "Dragon Awaken",
-      "thumbnail": "https://www.freetogame.com/g/343/thumbnail.jpg",
-      "short_description": "A free-to-play, browser-based fantasy RPG developed \r\nby Game Hollywood and published by \r\nProficient City.",
-      "game_url": "https://www.freetogame.com/open/dragon-awaken",
-      "genre": "MMORPG",
-      "platform": "Web Browser",
-      "publisher": "Proficient city",
-      "developer": "Game Hollywood",
-      "release_date": "2017-01-03",
-      "freetogame_profile_url": "https://www.freetogame.com/dragon-awaken"
+      "id": 625,
+      "title": "Superball",
+      "thumbnail": "https://www.freetogame.com/g/625/thumbnail.jpg",
+      "short_description": "A free-to-play futuristic sports game.",
+      "game_url": "https://www.freetogame.com/open/superball",
+      "genre": "Sports",
+      "platform": "PC (Windows)",
+      "publisher": "Logoi Games",
+      "developer": "Pathea Games",
+      "release_date": "2025-10-28",
+      "freetogame_profile_url": "https://www.freetogame.com/superball"
     }
   ]
 }
