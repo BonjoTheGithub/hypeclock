@@ -1,7 +1,7 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-28T21:09:38.054Z",
+  "generated_at": "2026-12-29T18:17:25.210Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -16,7 +16,7 @@
         "Crime"
       ],
       "runtime_minutes": 143,
-      "user_rating": 7.6,
+      "user_rating": 7.5,
       "critic_score": 73,
       "us_rating": "R",
       "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
@@ -44,14 +44,14 @@
       "critic_score": 39,
       "us_rating": "PG-13",
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
-      "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
+      "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_path": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
     },
     {
       "id": 1740590,
@@ -112,7 +112,7 @@
         "Crime"
       ],
       "runtime_minutes": 96,
-      "user_rating": 4.5,
+      "user_rating": 4.4,
       "critic_score": null,
       "us_rating": null,
       "plot": "A detective agency run by women helps people who accuse their partners of betrayal.",
@@ -149,30 +149,6 @@
       "backdrop_path": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
-    },
-    {
-      "id": 11094026,
-      "title": "Proxies",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Crime"
-      ],
-      "runtime_minutes": 126,
-      "user_rating": 7.7,
-      "critic_score": 75,
-      "us_rating": "R",
-      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
-      "imdb_id": "tt38973703",
-      "tmdb_id": 1623160,
-      "watchmode_url": "https://www.watchmode.com/title/11094026/",
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
       "id": 1869118,
@@ -301,7 +277,7 @@
         "Thriller"
       ],
       "runtime_minutes": 197,
-      "user_rating": 7.3,
+      "user_rating": 7.2,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
@@ -361,6 +337,30 @@
       "backdrop_path": "/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
+    },
+    {
+      "id": 11094026,
+      "title": "Proxies",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime_minutes": 126,
+      "user_rating": 7.7,
+      "critic_score": 75,
+      "us_rating": "R",
+      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "imdb_id": "tt38973703",
+      "tmdb_id": 1623160,
+      "watchmode_url": "https://www.watchmode.com/title/11094026/",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
       "id": 1611652,
@@ -484,6 +484,29 @@
   ],
   "upcoming": [
     {
+      "id": 1290989,
+      "title": "Out 1: Spectre",
+      "year": 2026,
+      "release_date": "2026-12-31",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "runtime_minutes": 253,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Out 1: Spectre begins as nothing more than scenes from Parisian life; only as time goes by do we realize that there is a plot—perhaps playful, perhaps sinister—that implicates not just the thirteen characters, but maybe everyone, everywhere. Real life may be nothing but an enormous yarn someone somewhere is spinning...",
+      "trailer": null,
+      "imdb_id": "tt0066192",
+      "tmdb_id": 156015,
+      "watchmode_url": "https://www.watchmode.com/title/1290989/",
+      "poster_path": "/6bQKGDsrVsU3pNPlM0YQpwsv8my.jpg",
+      "backdrop_path": "/kMpmbSpdphEkT5vX9lvgyq5C1UI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6bQKGDsrVsU3pNPlM0YQpwsv8my.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/kMpmbSpdphEkT5vX9lvgyq5C1UI.jpg"
+    },
+    {
       "id": 11079177,
       "title": "The 12 Dates of Christmas",
       "year": 2026,
@@ -534,7 +557,7 @@
     {
       "id": 1704104,
       "title": "Billy Knight",
-      "year": 2025,
+      "year": 2027,
       "release_date": "2027-01-08",
       "genres": [
         "Drama"
@@ -580,7 +603,7 @@
     {
       "id": 11022309,
       "title": "River",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
@@ -613,7 +636,7 @@
         "Science Fiction"
       ],
       "runtime_minutes": 97,
-      "user_rating": 6.2,
+      "user_rating": 6.1,
       "critic_score": null,
       "us_rating": null,
       "plot": "A pair of indulgent librarians venture deep into the jungle to find their demanding daughter a rare creature called a Fing. Their unusual family adventure becomes complicated when a powerful nobleman also sets his sights on the mysterious animal.",
@@ -651,13 +674,13 @@
     {
       "id": 1938122,
       "title": "5 More Minutes",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Fantasy",
         "Comedy"
       ],
-      "runtime_minutes": 92,
+      "runtime_minutes": 93,
       "user_rating": 7.5,
       "critic_score": null,
       "us_rating": null,
@@ -683,7 +706,7 @@
         "Thriller"
       ],
       "runtime_minutes": 102,
-      "user_rating": 6.7,
+      "user_rating": 6.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "After a couple’s baby is taken, a desperate mother discovers a mysterious way to bring him back. As her husband begins questioning what has returned, their fragile relationship is tested by an unsettling situation that blurs the line between the familiar and the strange.",
@@ -745,7 +768,7 @@
     {
       "id": 11133320,
       "title": "Half",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-28",
       "genres": [
         "Horror",
@@ -841,7 +864,7 @@
     {
       "id": 1909845,
       "title": "The Tiger",
-      "year": 2025,
+      "year": 2027,
       "release_date": "2027-02-04",
       "genres": [
         "Action",
@@ -930,30 +953,6 @@
       "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
-    },
-    {
-      "id": 1937795,
-      "title": "Fucktoys",
-      "year": 2025,
-      "release_date": "2027-02-12",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "runtime_minutes": 106,
-      "user_rating": 6.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A young woman believes she’s under a curse and is told by multiple psychics that she can lift it by paying them $1,000. She dives into a chaotic, anything-goes fundraising trek through Trashtown, USA, facing unpredictable encounters that test her resolve and sense of reality.",
-      "trailer": "https://www.youtube.com/watch?v=7GSTsiEyDN4",
-      "imdb_id": "tt35515220",
-      "tmdb_id": 1422008,
-      "watchmode_url": "https://www.watchmode.com/title/1937795/",
-      "poster_path": "/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
-      "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
     }
   ],
   "kids": [
@@ -1028,6 +1027,31 @@
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
+    },
+    {
+      "id": 1141228,
+      "title": "Frozen",
+      "year": 2013,
+      "release_date": "2013-11-20",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.6,
+      "critic_score": 82,
+      "us_rating": "PG",
+      "plot": "A young princess sets out on a dangerous journey to end an endless winter that has fallen over her kingdom. With an ice delivery man, his reindeer, and a snowman beside her, she discovers the meaning of friendship, courage, family, and true love.",
+      "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
+      "imdb_id": "tt2294629",
+      "tmdb_id": 109445,
+      "watchmode_url": "https://www.watchmode.com/title/1141228/",
+      "poster_path": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg"
     },
     {
       "id": 1823785,
@@ -1152,31 +1176,6 @@
       "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-    },
-    {
-      "id": 1412868,
-      "title": "The Polar Express",
-      "year": 2004,
-      "release_date": "2004-11-10",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Family",
-        "Fantasy"
-      ],
-      "runtime_minutes": 100,
-      "user_rating": 6.7,
-      "critic_score": 58,
-      "us_rating": "G",
-      "plot": "A doubting young boy boards an extraordinary train bound for the North Pole. Along the way, the journey becomes a discovery of wonder and belief.",
-      "trailer": "https://www.youtube.com/watch?v=f0oyHtZiJJs",
-      "imdb_id": "tt0338348",
-      "tmdb_id": 5255,
-      "watchmode_url": "https://www.watchmode.com/title/1412868/",
-      "poster_path": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "backdrop_path": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg"
     },
     {
       "id": 1171157,
