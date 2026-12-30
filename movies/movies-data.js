@@ -1,34 +1,11 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-29T18:17:25.210Z",
+  "generated_at": "2026-12-30T18:01:48.662Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
   "popular": [
-    {
-      "id": 1977439,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "year": 2026,
-      "release_date": "2026-11-24",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime_minutes": 143,
-      "user_rating": 7.5,
-      "critic_score": 73,
-      "us_rating": "R",
-      "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
-      "trailer": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
-      "imdb_id": "tt36408401",
-      "tmdb_id": 1457866,
-      "watchmode_url": "https://www.watchmode.com/title/1977439/",
-      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
-    },
     {
       "id": 1688837,
       "title": "Avengers: Doomsday",
@@ -48,9 +25,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster_path": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "backdrop_path": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
     },
     {
@@ -97,9 +74,33 @@ window.HYPE_MOVIES={
       "tmdb_id": 969681,
       "watchmode_url": "https://www.watchmode.com/title/1773876/",
       "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+    },
+    {
+      "id": 1830085,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "release_date": "2026-11-18",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "runtime_minutes": 159,
+      "user_rating": 7.5,
+      "critic_score": 61,
+      "us_rating": "PG-13",
+      "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
+      "trailer": "https://www.youtube.com/watch?v=lYXtL5TreOE",
+      "imdb_id": "tt32558705",
+      "tmdb_id": 1300968,
+      "watchmode_url": "https://www.watchmode.com/title/1830085/",
+      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
     },
     {
       "id": 11091998,
@@ -112,7 +113,7 @@ window.HYPE_MOVIES={
         "Crime"
       ],
       "runtime_minutes": 96,
-      "user_rating": 4.4,
+      "user_rating": 4.5,
       "critic_score": null,
       "us_rating": null,
       "plot": "A detective agency run by women helps people who accuse their partners of betrayal.",
@@ -121,34 +122,79 @@ window.HYPE_MOVIES={
       "tmdb_id": 1620334,
       "watchmode_url": "https://www.watchmode.com/title/11091998/",
       "poster_path": "/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-      "backdrop_path": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "backdrop_path": "/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg"
     },
     {
-      "id": 1901213,
-      "title": "Ray Gunn",
+      "id": 1977439,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "year": 2026,
-      "release_date": "2026-12-02",
+      "release_date": "2026-11-24",
       "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
+        "Comedy",
+        "Crime"
       ],
-      "runtime_minutes": 120,
-      "user_rating": 7.6,
-      "critic_score": 82,
-      "us_rating": "PG",
-      "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
-      "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
-      "imdb_id": "tt18270542",
-      "tmdb_id": 940009,
-      "watchmode_url": "https://www.watchmode.com/title/1901213/",
-      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_path": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
+      "runtime_minutes": 143,
+      "user_rating": 7.5,
+      "critic_score": 73,
+      "us_rating": "R",
+      "plot": "Eight years after earlier events, a fixer returns to a changing Los Angeles and becomes entangled in the Hollywood studio system’s dangerous web of secrets, crimes, and betrayals. His loyalty and survival are put to the test.",
+      "trailer": "https://www.youtube.com/watch?v=RjEZaUBbUvU",
+      "imdb_id": "tt36408401",
+      "tmdb_id": 1457866,
+      "watchmode_url": "https://www.watchmode.com/title/1977439/",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg"
+    },
+    {
+      "id": 11094026,
+      "title": "Proxies",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "runtime_minutes": 126,
+      "user_rating": 7.7,
+      "critic_score": 75,
+      "us_rating": "R",
+      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
+      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
+      "imdb_id": "tt38973703",
+      "tmdb_id": 1623160,
+      "watchmode_url": "https://www.watchmode.com/title/11094026/",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
+    },
+    {
+      "id": 1793884,
+      "title": "Digger",
+      "year": 2026,
+      "release_date": "2026-09-28",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime_minutes": 129,
+      "user_rating": 7.5,
+      "critic_score": 49,
+      "us_rating": "R",
+      "plot": "The world’s most powerful man launches a frantic effort to prove he can save humanity, even as a disaster caused by his actions threatens to destroy everything.",
+      "trailer": "https://www.youtube.com/watch?v=qORTe1wW3Wg",
+      "imdb_id": "tt31450459",
+      "tmdb_id": 1248832,
+      "watchmode_url": "https://www.watchmode.com/title/1793884/",
+      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "backdrop_path": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg"
     },
     {
       "id": 1869118,
@@ -183,7 +229,7 @@ window.HYPE_MOVIES={
         "Fantasy",
         "Comedy"
       ],
-      "runtime_minutes": 115,
+      "runtime_minutes": 116,
       "user_rating": 7.3,
       "critic_score": 51,
       "us_rating": "PG-13",
@@ -196,30 +242,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-    },
-    {
-      "id": 1830085,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "release_date": "2026-11-18",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "runtime_minutes": 159,
-      "user_rating": 7.6,
-      "critic_score": 61,
-      "us_rating": "PG-13",
-      "plot": "Set in Panem 24 years before the events of The Hunger Games, the story begins on the morning of the reaping for the 50th Hunger Games, known as the Second Quarter Quell. It returns to the world of the series at the start of this event.",
-      "trailer": "https://www.youtube.com/watch?v=lYXtL5TreOE",
-      "imdb_id": "tt32558705",
-      "tmdb_id": 1300968,
-      "watchmode_url": "https://www.watchmode.com/title/1830085/",
-      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
     },
     {
       "id": 1644435,
@@ -245,6 +267,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
     },
     {
+      "id": 1159480,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "year": 2001,
+      "release_date": "2001-11-16",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime_minutes": 152,
+      "user_rating": 7.9,
+      "critic_score": 73,
+      "us_rating": "PG",
+      "plot": "An orphaned boy learns on his eleventh birthday that he is a wizard and has a place at a school of magic. As he discovers this new world and begins learning to use his powers, he and his friends encounter a mystery connected to his family’s past.",
+      "trailer": "https://www.youtube.com/watch?v=l91Km49W9qI",
+      "imdb_id": "tt0241527",
+      "tmdb_id": 671,
+      "watchmode_url": "https://www.watchmode.com/title/1159480/",
+      "poster_path": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "backdrop_path": "/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hziiv14OpD73u9gAak4XDDfBKa2.jpg"
+    },
+    {
       "id": 1168153,
       "title": "Home Alone",
       "year": 1990,
@@ -266,29 +311,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
-    },
-    {
-      "id": 1723281,
-      "title": "King",
-      "year": 2026,
-      "release_date": "2026-12-23",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "runtime_minutes": 197,
-      "user_rating": 7.2,
-      "critic_score": null,
-      "us_rating": "NR",
-      "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-      "imdb_id": "tt28228084",
-      "tmdb_id": 1145110,
-      "watchmode_url": "https://www.watchmode.com/title/1723281/",
-      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg"
     },
     {
       "id": 1802236,
@@ -316,6 +338,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg"
     },
     {
+      "id": 1723281,
+      "title": "King",
+      "year": 2026,
+      "release_date": "2026-12-23",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime_minutes": 197,
+      "user_rating": 6,
+      "critic_score": null,
+      "us_rating": "NR",
+      "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
+      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+      "imdb_id": "tt28228084",
+      "tmdb_id": 1145110,
+      "watchmode_url": "https://www.watchmode.com/title/1723281/",
+      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg"
+    },
+    {
       "id": 11050656,
       "title": "Ghost Soldier",
       "year": 2026,
@@ -325,7 +370,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 90,
-      "user_rating": 6.3,
+      "user_rating": 6.2,
       "critic_score": null,
       "us_rating": "PG-13",
       "plot": "A former special forces soldier living off the grid is drawn into a fight when a powerful foreign corporation threatens his hometown neighbors’ land. He uses advanced weapons and combat skills to defend them.",
@@ -339,28 +384,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg"
     },
     {
-      "id": 11094026,
-      "title": "Proxies",
+      "id": 1901213,
+      "title": "Ray Gunn",
       "year": 2026,
-      "release_date": "2026-12-11",
+      "release_date": "2026-12-02",
       "genres": [
-        "Mystery",
-        "Thriller",
-        "Crime"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
-      "runtime_minutes": 126,
-      "user_rating": 7.7,
-      "critic_score": 75,
-      "us_rating": "R",
-      "plot": "A man arrives at a police station to confess, then reveals a larger scheme that sparks a twisted game tied to an impossible murder.",
-      "trailer": "https://www.youtube.com/watch?v=drVqSxPSa6w",
-      "imdb_id": "tt38973703",
-      "tmdb_id": 1623160,
-      "watchmode_url": "https://www.watchmode.com/title/11094026/",
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
+      "runtime_minutes": 120,
+      "user_rating": 7.6,
+      "critic_score": 82,
+      "us_rating": "PG",
+      "plot": "In a gigantic city in an alternate future imagined from 1939, a private investigator is drawn into a case involving aliens, murder, and a multimedia star.",
+      "trailer": "https://www.youtube.com/watch?v=VL-xjzQFWsY",
+      "imdb_id": "tt18270542",
+      "tmdb_id": 940009,
+      "watchmode_url": "https://www.watchmode.com/title/1901213/",
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop_path": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
     },
     {
       "id": 1611652,
@@ -382,9 +428,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 687163,
       "watchmode_url": "https://www.watchmode.com/title/1611652/",
       "poster_path": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdrop_path": "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+      "backdrop_path": "/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg"
     },
     {
       "id": 1496273,
@@ -432,54 +478,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
-    },
-    {
-      "id": 138100,
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "release_date": "2018-04-25",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 149,
-      "user_rating": 8.5,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
-      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
-      "imdb_id": "tt4154756",
-      "tmdb_id": 299536,
-      "watchmode_url": "https://www.watchmode.com/title/138100/",
-      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
-    },
-    {
-      "id": 1182444,
-      "title": "Inception",
-      "year": 2010,
-      "release_date": "2010-07-15",
-      "genres": [
-        "Action",
-        "Science Fiction",
-        "Crime"
-      ],
-      "runtime_minutes": 148,
-      "user_rating": 9,
-      "critic_score": 80,
-      "us_rating": "PG-13",
-      "plot": "A skilled thief who infiltrates people’s subconscious to steal secrets is offered a chance to regain his old life in exchange for an exceptionally difficult task: planting an idea in someone’s mind.",
-      "trailer": "https://www.youtube.com/watch?v=Jvurpf91omw",
-      "imdb_id": "tt1375666",
-      "tmdb_id": 27205,
-      "watchmode_url": "https://www.watchmode.com/title/1182444/",
-      "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
-      "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg"
     }
   ],
   "upcoming": [
@@ -507,6 +505,29 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/kMpmbSpdphEkT5vX9lvgyq5C1UI.jpg"
     },
     {
+      "id": 1994207,
+      "title": "Frostbite",
+      "year": 2026,
+      "release_date": "2026-12-31",
+      "genres": [
+        "Thriller",
+        "Adventure"
+      ],
+      "runtime_minutes": 82,
+      "user_rating": 3.8,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "After a controlled avalanche goes wrong, an environmental officer and her family are trapped beneath the ice in a crashed cable car. As they contend with injuries and the cold, they discover something outside may be trying to get in.",
+      "trailer": "https://www.youtube.com/watch?v=3w-i1BYwjlg",
+      "imdb_id": "tt37957361",
+      "tmdb_id": 1481529,
+      "watchmode_url": "https://www.watchmode.com/title/1994207/",
+      "poster_path": "/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
+      "backdrop_path": "/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
+    },
+    {
       "id": 11079177,
       "title": "The 12 Dates of Christmas",
       "year": 2026,
@@ -516,7 +537,7 @@ window.HYPE_MOVIES={
         "Romance"
       ],
       "runtime_minutes": 96,
-      "user_rating": 4.8,
+      "user_rating": 4.9,
       "critic_score": null,
       "us_rating": null,
       "plot": "A successful shop owner who has focused on her career at the expense of dating sets out on 12 dates over the 12 weeks before Christmas, hoping to find the right partner.",
@@ -571,9 +592,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt22379462",
       "tmdb_id": 1029639,
       "watchmode_url": "https://www.watchmode.com/title/1704104/",
-      "poster_path": "/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
+      "poster_path": "/aiva43A64GM59u2rUYc9HK02NP7.jpg",
       "backdrop_path": "/94w7oop5Dp6Q1NSqRad7lS1O283.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5EeJHzHLFbj7YwWpF48IrwLyzFK.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/aiva43A64GM59u2rUYc9HK02NP7.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/94w7oop5Dp6Q1NSqRad7lS1O283.jpg"
     },
     {
@@ -658,7 +679,7 @@ window.HYPE_MOVIES={
         "Horror"
       ],
       "runtime_minutes": null,
-      "user_rating": 3.3,
+      "user_rating": 3.4,
       "critic_score": null,
       "us_rating": null,
       "plot": "Father Isaac Wales, a seasoned exorcist, battles an ancient demon possessing Father Michael while investigating ritualistic murders. With a skeptical detective, he races to stop evil before it unleashes unstoppable terror.",
@@ -730,7 +751,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 107,
-      "user_rating": 1.6,
+      "user_rating": 1.5,
       "critic_score": null,
       "us_rating": "R",
       "plot": "A film exploring the fallout of humanity using technology to overcome limits such as death and memory, and how those changes affect what it means to be human.",
@@ -742,6 +763,28 @@ window.HYPE_MOVIES={
       "backdrop_path": "/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/okncenYPZPIYjXEuuC4FSMtgR0o.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg"
+    },
+    {
+      "id": 11111275,
+      "title": "70 Up",
+      "year": 2027,
+      "release_date": "2027-01-24",
+      "genres": [
+        "Documentary"
+      ],
+      "runtime_minutes": 148,
+      "user_rating": 8.6,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "The final installment revisits 14 people first filmed as children, now in their seventies, after decades of returning to the camera every seven years. Their lives offer a perspective on how Britain and expectations have changed over time.",
+      "trailer": "https://www.youtube.com/watch?v=_CX2NfMsbYs",
+      "imdb_id": "tt41858262",
+      "tmdb_id": 1649424,
+      "watchmode_url": "https://www.watchmode.com/title/11111275/",
+      "poster_path": "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "backdrop_path": "/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg"
     },
     {
       "id": 1866679,
@@ -907,52 +950,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
-    },
-    {
-      "id": 1987820,
-      "title": "Dua",
-      "year": 2026,
-      "release_date": "2027-02-10",
-      "genres": [
-        "Drama"
-      ],
-      "runtime_minutes": 101,
-      "user_rating": 7.1,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "In late-1990s Prishtina, a 13-year-old girl struggles to fit in as war looms and tensions rise around her. After an incident shakes her community, she becomes a target and forms a bond with a fearless girl, whose influence draws her toward resistance amid daily violence and the threat of exile.",
-      "trailer": "https://www.youtube.com/watch?v=g9blNQZLPE8",
-      "imdb_id": "tt38765198",
-      "tmdb_id": 1472825,
-      "watchmode_url": "https://www.watchmode.com/title/1987820/",
-      "poster_path": "/kt5kyQVL8zWXQH3mAlW4gyFG3KP.jpg",
-      "backdrop_path": "/mf6bttTibBGvqdlqjXgU7SaknTr.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kt5kyQVL8zWXQH3mAlW4gyFG3KP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mf6bttTibBGvqdlqjXgU7SaknTr.jpg"
-    },
-    {
-      "id": 11035769,
-      "title": "Wishful Thinking",
-      "year": 2026,
-      "release_date": "2027-02-10",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 105,
-      "user_rating": 6.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A volatile couple learns that their shifting emotions can trigger supernatural effects in the world around them. As their relationship grows more unstable, personal conflict starts spilling outward in strange and dangerous ways.",
-      "trailer": "https://www.youtube.com/watch?v=Mkpes656-Hs",
-      "imdb_id": "tt37599264",
-      "tmdb_id": 1514328,
-      "watchmode_url": "https://www.watchmode.com/title/11035769/",
-      "poster_path": "/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
-      "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
     }
   ],
   "kids": [
@@ -1004,6 +1001,31 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg"
+    },
+    {
+      "id": 1481113,
+      "title": "Zootopia",
+      "year": 2016,
+      "release_date": "2016-02-11",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "runtime_minutes": 109,
+      "user_rating": 8.2,
+      "critic_score": 88,
+      "us_rating": "PG",
+      "plot": "A determined new police officer takes on her first case in a bustling animal city, teaming up with a streetwise fox to investigate a mystery.",
+      "trailer": "https://www.youtube.com/watch?v=jWM0ct-OLsM",
+      "imdb_id": "tt2948356",
+      "tmdb_id": 269149,
+      "watchmode_url": "https://www.watchmode.com/title/1481113/",
+      "poster_path": "/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "backdrop_path": "/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/9tOkjBEiiGcaClgJFtwocStZvIT.jpg"
     },
     {
       "id": 1168153,
@@ -1102,30 +1124,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
-    },
-    {
-      "id": 1120728,
-      "title": "Elf",
-      "year": 2003,
-      "release_date": "2003-11-07",
-      "genres": [
-        "Comedy",
-        "Family",
-        "Fantasy"
-      ],
-      "runtime_minutes": 97,
-      "user_rating": 7.3,
-      "critic_score": 76,
-      "us_rating": "PG",
-      "plot": "After accidentally ending up at the North Pole as a baby, a young man is raised among Santa’s helpers. As an adult, he feels out of place and travels to Manhattan to find his biological father, a work-focused businessman, bringing his cheerful elf upbringing into an unfamiliar world.",
-      "trailer": "https://www.youtube.com/watch?v=14o38xfHlXc",
-      "imdb_id": "tt0319343",
-      "tmdb_id": 10719,
-      "watchmode_url": "https://www.watchmode.com/title/1120728/",
-      "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5nhp41gx49vXjwXuDXJwQrRFsng.jpg"
     },
     {
       "id": 1168155,
