@@ -1,7 +1,7 @@
 {
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-30T18:01:48.662Z",
+  "generated_at": "2026-12-31T18:11:56.108Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 57,
   "tmdb_requests_this_refresh": 49,
@@ -174,29 +174,6 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg"
     },
     {
-      "id": 1793884,
-      "title": "Digger",
-      "year": 2026,
-      "release_date": "2026-09-28",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime_minutes": 129,
-      "user_rating": 7.5,
-      "critic_score": 49,
-      "us_rating": "R",
-      "plot": "The world’s most powerful man launches a frantic effort to prove he can save humanity, even as a disaster caused by his actions threatens to destroy everything.",
-      "trailer": "https://www.youtube.com/watch?v=qORTe1wW3Wg",
-      "imdb_id": "tt31450459",
-      "tmdb_id": 1248832,
-      "watchmode_url": "https://www.watchmode.com/title/1793884/",
-      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "backdrop_path": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg"
-    },
-    {
       "id": 1869118,
       "title": "The Odyssey",
       "year": 2026,
@@ -229,7 +206,7 @@
         "Fantasy",
         "Comedy"
       ],
-      "runtime_minutes": 116,
+      "runtime_minutes": 120,
       "user_rating": 7.3,
       "critic_score": 51,
       "us_rating": "PG-13",
@@ -244,27 +221,27 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
     },
     {
-      "id": 1644435,
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "release_date": "2024-02-27",
+      "id": 1793884,
+      "title": "Digger",
+      "year": 2026,
+      "release_date": "2026-09-28",
       "genres": [
-        "Science Fiction",
-        "Adventure"
+        "Comedy",
+        "Drama"
       ],
-      "runtime_minutes": 167,
-      "user_rating": 8.5,
-      "critic_score": 86,
-      "us_rating": "PG-13",
-      "plot": "On a desert planet, a young heir joins its native people and sets out on a path of revenge against those who destroyed his family. As he faces a choice between love and the fate of the known universe, he tries to avert a terrible future he alone can foresee.",
-      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
-      "imdb_id": "tt15239678",
-      "tmdb_id": 693134,
-      "watchmode_url": "https://www.watchmode.com/title/1644435/",
-      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+      "runtime_minutes": 129,
+      "user_rating": 7.5,
+      "critic_score": 49,
+      "us_rating": "R",
+      "plot": "The world’s most powerful man launches a frantic effort to prove he can save humanity, even as a disaster caused by his actions threatens to destroy everything.",
+      "trailer": "https://www.youtube.com/watch?v=qORTe1wW3Wg",
+      "imdb_id": "tt31450459",
+      "tmdb_id": 1248832,
+      "watchmode_url": "https://www.watchmode.com/title/1793884/",
+      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "backdrop_path": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg"
     },
     {
       "id": 1159480,
@@ -347,7 +324,7 @@
         "Thriller"
       ],
       "runtime_minutes": 197,
-      "user_rating": 6,
+      "user_rating": 5.9,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
@@ -367,7 +344,8 @@
       "release_date": "2026-11-04",
       "genres": [
         "Action",
-        "Thriller"
+        "Thriller",
+        "War"
       ],
       "runtime_minutes": 90,
       "user_rating": 6.2,
@@ -433,6 +411,29 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg"
     },
     {
+      "id": 1644435,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "release_date": "2024-02-27",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 167,
+      "user_rating": 8.5,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "On a desert planet, a young heir joins its native people and sets out on a path of revenge against those who destroyed his family. As he faces a choice between love and the fate of the known universe, he tries to avert a terrible future he alone can foresee.",
+      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
+      "imdb_id": "tt15239678",
+      "tmdb_id": 693134,
+      "watchmode_url": "https://www.watchmode.com/title/1644435/",
+      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+    },
+    {
       "id": 1496273,
       "title": "Dune",
       "year": 2021,
@@ -494,7 +495,7 @@
       "user_rating": 6.9,
       "critic_score": null,
       "us_rating": null,
-      "plot": "Out 1: Spectre begins as nothing more than scenes from Parisian life; only as time goes by do we realize that there is a plot—perhaps playful, perhaps sinister—that implicates not just the thirteen characters, but maybe everyone, everywhere. Real life may be nothing but an enormous yarn someone somewhere is spinning...",
+      "plot": "Scenes of Parisian life gradually take on the shape of a possibly playful or sinister plot, involving a group of people and raising the possibility that events are connected far beyond them.",
       "trailer": null,
       "imdb_id": "tt0066192",
       "tmdb_id": 156015,
@@ -546,9 +547,9 @@
       "tmdb_id": 1600653,
       "watchmode_url": "https://www.watchmode.com/title/11079177/",
       "poster_path": "/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "backdrop_path": "/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "backdrop_path": "/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg"
     },
     {
       "id": 1829488,
@@ -578,7 +579,7 @@
     {
       "id": 1704104,
       "title": "Billy Knight",
-      "year": 2027,
+      "year": 2025,
       "release_date": "2027-01-08",
       "genres": [
         "Drama"
@@ -640,9 +641,9 @@
       "tmdb_id": 1520592,
       "watchmode_url": "https://www.watchmode.com/title/11022309/",
       "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop_path": "/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
+      "backdrop_path": "/jc99hPAJ5hykOwMwg9J5yDbFHxN.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/jc99hPAJ5hykOwMwg9J5yDbFHxN.jpg"
     },
     {
       "id": 1972494,
@@ -673,7 +674,7 @@
     {
       "id": 11038328,
       "title": "Holy Father",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-16",
       "genres": [
         "Horror"
@@ -695,7 +696,7 @@
     {
       "id": 1938122,
       "title": "5 More Minutes",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-22",
       "genres": [
         "Fantasy",
@@ -811,7 +812,7 @@
     {
       "id": 11133320,
       "title": "Half",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-28",
       "genres": [
         "Horror",
@@ -907,7 +908,7 @@
     {
       "id": 1909845,
       "title": "The Tiger",
-      "year": 2027,
+      "year": 2025,
       "release_date": "2027-02-04",
       "genres": [
         "Action",
@@ -979,28 +980,29 @@
       "backdrop_url": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg"
     },
     {
-      "id": 1187728,
-      "title": "It's a Wonderful Life",
-      "year": 1946,
-      "release_date": "1946-12-20",
+      "id": 178503,
+      "title": "Coco",
+      "year": 2017,
+      "release_date": "2017-10-27",
       "genres": [
-        "Drama",
         "Family",
-        "Fantasy"
+        "Animation",
+        "Music",
+        "Adventure"
       ],
-      "runtime_minutes": 131,
+      "runtime_minutes": 105,
       "user_rating": 8.5,
-      "critic_score": 92,
+      "critic_score": 89,
       "us_rating": "PG",
-      "plot": "A lifelong giver in Bedford Falls faces a crisis when money disappears from the modest building and loan company that stands between the town and a wealthy rival’s takeover. On Christmas Eve, his troubles begin to mount.",
-      "trailer": "https://www.youtube.com/watch?v=iLR3gZrU2Xo",
-      "imdb_id": "tt0038650",
-      "tmdb_id": 1585,
-      "watchmode_url": "https://www.watchmode.com/title/1187728/",
-      "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "backdrop_path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg"
+      "plot": "Despite a generations-old family ban on music, a young aspiring musician dreams of following in his idol’s footsteps. A mysterious chain of events takes him to the colorful Land of the Dead, where he teams up with a charming trickster on a journey to uncover the truth behind his family history.",
+      "trailer": "https://www.youtube.com/watch?v=Rvr68u6k5sI",
+      "imdb_id": "tt2380307",
+      "tmdb_id": 354912,
+      "watchmode_url": "https://www.watchmode.com/title/178503/",
+      "poster_path": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+      "backdrop_path": "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg"
     },
     {
       "id": 1481113,
@@ -1165,7 +1167,7 @@
       "user_rating": 6.8,
       "critic_score": 63,
       "us_rating": "PG",
-      "plot": "An impulsive teenage girl discovers magical abilities that take her from suburbia into a vast witch realm. There, she must work with her cautious mother as they explore family mysteries with far-reaching consequences for witches.",
+      "plot": "An unconventional teenage girl discovers magical abilities that draw her from suburbia into a vast realm of witches. She must team up with her cautious mother as they face family mysteries with far-reaching consequences.",
       "trailer": "https://www.youtube.com/watch?v=mtC4sjABZNw",
       "imdb_id": "tt38077943",
       "tmdb_id": 1538497,
