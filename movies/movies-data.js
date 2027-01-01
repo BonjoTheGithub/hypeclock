@@ -1,10 +1,10 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2026-12-31T18:11:56.108Z",
+  "generated_at": "2027-01-01T18:31:23.294Z",
   "refresh_hours": 24,
-  "estimated_credits_this_refresh": 57,
-  "tmdb_requests_this_refresh": 49,
+  "estimated_credits_this_refresh": 58,
+  "tmdb_requests_this_refresh": 50,
   "popular": [
     {
       "id": 1688837,
@@ -17,7 +17,7 @@ window.HYPE_MOVIES={
         "Adventure"
       ],
       "runtime_minutes": 152,
-      "user_rating": 6.8,
+      "user_rating": 6.7,
       "critic_score": 39,
       "us_rating": "PG-13",
       "plot": "Beloved heroes from three distinct universes are set on a deadly collision course as they face an existential threat unlike anything they have encountered.",
@@ -25,9 +25,9 @@ window.HYPE_MOVIES={
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop_path": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
     },
     {
@@ -50,9 +50,9 @@ window.HYPE_MOVIES={
       "tmdb_id": 1170608,
       "watchmode_url": "https://www.watchmode.com/title/1740590/",
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
     },
     {
       "id": 1773876,
@@ -198,29 +198,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg"
     },
     {
-      "id": 11054185,
-      "title": "Ebenezer",
-      "year": 2026,
-      "release_date": "2026-11-11",
-      "genres": [
-        "Fantasy",
-        "Comedy"
-      ],
-      "runtime_minutes": 120,
-      "user_rating": 7.3,
-      "critic_score": 51,
-      "us_rating": "PG-13",
-      "plot": "An elderly miser is swept into a supernatural journey after his former business partner’s ghost and the Spirits of Christmas Past, Present, and Yet to Come confront him. As he faces his history and the choices before him, he must fight for a second chance at happiness.",
-      "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
-      "imdb_id": "tt38773219",
-      "tmdb_id": 1567605,
-      "watchmode_url": "https://www.watchmode.com/title/11054185/",
-      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-    },
-    {
       "id": 1793884,
       "title": "Digger",
       "year": 2026,
@@ -244,6 +221,52 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg"
     },
     {
+      "id": 11054185,
+      "title": "Ebenezer",
+      "year": 2026,
+      "release_date": "2026-11-11",
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "runtime_minutes": 120,
+      "user_rating": 7.3,
+      "critic_score": 51,
+      "us_rating": "PG-13",
+      "plot": "An elderly miser is swept into a supernatural journey after his former business partner’s ghost and the Spirits of Christmas Past, Present, and Yet to Come confront him. As he faces his history and the choices before him, he must fight for a second chance at happiness.",
+      "trailer": "https://www.youtube.com/watch?v=A7lyvgnDuDE",
+      "imdb_id": "tt38773219",
+      "tmdb_id": 1567605,
+      "watchmode_url": "https://www.watchmode.com/title/11054185/",
+      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
+    },
+    {
+      "id": 1644435,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "release_date": "2024-02-27",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 167,
+      "user_rating": 8.5,
+      "critic_score": 86,
+      "us_rating": "PG-13",
+      "plot": "On a desert planet, a young heir joins its native people and sets out on a path of revenge against those who destroyed his family. As he faces a choice between love and the fate of the known universe, he tries to avert a terrible future he alone can foresee.",
+      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
+      "imdb_id": "tt15239678",
+      "tmdb_id": 693134,
+      "watchmode_url": "https://www.watchmode.com/title/1644435/",
+      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+    },
+    {
       "id": 1159480,
       "title": "Harry Potter and the Philosopher's Stone",
       "year": 2001,
@@ -265,29 +288,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/hziiv14OpD73u9gAak4XDDfBKa2.jpg"
-    },
-    {
-      "id": 1168153,
-      "title": "Home Alone",
-      "year": 1990,
-      "release_date": "1990-11-16",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "runtime_minutes": 103,
-      "user_rating": 7.9,
-      "critic_score": 65,
-      "us_rating": "PG",
-      "plot": "An eight-year-old boy is accidentally left home alone when his family leaves for a Christmas vacation. When burglars target the house, he uses his ingenuity to defend it.",
-      "trailer": "https://www.youtube.com/watch?v=dzdpqRGA1qc",
-      "imdb_id": "tt0099785",
-      "tmdb_id": 771,
-      "watchmode_url": "https://www.watchmode.com/title/1168153/",
-      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
     },
     {
       "id": 1802236,
@@ -324,7 +324,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 197,
-      "user_rating": 5.9,
+      "user_rating": 5.4,
       "critic_score": null,
       "us_rating": "NR",
       "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
@@ -411,27 +411,27 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg"
     },
     {
-      "id": 1644435,
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "release_date": "2024-02-27",
+      "id": 1855581,
+      "title": "Obsession",
+      "year": 2025,
+      "release_date": "2026-05-13",
       "genres": [
-        "Science Fiction",
-        "Adventure"
+        "Horror",
+        "Thriller"
       ],
-      "runtime_minutes": 167,
-      "user_rating": 8.5,
-      "critic_score": 86,
-      "us_rating": "PG-13",
-      "plot": "On a desert planet, a young heir joins its native people and sets out on a path of revenge against those who destroyed his family. As he faces a choice between love and the fate of the known universe, he tries to avert a terrible future he alone can foresee.",
-      "trailer": "https://www.youtube.com/watch?v=Way9Dexny3w",
-      "imdb_id": "tt15239678",
-      "tmdb_id": 693134,
-      "watchmode_url": "https://www.watchmode.com/title/1644435/",
-      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
+      "runtime_minutes": 109,
+      "user_rating": 8,
+      "critic_score": 85,
+      "us_rating": null,
+      "plot": "After breaking a mysterious wish-granting willow to win his crush’s heart, a hopeless romantic gets what he asked for. But the wish brings a dark, unsettling price.",
+      "trailer": "https://www.youtube.com/watch?v=gMC8kkwbIQQ",
+      "imdb_id": "tt37287335",
+      "tmdb_id": 1339713,
+      "watchmode_url": "https://www.watchmode.com/title/1855581/",
+      "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
     },
     {
       "id": 1496273,
@@ -457,104 +457,35 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
     },
     {
-      "id": 1184713,
-      "title": "Interstellar",
-      "year": 2014,
-      "release_date": "2014-11-04",
+      "id": 138100,
+      "title": "Avengers: Infinity War",
+      "year": 2018,
+      "release_date": "2018-04-25",
       "genres": [
         "Adventure",
-        "Drama",
+        "Action",
         "Science Fiction"
       ],
-      "runtime_minutes": 169,
-      "user_rating": 8.6,
-      "critic_score": 74,
+      "runtime_minutes": 149,
+      "user_rating": 8.5,
+      "critic_score": 77,
       "us_rating": "PG-13",
-      "plot": "A group of explorers travel through a newly discovered wormhole in an effort to overcome the limits of human spaceflight and cover the vast distances of an interstellar journey.",
-      "trailer": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
-      "imdb_id": "tt0816692",
-      "tmdb_id": 157336,
-      "watchmode_url": "https://www.watchmode.com/title/1184713/",
-      "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-      "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8sNiAPPYU14PUepFNeSNGUTiHW.jpg"
+      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
+      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+      "imdb_id": "tt4154756",
+      "tmdb_id": 299536,
+      "watchmode_url": "https://www.watchmode.com/title/138100/",
+      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
     }
   ],
   "upcoming": [
     {
-      "id": 1290989,
-      "title": "Out 1: Spectre",
-      "year": 2026,
-      "release_date": "2026-12-31",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "runtime_minutes": 253,
-      "user_rating": 6.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Scenes of Parisian life gradually take on the shape of a possibly playful or sinister plot, involving a group of people and raising the possibility that events are connected far beyond them.",
-      "trailer": null,
-      "imdb_id": "tt0066192",
-      "tmdb_id": 156015,
-      "watchmode_url": "https://www.watchmode.com/title/1290989/",
-      "poster_path": "/6bQKGDsrVsU3pNPlM0YQpwsv8my.jpg",
-      "backdrop_path": "/kMpmbSpdphEkT5vX9lvgyq5C1UI.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6bQKGDsrVsU3pNPlM0YQpwsv8my.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/kMpmbSpdphEkT5vX9lvgyq5C1UI.jpg"
-    },
-    {
-      "id": 1994207,
-      "title": "Frostbite",
-      "year": 2026,
-      "release_date": "2026-12-31",
-      "genres": [
-        "Thriller",
-        "Adventure"
-      ],
-      "runtime_minutes": 82,
-      "user_rating": 3.8,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "After a controlled avalanche goes wrong, an environmental officer and her family are trapped beneath the ice in a crashed cable car. As they contend with injuries and the cold, they discover something outside may be trying to get in.",
-      "trailer": "https://www.youtube.com/watch?v=3w-i1BYwjlg",
-      "imdb_id": "tt37957361",
-      "tmdb_id": 1481529,
-      "watchmode_url": "https://www.watchmode.com/title/1994207/",
-      "poster_path": "/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
-      "backdrop_path": "/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg"
-    },
-    {
-      "id": 11079177,
-      "title": "The 12 Dates of Christmas",
-      "year": 2026,
-      "release_date": "2026-12-31",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "runtime_minutes": 96,
-      "user_rating": 4.9,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "A successful shop owner who has focused on her career at the expense of dating sets out on 12 dates over the 12 weeks before Christmas, hoping to find the right partner.",
-      "trailer": "https://www.youtube.com/watch?v=AGFqDK6CT0U",
-      "imdb_id": "tt39219651",
-      "tmdb_id": 1600653,
-      "watchmode_url": "https://www.watchmode.com/title/11079177/",
-      "poster_path": "/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "backdrop_path": "/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg"
-    },
-    {
       "id": 1829488,
       "title": "Danger in the Dorm",
-      "year": 2024,
+      "year": 2027,
       "release_date": "2027-01-07",
       "genres": [
         "Drama",
@@ -563,7 +494,7 @@ window.HYPE_MOVIES={
         "TV Movie"
       ],
       "runtime_minutes": 86,
-      "user_rating": 4.9,
+      "user_rating": 5,
       "critic_score": null,
       "us_rating": null,
       "plot": "After the murder of her childhood best friend and fellow classmate, Kathleen must catch a killer who's preying on young girls around campus.",
@@ -623,16 +554,38 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5rYinUJlxGzEzrIZxxdYrY4dfeX.jpg"
     },
     {
+      "id": 11239650,
+      "title": "Gay Guy Straight Guy Situation",
+      "year": 2026,
+      "release_date": "2027-01-09",
+      "genres": [
+        "Comedy"
+      ],
+      "runtime_minutes": 125,
+      "user_rating": 7.5,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Two friends find themselves in an odd situation that ultimately deepens their connection.",
+      "trailer": null,
+      "imdb_id": "tt54058481",
+      "tmdb_id": 1890369,
+      "watchmode_url": "https://www.watchmode.com/title/11239650/",
+      "poster_path": "/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
+      "backdrop_path": "/xDExcri9kLkNTBsxbrt5S3OGs3A.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/xDExcri9kLkNTBsxbrt5S3OGs3A.jpg"
+    },
+    {
       "id": 11022309,
       "title": "River",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
         "Thriller"
       ],
       "runtime_minutes": 93,
-      "user_rating": 6.6,
+      "user_rating": 6.5,
       "critic_score": null,
       "us_rating": null,
       "plot": "After becoming stranded in a boat on a country river, three siblings are stalked by a mysterious, faceless killer. As they remain trapped on the water, they must confront the danger surrounding them while searching for a way to survive and escape.",
@@ -674,17 +627,17 @@ window.HYPE_MOVIES={
     {
       "id": 11038328,
       "title": "Holy Father",
-      "year": 2027,
+      "year": 2026,
       "release_date": "2027-01-16",
       "genres": [
         "Horror"
       ],
       "runtime_minutes": null,
-      "user_rating": 3.4,
+      "user_rating": 3.5,
       "critic_score": null,
       "us_rating": null,
       "plot": "Father Isaac Wales, a seasoned exorcist, battles an ancient demon possessing Father Michael while investigating ritualistic murders. With a skeptical detective, he races to stop evil before it unleashes unstoppable terror.",
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=Bwpd2TbQJCI",
       "imdb_id": "tt36465142",
       "tmdb_id": 1544948,
       "watchmode_url": "https://www.watchmode.com/title/11038328/",
@@ -766,28 +719,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/rzRuDPsPDJbndgYPZdoPs54zuQ9.jpg"
     },
     {
-      "id": 11111275,
-      "title": "70 Up",
-      "year": 2027,
-      "release_date": "2027-01-24",
-      "genres": [
-        "Documentary"
-      ],
-      "runtime_minutes": 148,
-      "user_rating": 8.6,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "The final installment revisits 14 people first filmed as children, now in their seventies, after decades of returning to the camera every seven years. Their lives offer a perspective on how Britain and expectations have changed over time.",
-      "trailer": "https://www.youtube.com/watch?v=_CX2NfMsbYs",
-      "imdb_id": "tt41858262",
-      "tmdb_id": 1649424,
-      "watchmode_url": "https://www.watchmode.com/title/11111275/",
-      "poster_path": "/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
-      "backdrop_path": "/mndUwa51l1Nt95D7sLqXURyyiAr.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/fssXQF0BvwvAa8VXKVqRwPTmdVw.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mndUwa51l1Nt95D7sLqXURyyiAr.jpg"
-    },
-    {
       "id": 1866679,
       "title": "A Girl Unknown",
       "year": 2025,
@@ -820,7 +751,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 96,
-      "user_rating": 6.9,
+      "user_rating": 6.8,
       "critic_score": null,
       "us_rating": null,
       "plot": "Twin half-blooded vampires wage war with desert highway hijackers.",
@@ -951,6 +882,76 @@ window.HYPE_MOVIES={
       "backdrop_path": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
+    },
+    {
+      "id": 1987820,
+      "title": "Dua",
+      "year": 2026,
+      "release_date": "2027-02-10",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 101,
+      "user_rating": 7.1,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "In late-1990s Prishtina, a 13-year-old girl struggles to fit in as war looms and tensions rise around her. After an incident shakes her community, she becomes a target and forms a bond with a fearless girl, whose influence draws her toward resistance amid daily violence and the threat of exile.",
+      "trailer": "https://www.youtube.com/watch?v=g9blNQZLPE8",
+      "imdb_id": "tt38765198",
+      "tmdb_id": 1472825,
+      "watchmode_url": "https://www.watchmode.com/title/1987820/",
+      "poster_path": "/kt5kyQVL8zWXQH3mAlW4gyFG3KP.jpg",
+      "backdrop_path": "/mf6bttTibBGvqdlqjXgU7SaknTr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kt5kyQVL8zWXQH3mAlW4gyFG3KP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mf6bttTibBGvqdlqjXgU7SaknTr.jpg"
+    },
+    {
+      "id": 11035769,
+      "title": "Wishful Thinking",
+      "year": 2026,
+      "release_date": "2027-02-10",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "runtime_minutes": 105,
+      "user_rating": 6.7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A volatile couple learns that their shifting emotions can trigger supernatural effects in the world around them. As their relationship grows more unstable, personal conflict starts spilling outward in strange and dangerous ways.",
+      "trailer": "https://www.youtube.com/watch?v=Mkpes656-Hs",
+      "imdb_id": "tt37599264",
+      "tmdb_id": 1514328,
+      "watchmode_url": "https://www.watchmode.com/title/11035769/",
+      "poster_path": "/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
+      "backdrop_path": "/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7cTeJWSY9VS1BEqEpdhWJNydNWj.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4nQzqQ9MSfP7PKOQHViMfZn6HOP.jpg"
+    },
+    {
+      "id": 1937795,
+      "title": "Fucktoys",
+      "year": 2025,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "runtime_minutes": 106,
+      "user_rating": 6.9,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A young woman believes she’s under a curse and is told by multiple psychics that she can lift it by paying them $1,000. She dives into a chaotic, anything-goes fundraising trek through Trashtown, USA, facing unpredictable encounters that test her resolve and sense of reality.",
+      "trailer": "https://www.youtube.com/watch?v=7GSTsiEyDN4",
+      "imdb_id": "tt35515220",
+      "tmdb_id": 1422008,
+      "watchmode_url": "https://www.watchmode.com/title/1937795/",
+      "poster_path": "/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
     }
   ],
   "kids": [
@@ -1005,6 +1006,31 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg"
     },
     {
+      "id": 1749638,
+      "title": "The Wild Robot",
+      "year": 2024,
+      "release_date": "2024-09-12",
+      "genres": [
+        "Family",
+        "Animation",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 8.3,
+      "critic_score": 91,
+      "us_rating": "PG",
+      "plot": "After a shipwreck leaves an intelligent robot stranded on an uninhabited island, it must adapt to the wild. As it bonds with the island’s animals, it takes on the care of an orphaned baby goose.",
+      "trailer": "https://www.youtube.com/watch?v=67vbA5ZJdKQ",
+      "imdb_id": "tt29623480",
+      "tmdb_id": 1184918,
+      "watchmode_url": "https://www.watchmode.com/title/1749638/",
+      "poster_path": "/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop_path": "/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg"
+    },
+    {
       "id": 1481113,
       "title": "Zootopia",
       "year": 2016,
@@ -1051,31 +1077,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
-    },
-    {
-      "id": 1141228,
-      "title": "Frozen",
-      "year": 2013,
-      "release_date": "2013-11-20",
-      "genres": [
-        "Animation",
-        "Family",
-        "Adventure",
-        "Fantasy"
-      ],
-      "runtime_minutes": 102,
-      "user_rating": 7.6,
-      "critic_score": 82,
-      "us_rating": "PG",
-      "plot": "A young princess sets out on a dangerous journey to end an endless winter that has fallen over her kingdom. With an ice delivery man, his reindeer, and a snowman beside her, she discovers the meaning of friendship, courage, family, and true love.",
-      "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
-      "imdb_id": "tt2294629",
-      "tmdb_id": 109445,
-      "watchmode_url": "https://www.watchmode.com/title/1141228/",
-      "poster_path": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
-      "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg"
     },
     {
       "id": 1823785,
