@@ -1,7 +1,7 @@
 window.HYPE_MOVIES={
   "provider": "Watchmode",
   "image_provider": "TMDB",
-  "generated_at": "2027-01-01T18:31:23.294Z",
+  "generated_at": "2027-01-02T17:05:43.152Z",
   "refresh_hours": 24,
   "estimated_credits_this_refresh": 58,
   "tmdb_requests_this_refresh": 50,
@@ -25,10 +25,10 @@ window.HYPE_MOVIES={
       "imdb_id": "tt21357150",
       "tmdb_id": 1003596,
       "watchmode_url": "https://www.watchmode.com/title/1688837/",
-      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_path": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
+      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg"
     },
     {
       "id": 1740590,
@@ -113,7 +113,7 @@ window.HYPE_MOVIES={
         "Crime"
       ],
       "runtime_minutes": 96,
-      "user_rating": 4.5,
+      "user_rating": 4.6,
       "critic_score": null,
       "us_rating": null,
       "plot": "A detective agency run by women helps people who accuse their partners of betrayal.",
@@ -267,6 +267,31 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg"
     },
     {
+      "id": 1802236,
+      "title": "Jumanji: Open World",
+      "year": 2026,
+      "release_date": "2026-12-23",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "runtime_minutes": 121,
+      "user_rating": 6.4,
+      "critic_score": 41,
+      "us_rating": "PG-13",
+      "plot": "After escaping Jumanji’s ever-changing jungles before, a group of heroes faces a new threat when the game breaks free of its console and brings its chaos into the real world.",
+      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+      "imdb_id": "tt26735127",
+      "tmdb_id": 1260649,
+      "watchmode_url": "https://www.watchmode.com/title/1802236/",
+      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg"
+    },
+    {
       "id": 1159480,
       "title": "Harry Potter and the Philosopher's Stone",
       "year": 2001,
@@ -290,52 +315,26 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/hziiv14OpD73u9gAak4XDDfBKa2.jpg"
     },
     {
-      "id": 1802236,
-      "title": "Jumanji: Open World",
+      "id": 1937733,
+      "title": "Werwulf",
       "year": 2026,
-      "release_date": "2026-12-23",
+      "release_date": "2026-12-24",
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Action"
+        "Horror"
       ],
       "runtime_minutes": 121,
-      "user_rating": 6.4,
-      "critic_score": null,
-      "us_rating": "PG-13",
-      "plot": "After escaping Jumanji’s ever-changing jungles before, a group of heroes faces a new threat when the game breaks free of its console and brings its chaos into the real world.",
-      "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
-      "imdb_id": "tt26735127",
-      "tmdb_id": 1260649,
-      "watchmode_url": "https://www.watchmode.com/title/1802236/",
-      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg"
-    },
-    {
-      "id": 1723281,
-      "title": "King",
-      "year": 2026,
-      "release_date": "2026-12-23",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "runtime_minutes": 197,
-      "user_rating": 5.4,
-      "critic_score": null,
-      "us_rating": "NR",
-      "plot": "A mentor and disciple embark on a perilous journey, testing their survival skills against overwhelming odds and unforgiving environments.",
-      "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-      "imdb_id": "tt28228084",
-      "tmdb_id": 1145110,
-      "watchmode_url": "https://www.watchmode.com/title/1723281/",
-      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg"
+      "user_rating": 7.3,
+      "critic_score": 72,
+      "us_rating": "R",
+      "plot": "In medieval England, a mute peasant raising a family on a farm is cursed to transform into a werewolf at each full moon. When a royal hunting party arrives to cull wolves and forces him to join, he struggles to hide his transformations and protect his family.",
+      "trailer": "https://www.youtube.com/watch?v=cmjpadVj-Vk",
+      "imdb_id": "tt35514120",
+      "tmdb_id": 1421903,
+      "watchmode_url": "https://www.watchmode.com/title/1937733/",
+      "poster_path": "/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
+      "backdrop_path": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1FJ1T657TcQFqavlf4blZayajOr.jpg"
     },
     {
       "id": 11050656,
@@ -344,11 +343,10 @@ window.HYPE_MOVIES={
       "release_date": "2026-11-04",
       "genres": [
         "Action",
-        "Thriller",
-        "War"
+        "Thriller"
       ],
       "runtime_minutes": 90,
-      "user_rating": 6.2,
+      "user_rating": 6.1,
       "critic_score": null,
       "us_rating": "PG-13",
       "plot": "A former special forces soldier living off the grid is drawn into a fight when a powerful foreign corporation threatens his hometown neighbors’ land. He uses advanced weapons and combat skills to defend them.",
@@ -406,14 +404,14 @@ window.HYPE_MOVIES={
       "tmdb_id": 687163,
       "watchmode_url": "https://www.watchmode.com/title/1611652/",
       "poster_path": "/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdrop_path": "/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+      "backdrop_path": "/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg"
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/umtXaHDmICqfgoQGghx11Y3sSCW.jpg"
     },
     {
       "id": 1855581,
       "title": "Obsession",
-      "year": 2025,
+      "year": 2026,
       "release_date": "2026-05-13",
       "genres": [
         "Horror",
@@ -432,6 +430,30 @@ window.HYPE_MOVIES={
       "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg"
+    },
+    {
+      "id": 1643798,
+      "title": "Oppenheimer",
+      "year": 2023,
+      "release_date": "2023-07-19",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "runtime_minutes": 181,
+      "user_rating": 8.3,
+      "critic_score": 92,
+      "us_rating": "R",
+      "plot": "During World War II, physicist J. Robert Oppenheimer plays a role in developing the atomic bomb.",
+      "trailer": "https://www.youtube.com/watch?v=uYPbbksJxIg",
+      "imdb_id": "tt15398776",
+      "tmdb_id": 872585,
+      "watchmode_url": "https://www.watchmode.com/title/1643798/",
+      "poster_path": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop_path": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
     },
     {
       "id": 1496273,
@@ -455,37 +477,13 @@ window.HYPE_MOVIES={
       "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
-    },
-    {
-      "id": 138100,
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "release_date": "2018-04-25",
-      "genres": [
-        "Adventure",
-        "Action",
-        "Science Fiction"
-      ],
-      "runtime_minutes": 149,
-      "user_rating": 8.5,
-      "critic_score": 77,
-      "us_rating": "PG-13",
-      "plot": "The Avengers and their allies face a cosmic despot seeking six powerful artifacts to reshape reality according to his will. As the threat grows, the fate of Earth and the wider universe hangs in the balance.",
-      "trailer": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
-      "imdb_id": "tt4154756",
-      "tmdb_id": 299536,
-      "watchmode_url": "https://www.watchmode.com/title/138100/",
-      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg"
     }
   ],
   "upcoming": [
     {
       "id": 1829488,
       "title": "Danger in the Dorm",
-      "year": 2027,
+      "year": 2024,
       "release_date": "2027-01-07",
       "genres": [
         "Drama",
@@ -554,31 +552,9 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/5rYinUJlxGzEzrIZxxdYrY4dfeX.jpg"
     },
     {
-      "id": 11239650,
-      "title": "Gay Guy Straight Guy Situation",
-      "year": 2026,
-      "release_date": "2027-01-09",
-      "genres": [
-        "Comedy"
-      ],
-      "runtime_minutes": 125,
-      "user_rating": 7.5,
-      "critic_score": null,
-      "us_rating": null,
-      "plot": "Two friends find themselves in an odd situation that ultimately deepens their connection.",
-      "trailer": null,
-      "imdb_id": "tt54058481",
-      "tmdb_id": 1890369,
-      "watchmode_url": "https://www.watchmode.com/title/11239650/",
-      "poster_path": "/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
-      "backdrop_path": "/xDExcri9kLkNTBsxbrt5S3OGs3A.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vKYJqioVPaYR9pJhc16urnhfsPo.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/xDExcri9kLkNTBsxbrt5S3OGs3A.jpg"
-    },
-    {
       "id": 11022309,
       "title": "River",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-14",
       "genres": [
         "Horror",
@@ -611,7 +587,7 @@ window.HYPE_MOVIES={
         "Science Fiction"
       ],
       "runtime_minutes": 97,
-      "user_rating": 6.1,
+      "user_rating": 6,
       "critic_score": null,
       "us_rating": null,
       "plot": "A pair of indulgent librarians venture deep into the jungle to find their demanding daughter a rare creature called a Fing. Their unusual family adventure becomes complicated when a powerful nobleman also sets his sights on the mysterious animal.",
@@ -627,7 +603,7 @@ window.HYPE_MOVIES={
     {
       "id": 11038328,
       "title": "Holy Father",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-16",
       "genres": [
         "Horror"
@@ -697,7 +673,7 @@ window.HYPE_MOVIES={
     {
       "id": 11231890,
       "title": "Gods Don't Give Gifts",
-      "year": 2026,
+      "year": 2027,
       "release_date": "2027-01-22",
       "genres": [
         "Animation",
@@ -800,7 +776,7 @@ window.HYPE_MOVIES={
         "Thriller"
       ],
       "runtime_minutes": 86,
-      "user_rating": 7.6,
+      "user_rating": 7.5,
       "critic_score": null,
       "us_rating": null,
       "plot": "A simple break-in at a remote house quickly turns into a tense ordeal when one of two inexperienced burglars is suddenly injured. With time running out before the homeowner returns, their escape plan unravels and every decision makes the situation worse.",
@@ -861,29 +837,6 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/fWYMYUNQ6iIXDQbyYXLQtaj42UV.jpg"
     },
     {
-      "id": 11016190,
-      "title": "Woman Unknown",
-      "year": 2026,
-      "release_date": "2027-02-04",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "runtime_minutes": 124,
-      "user_rating": 7.1,
-      "critic_score": 79,
-      "us_rating": null,
-      "plot": "Marie, a former housekeeper, plans an extravagant dinner party for her engagement to the household's patriarch. As preparations unfold, hidden aspects of her past begin to surface, threatening to disrupt the celebration.",
-      "trailer": "https://www.youtube.com/watch?v=K1kH_VhDzCM",
-      "imdb_id": "tt34888026",
-      "tmdb_id": 1511780,
-      "watchmode_url": "https://www.watchmode.com/title/11016190/",
-      "poster_path": "/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
-      "backdrop_path": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ly8Zf4McOMane0caBwnmuft6TTM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/y0L94MzegJjIFCSEMThxZMfRHJg.jpg"
-    },
-    {
       "id": 1987820,
       "title": "Dua",
       "year": 2026,
@@ -892,7 +845,7 @@ window.HYPE_MOVIES={
         "Drama"
       ],
       "runtime_minutes": 101,
-      "user_rating": 7.1,
+      "user_rating": 7.2,
       "critic_score": null,
       "us_rating": null,
       "plot": "In late-1990s Prishtina, a 13-year-old girl struggles to fit in as war looms and tensions rise around her. After an incident shakes her community, she becomes a target and forms a bond with a fearless girl, whose influence draws her toward resistance amid daily violence and the threat of exile.",
@@ -952,6 +905,52 @@ window.HYPE_MOVIES={
       "backdrop_path": "/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/hYDSzen6p8wkhkskWzwgr5dz5EN.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/vpWJCQHa7Arw7rF0IBHfObhAQCC.jpg"
+    },
+    {
+      "id": 11050223,
+      "title": "Father Joe",
+      "year": 2026,
+      "release_date": "2027-02-12",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "runtime_minutes": 116,
+      "user_rating": 6.1,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "Set in 1990s Manhattan, a priest launches a one-man war against the city’s criminal underworld. His campaign brings him into conflict with a powerful mob boss, while a young woman caught between danger and redemption seeks protection amid the escalating confrontation.",
+      "trailer": null,
+      "imdb_id": "tt38677100",
+      "tmdb_id": 1562032,
+      "watchmode_url": "https://www.watchmode.com/title/11050223/",
+      "poster_path": "/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_path": "/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9i5LGRRKr3ems3GLn2wIbefeQvD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/i3TbtmmdZ9oHok2Ro7ZsXPVScxN.jpg"
+    },
+    {
+      "id": 11225560,
+      "title": "Falling House",
+      "year": 2026,
+      "release_date": "2027-02-17",
+      "genres": [
+        "Drama"
+      ],
+      "runtime_minutes": 124,
+      "user_rating": 7,
+      "critic_score": null,
+      "us_rating": null,
+      "plot": "A modest family on the outskirts of Tehran faces the imminent loss of their home to a vast redevelopment project. As the father, a prison guard, confronts accusations of corruption, he also learns that his eldest daughter is secretly planning to leave Iran, intensifying tensions as demolition approaches.",
+      "trailer": "https://www.youtube.com/watch?v=bFnRNbzH8QE",
+      "imdb_id": "tt43704167",
+      "tmdb_id": 1736497,
+      "watchmode_url": "https://www.watchmode.com/title/11225560/",
+      "poster_path": "/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
+      "backdrop_path": "/1bwErBkD51s4uWDytzqDTwCIMEf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5Aryu5UwuIdoBP3DZsz8L3nRyrb.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/1bwErBkD51s4uWDytzqDTwCIMEf.jpg"
     }
   ],
   "kids": [
@@ -1079,6 +1078,31 @@ window.HYPE_MOVIES={
       "backdrop_url": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
     },
     {
+      "id": 1141228,
+      "title": "Frozen",
+      "year": 2013,
+      "release_date": "2013-11-20",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy"
+      ],
+      "runtime_minutes": 102,
+      "user_rating": 7.6,
+      "critic_score": 82,
+      "us_rating": "PG",
+      "plot": "A young princess sets out on a dangerous journey to end an endless winter that has fallen over her kingdom. With an ice delivery man, his reindeer, and a snowman beside her, she discovers the meaning of friendship, courage, family, and true love.",
+      "trailer": "https://www.youtube.com/watch?v=TbQm5doF_Uc",
+      "imdb_id": "tt2294629",
+      "tmdb_id": 109445,
+      "watchmode_url": "https://www.watchmode.com/title/1141228/",
+      "poster_path": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg"
+    },
+    {
       "id": 1823785,
       "title": "Toy Story 5",
       "year": 2026,
@@ -1177,30 +1201,6 @@ window.HYPE_MOVIES={
       "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "poster_url": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "backdrop_url": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-    },
-    {
-      "id": 1171157,
-      "title": "How the Grinch Stole Christmas",
-      "year": 2000,
-      "release_date": "2000-11-17",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Fantasy"
-      ],
-      "runtime_minutes": 105,
-      "user_rating": 6.6,
-      "critic_score": 48,
-      "us_rating": "PG",
-      "plot": "A Christmas-hating recluse sets out to take the holiday away from the cheerful residents of Whoville. When a kind young girl and her family reach out to him, their warmth may help him see the season differently.",
-      "trailer": "https://www.youtube.com/watch?v=myTaigPrbsg",
-      "imdb_id": "tt0170016",
-      "tmdb_id": 8871,
-      "watchmode_url": "https://www.watchmode.com/title/1171157/",
-      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
-      "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1WZbbPApEivA421gCOluuzMMKCk.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg"
     }
   ]
 };
